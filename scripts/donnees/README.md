@@ -1,26 +1,26 @@
-# Données des 47 AOP — commandes
+# Data for the 47 PDO cheeses — commands
 
-Régénérer `donnees/` (sans réseau, depuis les entrées versionnées) :
+Rebuild `donnees/` (no network, from the versioned inputs):
 
 ```bash
 python3 scripts/donnees/construire.py   # aop.json, lignes.json, sources.json, producteurs/, taux-sources.json
-python3 scripts/donnees/verifier.py     # auto-contrôle du contrat + deux constructions -> mêmes empreintes
+python3 scripts/donnees/verifier.py     # contract self-check + two builds -> identical hashes
 ```
 
-Étapes amont, à ne relancer que pour rafraîchir les sources :
+Upstream steps, to re-run only when refreshing the sources:
 
 ```bash
-python3 scripts/donnees/copier_sources.py   # lit ~/Sites/carte-aop-fromages/data (lecture seule) -> donnees/sources-copiees/, donnees/origine.json
-python3 scripts/donnees/collecter.py        # réseau : geo.api.gouv.fr + fiches produit INAO + cahiers des charges (BO agri)
+python3 scripts/donnees/copier_sources.py   # reads ~/Sites/carte-aop-fromages/data (read-only) -> donnees/sources-copiees/, donnees/origine.json
+python3 scripts/donnees/collecter.py        # network: geo.api.gouv.fr + INAO product pages + specifications (BO agri)
 ```
 
-- `collecter.py` : une requête à la fois, 6 s entre deux requêtes, robots.txt lu pour chaque hôte, agent identifié,
-  cache local `donnees/.cache/` (non versionné). Journal : `donnees/sources-copiees/journal-requetes.json`.
-  Texte des cahiers des charges : `donnees/sources-copiees/cdc/<slug>.txt` (pdftotext), index et empreintes des PDF
-  dans `donnees/sources-copiees/cdc/index.json`.
-- Saisies relues par `construire.py` :
-  - `donnees/saisie/cdc-extraits.json` : faits relevés dans les cahiers des charges (lait, affinage, saison
-    réglementaire, description) avec citation exacte ; une citation absente du texte du cahier arrête la construction ;
-  - `donnees/saisie/interpretations.json` : avis du projet (profil de goût, accords, saison conseillée), statut
-    « interprété », avec la base de chaque avis.
-- `prenoms.txt` : liste servant à masquer les noms de personnes dans les noms de producteurs (`copier_sources.py`).
+- `collecter.py`: one request at a time, 6 s between requests, robots.txt read for each host, identified user agent,
+  local cache `donnees/.cache/` (not versioned). Log: `donnees/sources-copiees/journal-requetes.json`.
+  Specification text (cahiers des charges): `donnees/sources-copiees/cdc/<slug>.txt` (pdftotext), PDF index and hashes
+  in `donnees/sources-copiees/cdc/index.json`.
+- Manual inputs read by `construire.py`:
+  - `donnees/saisie/cdc-extraits.json`: facts taken from the specifications (milk, ripening, regulatory season,
+    description) with an exact quote; a quote missing from the specification text stops the build;
+  - `donnees/saisie/interpretations.json`: the project's own opinions (taste profile, pairings, recommended season),
+    with status "interprété" (interpreted) and the basis for each opinion.
+- `prenoms.txt`: list of first names used to mask personal names inside producer names (`copier_sources.py`).
