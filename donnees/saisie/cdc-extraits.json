@@ -1,0 +1,1160 @@
+{
+ "abondance": {
+  "lait": {
+   "valeur": [
+    "vache"
+   ],
+   "citation": "fabriqué exclusivement avec du lait de vache, cru et entier, emprésuré"
+  },
+  "affinage": {
+   "duree_min_jours": 100,
+   "texte": "100 jours minimum en cave à compter de l'emprésurage",
+   "citation": "L’affinage des fromages est effectué en cave pendant une durée de 100 jours minimum à compter de la date d’emprésurage"
+  },
+  "saison_reglementaire": {
+   "periodes": [],
+   "note": "le cahier des charges ne fixe aucune période de fabrication ni de commercialisation (relecture des mentions de mois)"
+  },
+  "description": {
+   "citations": [
+    "La pâte est souple, fondante et non élastique de couleur ivoire à jaune pâle",
+    "sa texture souple et sa palette aromatique riche accompagnée généralement par une pointe d’amertume"
+   ]
+  }
+ },
+ "banon": {
+  "lait": {
+   "valeur": [
+    "chèvre"
+   ],
+   "citation": "Le Banon est fabriqué exclusivement avec du lait de chèvre mis en œuvre à l'état cru et entier"
+  },
+  "affinage": {
+   "duree_min_jours": 15,
+   "texte": "15 jours minimum après emprésurage, dont au moins 10 jours sous feuilles de châtaignier",
+   "citation": "L'affinage, d'une durée minimale de 15 jours après emprésurage, a lieu dans l'aire géographique"
+  },
+  "saison_reglementaire": {
+   "periodes": [],
+   "note": "le cahier des charges ne fixe aucune période de fabrication ni de commercialisation (relecture des mentions de mois)"
+  },
+  "description": {
+   "citations": [
+    "Le Banon, après 15 jours d'affinage minimum dont 10 sous feuilles, a une pâte homogène, crémeuse, onctueuse et souple"
+   ]
+  }
+ },
+ "beaufort": {
+  "lait": {
+   "valeur": [
+    "vache"
+   ],
+   "citation": "exclusivement avec du lait de vache entier, mis en œuvre à l'état cru"
+  },
+  "affinage": {
+   "duree_min_jours": 150,
+   "texte": "5 mois minimum",
+   "citation": "Il est salé en saumure puis en surface et affiné pendant une période minimale de 5 mois",
+   "note": "5 mois convertis en jours à raison de 30 jours par mois"
+  },
+  "saison_reglementaire": {
+   "periodes": [
+    {
+     "objet": "estive",
+     "du": "06-01",
+     "au": "10-31",
+     "portee": "qualificatifs « Été » et « Chalet d'alpage » seulement ; le Beaufort se fabrique toute l'année"
+    }
+   ],
+   "citation": "Le qualificatif « Chalet d’Alpage » est réservé aux fromages fabriqués entre les mois de juin et octobre inclus",
+   "note": "période propre aux qualificatifs « Été » (fabrication de juin à octobre inclus) et « Chalet d'alpage » ; aucune période pour l'appellation elle-même"
+  },
+  "description": {
+   "citations": [
+    "Sa pâte est souple et onctueuse, de couleur ivoire à jaune pâle",
+    "présenter une pâte d'abord ferme à l'attaque en bouche puis fondante sans pour autant être trop adhésive",
+    "Ses arômes doivent être diversifiés sans être trop puissants"
+   ]
+  }
+ },
+ "bleu-d-auvergne": {
+  "lait": {
+   "valeur": [
+    "vache"
+   ],
+   "citation": "est un fromage fabriqué exclusivement avec du lait de vache emprésuré, à pâte persillée"
+  },
+  "affinage": {
+   "duree_min_jours": 28,
+   "texte": "commercialisation à partir du 28e jour après l'emprésurage, dont au moins 15 jours d'affinage nu en cave ou hâloir après piquage",
+   "citation": "qu’à partir du 28ème jour à compter de la date d’emprésurage"
+  },
+  "saison_reglementaire": {
+   "periodes": [],
+   "note": "le cahier des charges ne fixe aucune période de fabrication ni de commercialisation (relecture des mentions de mois)"
+  },
+  "description": {
+   "citations": [
+    "Le goût du « Bleu d'Auvergne » est intense, typé, équilibré, avec des arômes de bleu, de sous-bois, voire de champignons",
+    "Il peut présenter une légère pointe de sel et d’amertume"
+   ]
+  }
+ },
+ "bleu-de-gex-haut-jura": {
+  "lait": {
+   "valeur": [
+    "vache"
+   ],
+   "citation": "est un fromage obtenu exclusivement avec du lait de vache transformé à l’état cru"
+  },
+  "affinage": {
+   "duree_min_jours": 21,
+   "texte": "21 jours minimum à compter de la fabrication, dont au moins 18 jours dans les caves des ateliers de fabrication",
+   "citation": "L’affinage des fromages est au minimum de vingt et un jours à compter du jour de fabrication"
+  },
+  "saison_reglementaire": {
+   "periodes": [],
+   "note": "le cahier des charges ne fixe aucune période de fabrication ni de commercialisation (seule mention de mois : interdiction d'épandage de boues du 15 juin au 15 septembre)"
+  },
+  "description": {
+   "citations": [
+    "La pâte est douce, de couleur blanc à ivoire, présentant une légère ouverture et marbrée de moisissures bleu-vert assez pâles"
+   ]
+  }
+ },
+ "bleu-des-causses": {
+  "lait": {
+   "valeur": [
+    "vache"
+   ],
+   "citation": "est un fromage fabriqué exclusivement avec du lait de vache non écrémé"
+  },
+  "affinage": {
+   "duree_min_jours": 70,
+   "texte": "appellation à partir du 70e jour après l'emprésurage, dont au moins 12 jours à nu dans les caves naturelles des Causses",
+   "citation": "qu’à partir du 70ème jour à compter de la date d’emprésurage"
+  },
+  "saison_reglementaire": {
+   "periodes": [],
+   "note": "le cahier des charges ne fixe aucune période de fabrication ni de commercialisation (relecture des mentions de mois)"
+  },
+  "description": {
+   "citations": [
+    "Le goût est franc, savoureux, avec des arômes caractéristiques de bleu, pouvant présenter une légère amertume sans piquant excessif ni excès de sel"
+   ]
+  }
+ },
+ "bleu-du-vercors-sassenage": {
+  "lait": {
+   "valeur": [
+    "vache"
+   ],
+   "citation": "Il est fabriqué à partir de lait de vache, cru ou thermisé"
+  },
+  "affinage": {
+   "duree_min_jours": 21,
+   "texte": "21 jours minimum avant la sortie de cave, à compter de l'emprésurage",
+   "citation": "L’affinage, d’une durée minimale avant la sortie de cave de 21 jours à compter de la date d’emprésurage"
+  },
+  "saison_reglementaire": {
+   "periodes": [],
+   "note": "le cahier des charges ne fixe aucune période de fabrication ni de commercialisation (seule mention de mois : sortie habituelle des animaux de mai à octobre, descriptive)"
+  },
+  "description": {
+   "citations": [
+    "présente un goût de bleu doux, sans excès d’amertume, d’acidité ni de salé",
+    "léger goût de noisette et une odeur de sous-bois"
+   ]
+  }
+ },
+ "brie-de-meaux": {
+  "lait": {
+   "valeur": [
+    "vache"
+   ],
+   "citation": "est un fromage au lait cru de vache et à pâte molle"
+  },
+  "affinage": {
+   "duree_min_jours": 28,
+   "texte": "4 semaines minimum à compter de l'emprésurage ; affiné à cœur au bout de 6 à 8 semaines",
+   "citation": "La durée d’affinage est d’au minimum quatre semaines à compter du jour d’emprésurage"
+  },
+  "saison_reglementaire": {
+   "periodes": [],
+   "note": "le cahier des charges ne fixe aucune période de fabrication ni de commercialisation (relecture des mentions de mois)"
+  },
+  "description": {
+   "citations": [
+    "Il a un goût lacté et peut être légèrement salé avec une pointe d’amertume",
+    "il possède un arôme subtil de crème, de beurre et de noisette"
+   ]
+  }
+ },
+ "brie-de-melun": {
+  "lait": {
+   "valeur": [
+    "vache"
+   ],
+   "citation": "est un fromage à pâte molle, fabriqué exclusivement avec du lait cru de vache"
+  },
+  "affinage": {
+   "duree_min_jours": 35,
+   "texte": "5 semaines minimum à compter de l'emprésurage ; affiné à cœur au bout de 8 à 10 semaines",
+   "citation": "La durée d'affinage est d'au minimum 5 semaines à compter du jour d’emprésurage"
+  },
+  "saison_reglementaire": {
+   "periodes": [],
+   "note": "le cahier des charges ne fixe aucune période de fabrication ni de commercialisation (relecture des mentions de mois)"
+  },
+  "description": {
+   "citations": [
+    "C’est un fromage à caractère lactique prédominant",
+    "Il a une saveur d’abord lactée puis de levure et un goût légèrement acide",
+    "Il a une odeur équilibrée entre l’animal et le végétal"
+   ]
+  }
+ },
+ "brocciu": {
+  "lait": {
+   "valeur": [
+    "brebis",
+    "chèvre"
+   ],
+   "citation": "Il est obtenu exclusivement à partir de lactosérum frais de chèvre et/ou de brebis additionné de lait frais entier de brebis et/ou de chèvre mis en œuvre à l’état cru et de sel"
+  },
+  "affinage": {
+   "duree_min_jours": null,
+   "texte": "aucun affinage pour le Brocciu frais ; 21 jours minimum pour le type « passu » (affiné)",
+   "citations": [
+    "Il est commercialisé soit à l’état frais ou affiné (passu)",
+    "de type « passu » est salé au sel sec en une ou plusieurs fois et affiné dans l’aire de production au minimum pendant vingt et un jours"
+   ],
+   "note": "durée minimale nulle pour la forme fraîche, retenue comme forme de référence ; le passu (affiné) demande 21 jours"
+  },
+  "saison_reglementaire": {
+   "periodes": [],
+   "note": "le cahier des charges ne fixe pas de période de fabrication ni de commercialisation ; il définit seulement une campagne de production du 1er octobre au 30 septembre (année de déclaration, pas une saison)",
+   "citation": "se déroule du 1er octobre de l’année n au 30 septembre de l’année n+1"
+  },
+  "description": {
+   "citations": [
+    "se caractérise par une texture ferme, onctueuse en bouche avec une saveur légère et agréable, légèrement salée"
+   ]
+  }
+ },
+ "brousse-du-rove": {
+  "lait": {
+   "valeur": [
+    "chèvre"
+   ],
+   "citation": "Il est fabriqué exclusivement avec du lait entier de chèvre de race Rove"
+  },
+  "affinage": {
+   "duree_min_jours": null,
+   "texte": "aucun affinage : fromage frais, vendu au plus tard 8 jours après acidification",
+   "citation": "Ce fromage doit être consommé très frais et ne peut pas être vendu au-delà de 8 jours après acidification"
+  },
+  "saison_reglementaire": {
+   "periodes": [
+    {
+     "objet": "fabrication",
+     "du": "01-01",
+     "au": "11-30"
+    }
+   ],
+   "citation": "La production de « Brousse du Rove » est autorisée toute l’année, sauf au mois de décembre",
+   "note": "fabrication autorisée toute l'année sauf en décembre"
+  },
+  "description": {
+   "citations": [
+    "Sa pâte est blanche, lisse, légèrement brillante, à la consistance souple, onctueuse et non granuleuse",
+    "Ce fromage présente des arômes principaux de lait frais au caractère « animal » peu prononcé, et d’amande douce"
+   ]
+  }
+ },
+ "camembert-de-normandie": {
+  "lait": {
+   "valeur": [
+    "vache"
+   ],
+   "citations": [
+    "Le « Camembert de Normandie » est un fromage au lait cru, à pâte molle légèrement salée",
+    "l'ensemble du troupeau bovin laitier d'une exploitation composé des vaches en lactation"
+   ]
+  },
+  "affinage": {
+   "duree_min_jours": 12,
+   "texte": "12 jours minimum en hâloir ; pas de conditionnement avant le 13e jour suivant l'emprésurage",
+   "citations": [
+    "12 jours minimum en hâloir",
+    "Les fromages ne peuvent être conditionnés avant le 13ème jour suivant le jour d’emprésurage"
+   ],
+   "note": "le tableau des points de contrôle mentionne aussi « 21 jours minimum » dont la ligne (délai avant livraison) est ambiguë après extraction du PDF : non retenu"
+  },
+  "saison_reglementaire": {
+   "periodes": [],
+   "note": "le cahier des charges ne fixe aucune période de fabrication ni de commercialisation (le pâturage de mars à novembre est descriptif)"
+  },
+  "description": {
+   "citations": [
+    "la saveur légèrement salée, d'abord lactée et douce puis plus franche et fruitée avec davantage d'affinage"
+   ]
+  }
+ },
+ "cantal": {
+  "lait": {
+   "valeur": [
+    "vache"
+   ],
+   "citation": "fabriqué exclusivement avec du lait de vache emprésuré, à pâte ferme, non cuite, deux fois pressée"
+  },
+  "affinage": {
+   "duree_min_jours": 30,
+   "texte": "30 jours minimum à compter de l'emprésurage (jeune : 30 à 60 j ; entre-deux : 90 à 210 j ; vieux : 240 j minimum)",
+   "citations": [
+    "soit 30 jours à compter de la date d’emprésurage",
+    "Vieux : la durée d’affinage est de 240 jours minimum"
+   ]
+  },
+  "saison_reglementaire": {
+   "periodes": [],
+   "note": "le cahier des charges ne fixe aucune période de fabrication ni de commercialisation (relecture des mentions de mois)"
+  },
+  "description": {
+   "citations": [
+    "Le goût, lactique, pouvant être légèrement acidulé en début d’affinage, s’enrichit au fur et à mesure pour devenir fruité, intense et persistant"
+   ]
+  }
+ },
+ "chabichou-du-poitou": {
+  "lait": {
+   "valeur": [
+    "chèvre"
+   ],
+   "citation": "est fabriqué exclusivement avec du lait de chèvre cru et entier"
+  },
+  "affinage": {
+   "duree_min_jours": 10,
+   "texte": "10 jours minimum à compter de l'emprésurage",
+   "citation": "L'affinage dure dix jours minimum à compter du jour d'emprésurage"
+  },
+  "saison_reglementaire": {
+   "periodes": [],
+   "note": "le cahier des charges ne fixe aucune période de fabrication ni de commercialisation (relecture des mentions de mois)"
+  },
+  "description": {
+   "citations": [
+    "Lorsque le fromage est jeune, le goût est doux avec un caractère lactique",
+    "Au bout de plusieurs semaines d’affinage, le goût chèvre se révèle plus marqué et persistant"
+   ]
+  }
+ },
+ "chaource": {
+  "lait": {
+   "valeur": [
+    "vache"
+   ],
+   "citation": "est exclusivement fabriqué avec du lait de vache entier"
+  },
+  "affinage": {
+   "duree_min_jours": 14,
+   "texte": "14 jours minimum à compter de l'emprésurage, dont au moins 8 jours entre 8 et 14 °C",
+   "citation": "L’affinage des fromages dure au minimum 14 jours à compter de l’emprésurage du lait"
+  },
+  "saison_reglementaire": {
+   "periodes": [],
+   "note": "le cahier des charges ne fixe aucune période de fabrication ni de commercialisation (relecture des mentions de mois)"
+  },
+  "description": {
+   "citations": [
+    "Fromage à pâte molle et croûte fleurie à prédominance lactique",
+    "Il dégage une légère odeur de champignon et peut développer des arômes fruités, dont la noisette, et un goût léger de champignon frais"
+   ]
+  }
+ },
+ "charolais": {
+  "lait": {
+   "valeur": [
+    "chèvre"
+   ],
+   "citation": "les fromages fabriqués à partir de lait de chèvre cru entier"
+  },
+  "affinage": {
+   "duree_min_jours": 16,
+   "texte": "16 jours minimum après emprésurage",
+   "citation": "La durée totale d’affinage doit être au minimum de 16 jours après emprésurage"
+  },
+  "saison_reglementaire": {
+   "periodes": [],
+   "note": "le cahier des charges ne fixe aucune période de fabrication ni de commercialisation (relecture des mentions de mois)"
+  },
+  "description": {
+   "citations": [
+    "à pâte de couleur crème, ferme et lisse",
+    "Sa saveur est prononcée, avec des notes végétales (herbe, foin, paille fraîche, champignon...), de fruits secs (noisette) et de beurre"
+   ]
+  }
+ },
+ "chevrotin": {
+  "lait": {
+   "valeur": [
+    "chèvre"
+   ],
+   "citation": "Le fromage Chevrotin est fabriqué à partir exclusivement de lait de chèvre cru et entier"
+  },
+  "affinage": {
+   "duree_min_jours": 21,
+   "texte": "21 jours minimum (séchage et affinage) à compter de l'emprésurage",
+   "citation": "La durée totale des phases de séchage et d'affinage est au minimum de 21 jours à compter du jour d'emprésurage"
+  },
+  "saison_reglementaire": {
+   "periodes": [],
+   "note": "le cahier des charges ne fixe aucune période de fabrication ni de commercialisation (relecture des mentions de mois)"
+  },
+  "description": {
+   "citations": [
+    "C'est un fromage à pâte pressée non cuite, à croûte lavée",
+    "Sa pâte est souple et onctueuse et peut présenter un cœur plus dur et de petites ouvertures",
+    "De couleur crème, elle est légèrement salée avec un goût de chèvre"
+   ]
+  }
+ },
+ "comte": {
+  "lait": {
+   "valeur": [
+    "vache"
+   ],
+   "citation": "Le « Comté » est un fromage fabriqué exclusivement avec du lait de vache mis en œuvre cru"
+  },
+  "affinage": {
+   "duree_min_jours": 120,
+   "texte": "120 jours minimum au moment de la commercialisation",
+   "citation": "après un affinage minimum de 120 jours"
+  },
+  "saison_reglementaire": {
+   "periodes": [],
+   "note": "le cahier des charges ne fixe aucune période de fabrication ni de commercialisation (la campagne laitière du 1er avril au 31 mars est une année de déclaration)"
+  },
+  "description": {
+   "citations": [
+    "Le goût du « Comté » est complexe",
+    "Six grandes familles d’arômes ont été identifiées dans le « Comté » (fruitée, lactée, torréfiée, végétale, animale, épicée)"
+   ]
+  }
+ },
+ "crottin-de-chavignol": {
+  "lait": {
+   "valeur": [
+    "chèvre"
+   ],
+   "citation": "est obtenu par coagulation lactique du lait de chèvre entier et cru"
+  },
+  "affinage": {
+   "duree_min_jours": 10,
+   "texte": "10 jours minimum à compter du moulage",
+   "citation": "La durée minimum d’affinage est de 10 jours à compter du jour de moulage"
+  },
+  "saison_reglementaire": {
+   "periodes": [],
+   "note": "le cahier des charges ne fixe aucune période de fabrication ni de commercialisation (relecture des mentions de mois)"
+  },
+  "description": {
+   "citations": [
+    "est obtenu par coagulation lactique du lait de chèvre entier et cru, avec addition d’une faible quantité de présure",
+    "le fromage repassé étant un fromage bleu affiné en atmosphère confinée lui conférant son caractère moelleux"
+   ]
+  }
+ },
+ "epoisses": {
+  "lait": {
+   "document": "fiche",
+   "valeur": [
+    "vache"
+   ],
+   "citation": "L’Epoisses est un fromage fabriqué au lait de vache entier à pâte molle et à croûte lavée avec du marc de Bourgogne"
+  },
+  "affinage": {
+   "non_verifie": "durée minimale non relevée : la fiche INAO ne la donne pas et le cahier des charges n'est lié que vers Légifrance (JORFTEXT000022825025), protégé par un défi anti-robot Cloudflare et inaccessible à un script le 2026-10-26"
+  },
+  "saison_reglementaire": {
+   "non_verifie": "cahier des charges non lu (lien Légifrance JORFTEXT000022825025 inaccessible à un script le 2026-10-26, défi Cloudflare) : présence ou absence de période réglementaire non établie"
+  },
+  "description": {
+   "document": "fiche",
+   "citations": [
+    "Le nez est puissant",
+    "En bouche, la pâte est onctueuse et fondante"
+   ]
+  }
+ },
+ "fourme-d-ambert": {
+  "lait": {
+   "valeur": [
+    "vache"
+   ],
+   "citation": "Le fromage est fabriqué à partir de lait de vache emprésuré"
+  },
+  "affinage": {
+   "duree_min_jours": 28,
+   "texte": "28 jours minimum à compter de l'emprésurage, dont au moins 17 jours en cave ou hâloir après piquage",
+   "citations": [
+    "Après piquage suit une période d'affinage de 17 jours minimum en cave ou hâloir",
+    "tant que le délai de 28 jours à compter de la date d’emprésurage n’est pas atteint"
+   ]
+  },
+  "saison_reglementaire": {
+   "periodes": [],
+   "note": "le cahier des charges ne fixe aucune période de fabrication ni de commercialisation (relecture des mentions de mois)"
+  },
+  "description": {
+   "citations": [
+    "Elle a une saveur fine et parfumée, un goût de laitage accentué par une combinaison de saveurs issues de l’activité des souches de Penicillium roqueforti, un goût typé fruité"
+   ]
+  }
+ },
+ "fourme-de-montbrison": {
+  "lait": {
+   "valeur": [
+    "vache"
+   ],
+   "citation": "est un fromage fabriqué avec du lait de vache emprésuré"
+  },
+  "affinage": {
+   "duree_min_jours": 32,
+   "texte": "32 jours minimum à compter de l'emprésurage, dont au moins 15 jours en cave ou hâloir après piquage",
+   "citation": "tant que le délai minimum d’affinage n’est pas atteint (32 jours à compter de la date d’emprésurage)"
+  },
+  "saison_reglementaire": {
+   "periodes": [],
+   "note": "le cahier des charges ne fixe aucune période de fabrication ni de commercialisation (relecture des mentions de mois)"
+  },
+  "description": {
+   "citations": [
+    "Elle a une saveur fine et parfumée, un goût de laitage fruité avec un caractère de bleu peu marqué lui conférant une certaine douceur"
+   ]
+  }
+ },
+ "laguiole": {
+  "lait": {
+   "valeur": [
+    "vache"
+   ],
+   "citation": "Le fromage de « Laguiole » est fabriqué exclusivement avec du lait de vache cru et entier"
+  },
+  "affinage": {
+   "duree_min_jours": 120,
+   "texte": "4 mois minimum à compter de l'emprésurage",
+   "citation": "Il dure au minimum quatre mois à compter de la date d’emprésurage",
+   "note": "4 mois convertis en jours à raison de 30 jours par mois"
+  },
+  "saison_reglementaire": {
+   "periodes": [
+    {
+     "objet": "estive",
+     "du": "05-25",
+     "au": "10-13",
+     "portee": "mention « buron » seulement ; le Laguiole se fabrique toute l'année"
+    }
+   ],
+   "citation": "La mention « buron » est réservée aux fromages produits à partir du lait d’un seul troupeau trait en période de transhumance (25 mai au 13 octobre)",
+   "note": "période propre à la mention « buron » ; aucune période pour l'appellation elle-même"
+  },
+  "description": {
+   "citations": [
+    "Son goût lactique est moyen à intense selon le degré d’affinage, équilibré avec un caractère spécifique qui s’exprime sur des nuances qui vont du foin frais à la noisette sèche"
+   ]
+  }
+ },
+ "langres": {
+  "lait": {
+   "document": "fiche",
+   "valeur": [
+    "vache"
+   ],
+   "citation": "Le Langres AOP est un fromage au lait de vache dont la couleur après affinage varie du jaune clair au brun"
+  },
+  "affinage": {
+   "non_verifie": "durée minimale non relevée : la fiche INAO ne la donne pas ; le seul document BO agri lié est une modification temporaire (2015) et le cahier des charges est lié vers Légifrance (décret n° 2009-48), protégé par un défi anti-robot Cloudflare et inaccessible à un script le 2026-10-26"
+  },
+  "saison_reglementaire": {
+   "non_verifie": "cahier des charges non lu (Légifrance inaccessible à un script le 2026-10-26, défi Cloudflare)"
+  },
+  "description": {
+   "document": "fiche",
+   "citations": [
+    "Sa pâte, de couleur blanche, tourne au crémeux en s'affinant"
+   ]
+  }
+ },
+ "livarot": {
+  "lait": {
+   "valeur": [
+    "vache"
+   ],
+   "citation": "fabriqué exclusivement avec du lait de vache emprésuré, à pâte molle"
+  },
+  "affinage": {
+   "duree_min_jours": 21,
+   "texte": "21 jours minimum (petit et 3/4) ; 35 jours minimum (4/4 et grand), à compter de l'emprésurage",
+   "citation": "La durée totale de l'affinage, à compter du jour d’emprésurage, est de 21 jours minimum pour les formats ¾ « Livarot » et petit « Livarot », et de 35 jours minimum pour les formats 4/4 « Livarot » et grand « Livarot »",
+   "note": "durée minimale du plus petit format"
+  },
+  "saison_reglementaire": {
+   "periodes": [],
+   "note": "le cahier des charges ne fixe aucune période de fabrication ni de commercialisation (relecture des mentions de mois)"
+  },
+  "description": {
+   "citations": [
+    "Le « Livarot » est un fromage caractérisé par la puissance et persistance de ses arômes",
+    "Sa pâte, légèrement salée est fondante et possède une saveur marquée qui évoque des goûts floraux de paille et de foin, des goûts animaux et fumés"
+   ]
+  }
+ },
+ "maconnais": {
+  "lait": {
+   "document": "fiche",
+   "valeur": [
+    "chèvre"
+   ],
+   "citation": "l'AOP Mâconnais est un fromage fabriqué artisanalement à partir de lait de chèvre"
+  },
+  "affinage": {
+   "non_verifie": "durée minimale non relevée : la fiche INAO ne la donne pas et le cahier des charges n'est lié que vers Légifrance, protégé par un défi anti-robot Cloudflare et inaccessible à un script le 2026-10-26"
+  },
+  "saison_reglementaire": {
+   "non_verifie": "cahier des charges non lu (Légifrance inaccessible à un script le 2026-10-26, défi Cloudflare)"
+  },
+  "description": {
+   "document": "fiche",
+   "citations": [
+    "Jeune, il dégage en bouche des notes lactiques et beurrées",
+    "Plus affiné, il développe des arômes de noisette et de foin"
+   ]
+  }
+ },
+ "maroilles": {
+  "lait": {
+   "valeur": [
+    "vache"
+   ],
+   "citation": "est un fromage à pâte molle, fabriqué exclusivement avec du lait de vache"
+  },
+  "affinage": {
+   "duree_min_jours": 21,
+   "texte": "35 jours minimum pour le Maroilles ; 28 jours pour le Sorbais et le Mignon ; 21 jours pour le Quart",
+   "citation": "soit 35 jours pour le « Maroilles » ou « Marolles », 28 jours pour le Sorbais, 28 jours pour le Mignon et 21 jours pour le Quart",
+   "note": "durée minimale du plus petit format (Quart)"
+  },
+  "saison_reglementaire": {
+   "periodes": [],
+   "note": "le cahier des charges ne fixe aucune période de fabrication ni de commercialisation (relecture des mentions de mois)"
+  },
+  "description": {
+   "citations": [
+    "a une odeur soutenue de cave, de brique humide et de sous-bois, légèrement ammoniaquée",
+    "Lors d’un affinage prolongé, le goût devient plus puissant et typé"
+   ]
+  }
+ },
+ "mont-d-or": {
+  "lait": {
+   "valeur": [
+    "vache"
+   ],
+   "citation": "Le « Mont d’Or » est un fromage fabriqué exclusivement avec du lait de vache entier mis en œuvre à l’état cru"
+  },
+  "affinage": {
+   "duree_min_jours": 21,
+   "texte": "21 jours minimum à compter de l'emprésurage avant la sortie de l'atelier d'affinage, fin d'affinage en boîte d'épicéa",
+   "citation": "Le fromage ne sort de l’atelier d’affinage qu’à partir du 21ème jour à compter du jour d’emprésurage"
+  },
+  "saison_reglementaire": {
+   "periodes": [
+    {
+     "objet": "fabrication",
+     "du": "08-15",
+     "au": "03-15"
+    },
+    {
+     "objet": "commercialisation",
+     "du": "09-10",
+     "au": "05-10"
+    }
+   ],
+   "citations": [
+    "La fabrication du fromage est effectuée pendant la période du 15 août au 15 mars inclus",
+    "La mise à la vente au consommateur ne peut se faire que du 10 septembre au 10 mai"
+   ],
+   "note": "fabrication du 15 août au 15 mars inclus ; vente au consommateur du 10 septembre au 10 mai"
+  },
+  "description": {
+   "citations": [
+    "Il s'agit d'un fromage à pâte molle, non cuite, de consistance crémeuse",
+    "Le goût est équilibré avec des arômes lactiques de crème ou de beurre, des arômes boisés d’épicéa et/ou des arômes de champignon"
+   ]
+  }
+ },
+ "morbier": {
+  "lait": {
+   "valeur": [
+    "vache"
+   ],
+   "citation": "Le « Morbier » est un fromage au lait cru de vache, à pâte pressée non cuite"
+  },
+  "affinage": {
+   "duree_min_jours": 45,
+   "texte": "45 jours minimum à compter de la fabrication",
+   "citation": "L’affinage du fromage est effectué pendant une durée minimale de 45 jours, sans interruption du cycle, à compter du jour de fabrication"
+  },
+  "saison_reglementaire": {
+   "periodes": [],
+   "note": "le cahier des charges ne fixe aucune période de fabrication ni de commercialisation (relecture des mentions de mois)"
+  },
+  "description": {
+   "citations": [
+    "Elle est souple au toucher, onctueuse et fondante et peu collante en bouche",
+    "Le goût est franc avec des nuances lactiques, de caramel, de vanille, de fruits"
+   ]
+  }
+ },
+ "mothais-sur-feuille": {
+  "lait": {
+   "valeur": [
+    "chèvre"
+   ],
+   "citation": "à caractère lactique, fabriqué exclusivement avec du lait de chèvre entier et cru"
+  },
+  "affinage": {
+   "duree_min_jours": 12,
+   "texte": "12 jours minimum après emprésurage, sur feuille de châtaignier",
+   "citation": "La durée d’affinage est de 12 jours minimum après emprésurage"
+  },
+  "saison_reglementaire": {
+   "periodes": [],
+   "note": "le cahier des charges ne fixe aucune période de fabrication ni de commercialisation (relecture des mentions de mois)"
+  },
+  "description": {
+   "citations": [
+    "La pâte est blanche à ivoire, souple, onctueuse, fondante avec un grain très fin",
+    "se caractérise par des arômes lactés, levurés et des notes animales"
+   ]
+  }
+ },
+ "munster": {
+  "lait": {
+   "valeur": [
+    "vache"
+   ],
+   "citation": "est un fromage à pâte molle et à croûte lavée, fabriqué avec du lait de vache"
+  },
+  "affinage": {
+   "duree_min_jours": 14,
+   "texte": "14 jours minimum (petit format) ; 21 jours minimum (formats moyens et grands)",
+   "citation": "L’affinage du « Munster » ou « Munster-Géromé » dure au minimum jusqu’au : - 21ème jour pour les catégories 2 et 3 ; - et 14ème jour pour la catégorie 1",
+   "note": "durée minimale du plus petit format"
+  },
+  "saison_reglementaire": {
+   "periodes": [],
+   "note": "le cahier des charges ne fixe aucune période de fabrication ni de commercialisation (relecture des mentions de mois ; les dates de 2023 concernent les périodes transitoires)"
+  },
+  "description": {
+   "citations": [
+    "Son goût est doux avec des notes lactiques, végétales (foin, fruits matures, fruits à coque), boisées, ou encore légèrement levurées"
+   ]
+  }
+ },
+ "neufchatel": {
+  "lait": {
+   "valeur": [
+    "vache"
+   ],
+   "citation": "est un fromage fabriqué exclusivement avec du lait de vache emprésuré, à pâte molle lactique légèrement salée"
+  },
+  "affinage": {
+   "duree_min_jours": 10,
+   "texte": "10 jours minimum à compter du moulage",
+   "citation": "La durée de l'affinage est de 10 jours minimum à compter du jour de moulage"
+  },
+  "saison_reglementaire": {
+   "periodes": [],
+   "note": "le cahier des charges ne fixe aucune période de fabrication ni de commercialisation (relecture des mentions de mois)"
+  },
+  "description": {
+   "citations": [
+    "à pâte molle lactique légèrement salée, dépourvue d’ouverture, souple, sans affaissement, ferme sans excès, onctueuse et lisse"
+   ]
+  }
+ },
+ "ossau-iraty": {
+  "lait": {
+   "valeur": [
+    "brebis"
+   ],
+   "citation": "L’Ossau-Iraty est un fromage fabriqué exclusivement au lait de brebis en l’état, non standardisé et emprésuré"
+  },
+  "affinage": {
+   "duree_min_jours": 80,
+   "texte": "80 jours minimum (fromages de 2 à 3 kg) ; 120 jours minimum (fromages de 4 à 7 kg)",
+   "citation": "La durée minimale d'affinage dans l’aire d’appellation est de 120 jours pour les fromages de 4 à 7 kg, et de 80 jours pour les fromages de 2 à 3 kg",
+   "note": "durée minimale du plus petit format"
+  },
+  "saison_reglementaire": {
+   "periodes": [
+    {
+     "objet": "fabrication",
+     "du": "11-01",
+     "au": "08-31"
+    }
+   ],
+   "citation": "La fabrication est interdite pendant les mois de septembre et octobre",
+   "note": "fabrication et traite interdites en septembre et octobre"
+  },
+  "description": {
+   "citations": [
+    "La saveur est équilibrée entre les perceptions acidulées et grasses ; intense, elle est salée sans excès, on y rencontre souvent des arômes de noisette et de fruits"
+   ]
+  }
+ },
+ "pelardon": {
+  "lait": {
+   "document": "fiche",
+   "valeur": [
+    "chèvre"
+   ],
+   "citation": "Le Pélardon AOP est un fromage au lait cru de chèvre à pâte molle"
+  },
+  "affinage": {
+   "document": "fiche",
+   "duree_min_jours": 11,
+   "texte": "11 jours minimum (fiche produit INAO)",
+   "citation": "Il doit avoir au moins 11 jour d'affinage",
+   "note": "durée lue sur la fiche produit INAO ; cahier des charges non lu (lien Légifrance inaccessible, paquet agriculture.gouv.fr en 404 le 2026-10-26)"
+  },
+  "saison_reglementaire": {
+   "non_verifie": "cahier des charges non lu : lien Légifrance (décret n° 2011-1605) inaccessible à un script (défi Cloudflare) et paquet agriculture.gouv.fr/telecharger/69879 en HTTP 404 le 2026-10-26"
+  },
+  "description": {
+   "document": "fiche",
+   "citations": [
+    "Le Pélardon jeune présente des arômes caprins et végétaux variés",
+    "Plus affiné, il développe un gout de chèvre plus marqué"
+   ]
+  }
+ },
+ "picodon": {
+  "lait": {
+   "valeur": [
+    "chèvre"
+   ],
+   "citation": "obtenu par coagulation lactique du lait de chèvre entier cru"
+  },
+  "affinage": {
+   "duree_min_jours": 12,
+   "texte": "12 jours minimum après emprésurage ; 30 jours minimum pour les mentions « affiné méthode Dieulefit » et « affiné lavé »",
+   "citations": [
+    "Les fromages n’ont droit à l’appellation d’origine « Picodon » qu’au minimum 12 jours après l’emprésurage",
+    "ne peut intervenir que 30 jours minimum après l’emprésurage"
+   ]
+  },
+  "saison_reglementaire": {
+   "periodes": [],
+   "note": "le cahier des charges ne fixe aucune période de fabrication ni de commercialisation (relecture des mentions de mois)"
+  },
+  "description": {
+   "citations": [
+    "le goût est franc, caprique avec des notes de noisette, de légères notes de champignon et parfois du piquant, sans trop de salinité ni d'acidité"
+   ]
+  }
+ },
+ "pont-l-eveque": {
+  "lait": {
+   "valeur": [
+    "vache"
+   ],
+   "citation": "est un fromage au lait de vache, à pâte molle, à croûte fleurie, pouvant être brossée ou lavée"
+  },
+  "affinage": {
+   "duree_min_jours": 18,
+   "texte": "18 jours minimum à compter de l'emprésurage (21 jours pour le grand format)",
+   "citation": "La durée minimale d'affinage, à compter du jour d’emprésurage, est de 18 jours pour les formats"
+  },
+  "saison_reglementaire": {
+   "periodes": [],
+   "note": "le cahier des charges ne fixe aucune période de fabrication ni de commercialisation (relecture des mentions de mois)"
+  },
+  "description": {
+   "citations": [
+    "La pâte est souple, non collante, non coulante, de couleur ivoire à jaune paille",
+    "Sa saveur est douce avec des arômes fréquemment lactiques, végétaux et parfois légèrement fumés"
+   ]
+  }
+ },
+ "pouligny-saint-pierre": {
+  "lait": {
+   "valeur": [
+    "chèvre"
+   ],
+   "citation": "est un fromage élaboré exclusivement à partir de lait de chèvre entier et cru"
+  },
+  "affinage": {
+   "duree_min_jours": 9,
+   "texte": "sortie du hâloir au plus tôt le 10e jour après emprésurage (9e jour pour le petit format) ; vente au plus tôt le 11e jour (10e jour)",
+   "citations": [
+    "Le « Pouligny-Saint-Pierre » est sorti du hâloir au plus tôt le 10ème jour à partir de l’emprésurage",
+    "Le petit « Pouligny-Saint-Pierre » est sorti du hâloir au plus tôt le 9ème jour à partir de l’emprésurage"
+   ],
+   "note": "durée minimale du plus petit format"
+  },
+  "saison_reglementaire": {
+   "periodes": [],
+   "note": "le cahier des charges ne fixe aucune période de fabrication ni de commercialisation (relecture des mentions de mois)"
+  },
+  "description": {
+   "citations": [
+    "Le goût est équilibré, sans excès de salinité ni d'acidité",
+    "Il présente des notes aromatiques dominées par un caractère lacté, fermentaire, avec des notes de types « caprines », « champignon » et « noisette »"
+   ]
+  }
+ },
+ "reblochon": {
+  "lait": {
+   "valeur": [
+    "vache"
+   ],
+   "citation": "est un fromage au lait de vache entier et cru, à pâte pressée non cuite"
+  },
+  "affinage": {
+   "duree_min_jours": 15,
+   "texte": "15 jours minimum (fabrication, pré-affinage et affinage) à compter de l'emprésurage",
+   "citation": "La durée totale de fabrication, de pré-affinage et d’affinage est de 15 jours minimum à compter de la date d’emprésurage"
+  },
+  "saison_reglementaire": {
+   "periodes": [],
+   "note": "le cahier des charges ne fixe aucune période de fabrication ni de commercialisation (relecture des mentions de mois)"
+  },
+  "description": {
+   "citations": [
+    "Sa pâte, très peu ferme, est homogène, souple et onctueuse",
+    "elle est légèrement salée et peut présenter de petites ouvertures"
+   ]
+  }
+ },
+ "rigotte-de-condrieu": {
+  "lait": {
+   "valeur": [
+    "chèvre"
+   ],
+   "citation": "est un petit fromage fabriqué à partir de lait de chèvre cru, entier, non standardisé"
+  },
+  "affinage": {
+   "duree_min_jours": 8,
+   "texte": "8 jours minimum à compter du démoulage",
+   "citation": "La durée totale d’affinage doit être au minimum de 8 jours à compter du jour du démoulage"
+  },
+  "saison_reglementaire": {
+   "periodes": [],
+   "note": "le cahier des charges ne fixe aucune période de fabrication ni de commercialisation (relecture des mentions de mois)"
+  },
+  "description": {
+   "citations": [
+    "Il est obtenu à partir d’un caillé de type lactique",
+    "A la dégustation, les arômes développés sont de type noisette, sous-bois, petit lait et la saveur est moyennement salée"
+   ]
+  }
+ },
+ "rocamadour": {
+  "lait": {
+   "valeur": [
+    "chèvre"
+   ],
+   "citation": "Le Rocamadour est un petit fromage au lait de chèvre cru et entier"
+  },
+  "affinage": {
+   "duree_min_jours": 6,
+   "texte": "6 jours minimum à compter du démoulage",
+   "citation": "La durée totale d'affinage doit être au minimum de 6 jours à compter du jour de démoulage"
+  },
+  "saison_reglementaire": {
+   "periodes": [],
+   "note": "le cahier des charges ne fixe aucune période de fabrication ni de commercialisation (relecture des mentions de mois)"
+  },
+  "description": {
+   "citations": [
+    "En bouche, le Rocamadour est crémeux, c’est-à-dire que la pâte s'étale facilement et tapisse bien l'intérieur de la bouche"
+   ]
+  }
+ },
+ "roquefort": {
+  "lait": {
+   "valeur": [
+    "brebis"
+   ],
+   "citation": "préparé et fabriqué exclusivement avec du lait de brebis cru et entier"
+  },
+  "affinage": {
+   "duree_min_jours": 90,
+   "texte": "90 jours minimum (affinage et maturation) à compter de la fabrication, en caves du Combalou",
+   "citation": "Le fromage est affiné et maturé pendant une période minimale de quatre-vingt-dix jours à compter de son jour de fabrication"
+  },
+  "saison_reglementaire": {
+   "periodes": [],
+   "note": "le cahier des charges ne fixe aucune période de fabrication ni de commercialisation (l'année laitière du 1er octobre au 30 septembre est une période de déclaration)"
+  },
+  "description": {
+   "citations": [
+    "La pâte est onctueuse et bien liée, veinée de vert-bleu uniformément, le bouquet très particulier avec une légère odeur de moisissure et la saveur fine et prononcée"
+   ]
+  }
+ },
+ "saint-nectaire": {
+  "lait": {
+   "valeur": [
+    "vache"
+   ],
+   "citation": "est un fromage fabriqué exclusivement avec du lait de vache emprésuré, à pâte demi-ferme, pressée, non cuite"
+  },
+  "affinage": {
+   "duree_min_jours": 21,
+   "texte": "28 jours minimum après entrée en cave ; 21 jours pour le format réduit",
+   "citations": [
+    "Sa durée minimale d'affinage est de 28 jours après entrée en cave",
+    "Dans ce cas, la durée minimale d'affinage est réduite à 21 jours après entrée en cave"
+   ],
+   "note": "durée minimale du format réduit"
+  },
+  "saison_reglementaire": {
+   "periodes": [],
+   "citation": "Les entrées en congélation ne peuvent avoir lieu que du 01 avril au 31 juillet",
+   "note": "aucune période de fabrication ni de commercialisation ; seule la congélation (de tomes fermières) est limitée du 1er avril au 31 juillet, ce qui n'est pas une saison du fromage"
+  },
+  "description": {
+   "citations": [
+    "Le goût est franc, doux, légèrement salé, sans excès d’acidité, avec des saveurs lactiques variées (lactique frais, crème, beurre) et des arômes d’ambiance d’affinage (cave, paille d’affinage, terre ou sous-bois), le tout souvent relevé d’une subtile tonalité de noisette"
+   ]
+  }
+ },
+ "sainte-maure-de-touraine": {
+  "lait": {
+   "valeur": [
+    "chèvre"
+   ],
+   "citation": "est fabriqué avec du lait entier de chèvre cru"
+  },
+  "affinage": {
+   "duree_min_jours": 10,
+   "texte": "10 jours minimum à compter de l'emprésurage",
+   "citation": "Les fromages ne peuvent sortir du lieu d’affinage qu’après une durée de 10 jours au minimum à compter du jour d’emprésurage"
+  },
+  "saison_reglementaire": {
+   "periodes": [],
+   "note": "le cahier des charges ne fixe aucune période de fabrication ni de commercialisation (relecture des mentions de mois)"
+  },
+  "description": {
+   "citations": [
+    "Son goût est lactique, sans excès de salinité ni d’acidité, aux arômes de fruits secs et aux notes végétales telles que le foin",
+    "Sa texture est onctueuse, voire légèrement humide, et devient plus sèche, parfois friable en vieillissant"
+   ]
+  }
+ },
+ "salers": {
+  "lait": {
+   "valeur": [
+    "vache"
+   ],
+   "citation": "est un fromage fabriqué au lait de vache mis en œuvre à l’état cru et entier"
+  },
+  "affinage": {
+   "duree_min_jours": 90,
+   "texte": "3 mois minimum à compter du montage de la pièce",
+   "citation": "après un délai minimum d’affinage de trois mois à compter du jour de montage de la pièce",
+   "note": "3 mois convertis en jours à raison de 30 jours par mois"
+  },
+  "saison_reglementaire": {
+   "periodes": [
+    {
+     "objet": "fabrication",
+     "du": "04-15",
+     "au": "11-15"
+    }
+   ],
+   "citation": "est fabriqué sur l’exploitation agricole avec le lait produit sur celle-ci, entre le 15 avril et le 15 novembre et lorsque les animaux sont à l’herbe",
+   "note": "fabrication fermière du 15 avril au 15 novembre, animaux à l'herbe"
+  },
+  "description": {
+   "citations": [
+    "La texture est maillée, caractéristique d’un agglomérat de tome broyée et compactée",
+    "Le « Salers » exprime une richesse et une grande variété d’arômes, avec une prépondérance de notes lactiques (beurre, crème fermentée), végétales (alliacés, herbe, foin), fruitées (agrumes, noix, noisette)"
+   ]
+  }
+ },
+ "selles-sur-cher": {
+  "lait": {
+   "valeur": [
+    "chèvre"
+   ],
+   "citation": "Le Selles-sur-Cher est un fromage au lait de chèvre entier mis en œuvre à l’état cru"
+  },
+  "affinage": {
+   "duree_min_jours": 10,
+   "texte": "10 jours minimum à compter de l'emprésurage",
+   "citation": "La durée d’affinage est de dix jours au minimum à compter de l’emprésurage"
+  },
+  "saison_reglementaire": {
+   "periodes": [],
+   "citation": "L’utilisation du caillé congelé est interdite sur la période du 1er avril au 31 juillet de l’année en cours",
+   "note": "aucune période de fabrication ni de commercialisation ; seul l'emploi de caillé congelé est interdit du 1er avril au 31 juillet"
+  },
+  "description": {
+   "citations": [
+    "Il présente des odeurs de chèvre frais en début de vie qui évoluent vers des notes de type «champignon» et «caprines» en fin d'affinage",
+    "La texture est fraîche, fondante et très légèrement pâteuse"
+   ]
+  }
+ },
+ "tome-des-bauges": {
+  "lait": {
+   "valeur": [
+    "vache"
+   ],
+   "citation": "est un fromage au lait de vache cru, entier ou partiellement écrémé, à pâte pressée"
+  },
+  "affinage": {
+   "duree_min_jours": 35,
+   "texte": "5 semaines minimum sur planches d'épicéa",
+   "citation": "pendant une durée minimum de cinq semaines"
+  },
+  "saison_reglementaire": {
+   "periodes": [],
+   "note": "le cahier des charges ne fixe aucune période de fabrication ni de commercialisation (les mentions de mois décrivent le climat et l'estive)"
+  },
+  "description": {
+   "citations": [
+    "Sa pâte est légèrement ferme à souple",
+    "L’odeur est franche, ses saveurs sont équilibrées et ses arômes sont développés, persistants et variés"
+   ]
+  }
+ },
+ "valencay": {
+  "lait": {
+   "valeur": [
+    "chèvre"
+   ],
+   "citation": "est un fromage au lait de chèvre cru et entier à pâte molle, à caractère lactique et affiné"
+  },
+  "affinage": {
+   "duree_min_jours": 11,
+   "texte": "sortie du lieu d'affinage et commercialisation à compter du 11e jour après l'emprésurage",
+   "citation": "et à compter du onzième jour à compter de la date d’emprésurage"
+  },
+  "saison_reglementaire": {
+   "periodes": [],
+   "note": "le cahier des charges ne fixe aucune période de fabrication ni de commercialisation (relecture des mentions de mois)"
+  },
+  "description": {
+   "citations": [
+    "une pâte onctueuse et fondante en début d’affinage évoluant vers une texture plus ferme avec l’âge",
+    "un goût caprin très fin en début d’affinage devenant plus soutenu avec le temps"
+   ]
+  }
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "date": "2026-10-27",
+ "total_aop": 47,
+ "champs": {
+  "nom": {
+   "sourcé": {
+    "nombre": 47,
+    "pourcentage": 100.0
+   },
+   "interprété": {
+    "nombre": 0,
+    "pourcentage": 0.0
+   },
+   "non_vérifié": {
+    "nombre": 0,
+    "pourcentage": 0.0
+   }
+  },
+  "ligne": {
+   "sourcé": {
+    "nombre": 47,
+    "pourcentage": 100.0
+   },
+   "interprété": {
+    "nombre": 0,
+    "pourcentage": 0.0
+   },
+   "non_vérifié": {
+    "nombre": 0,
+    "pourcentage": 0.0
+   }
+  },
+  "regions": {
+   "sourcé": {
+    "nombre": 47,
+    "pourcentage": 100.0
+   },
+   "interprété": {
+    "nombre": 0,
+    "pourcentage": 0.0
+   },
+   "non_vérifié": {
+    "nombre": 0,
+    "pourcentage": 0.0
+   }
+  },
+  "lait": {
+   "sourcé": {
+    "nombre": 47,
+    "pourcentage": 100.0
+   },
+   "interprété": {
+    "nombre": 0,
+    "pourcentage": 0.0
+   },
+   "non_vérifié": {
+    "nombre": 0,
+    "pourcentage": 0.0
+   }
+  },
+  "affinage": {
+   "sourcé": {
+    "nombre": 44,
+    "pourcentage": 93.6
+   },
+   "interprété": {
+    "nombre": 0,
+    "pourcentage": 0.0
+   },
+   "non_vérifié": {
+    "nombre": 3,
+    "pourcentage": 6.4
+   }
+  },
+  "saison_reglementaire": {
+   "sourcé": {
+    "nombre": 43,
+    "pourcentage": 91.5
+   },
+   "interprété": {
+    "nombre": 0,
+    "pourcentage": 0.0
+   },
+   "non_vérifié": {
+    "nombre": 4,
+    "pourcentage": 8.5
+   }
+  },
+  "saison_conseillee": {
+   "sourcé": {
+    "nombre": 0,
+    "pourcentage": 0.0
+   },
+   "interprété": {
+    "nombre": 47,
+    "pourcentage": 100.0
+   },
+   "non_vérifié": {
+    "nombre": 0,
+    "pourcentage": 0.0
+   }
+  },
+  "profil_gout": {
+   "sourcé": {
+    "nombre": 0,
+    "pourcentage": 0.0
+   },
+   "interprété": {
+    "nombre": 47,
+    "pourcentage": 100.0
+   },
+   "non_vérifié": {
+    "nombre": 0,
+    "pourcentage": 0.0
+   }
+  },
+  "accords": {
+   "sourcé": {
+    "nombre": 0,
+    "pourcentage": 0.0
+   },
+   "interprété": {
+    "nombre": 47,
+    "pourcentage": 100.0
+   },
+   "non_vérifié": {
+    "nombre": 0,
+    "pourcentage": 0.0
+   }
+  },
+  "producteurs": {
+   "sourcé": {
+    "nombre": 44,
+    "pourcentage": 93.6
+   },
+   "interprété": {
+    "nombre": 0,
+    "pourcentage": 0.0
+   },
+   "non_vérifié": {
+    "nombre": 3,
+    "pourcentage": 6.4
+   }
+  },
+  "id_denomination": {
+   "sourcé": {
+    "nombre": 47,
+    "pourcentage": 100.0
+   },
+   "interprété": {
+    "nombre": 0,
+    "pourcentage": 0.0
+   },
+   "non_vérifié": {
+    "nombre": 0,
+    "pourcentage": 0.0
+   }
+  },
+  "coordonnees": {
+   "sourcé": {
+    "nombre": 47,
+    "pourcentage": 100.0
+   },
+   "interprété": {
+    "nombre": 0,
+    "pourcentage": 0.0
+   },
+   "non_vérifié": {
+    "nombre": 0,
+    "pourcentage": 0.0
+   }
+  }
+ }
+}

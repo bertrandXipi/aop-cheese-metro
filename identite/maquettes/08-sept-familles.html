@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Maquette 8 · Sept familles — Le métro des fromages</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="commun.css">
+<style>
+/* Piste 8 : le tapis de jeu, les cartes en éventail et la bataille */
+:root { --tapis: #1f4a3a; --tapis2: #173a2d; --craie: #f3efe4; --or: #e2b857; }
+body { background: radial-gradient(ellipse at 50% 20%, var(--tapis), var(--tapis2) 75%) fixed; color: var(--craie); font: 16px/1.5 Overpass, "Helvetica Neue", Arial, sans-serif; min-height: 100vh; }
+.page { max-width: 1240px; margin: 0 auto; padding: 1.2rem max(16px, env(safe-area-inset-left, 0px)) 3rem; }
+.tete { display: flex; justify-content: space-between; font-weight: 800; }
+.tete span:last-child { color: var(--or); }
+h1 { text-align: center; font-size: clamp(2.2rem, 5vw, 4rem); line-height: .95; letter-spacing: -.025em; margin: 1.6rem auto .6rem; max-width: 18ch; text-wrap: balance; }
+.sous { text-align: center; color: #c9d6cf; margin: 0 auto 1rem; max-width: 52ch; }
+.eventail { display: flex; justify-content: center; padding: 2rem 0 1rem; }
+.eventail svg { width: clamp(90px, 13vw, 170px); margin: 0 -1.6%; transform-origin: 50% 120%; filter: drop-shadow(0 8px 14px rgba(0, 0, 0, .4)); transition: transform .2s; }
+.eventail svg:hover { transform: translateY(-14px) rotate(var(--r)) !important; }
+.bataille { margin-top: 1.6rem; display: grid; grid-template-columns: 1fr auto 1fr; gap: 1.5rem; align-items: center; background: rgba(0, 0, 0, .18); border-radius: 22px; padding: 1.4rem; }
+.bataille .main svg { width: min(250px, 100%); display: block; margin-inline: auto; filter: drop-shadow(0 8px 14px rgba(0, 0, 0, .4)); }
+.milieu { text-align: center; display: grid; gap: .7rem; justify-items: center; }
+.milieu b { font-size: 2.6rem; color: var(--or); line-height: 1; }
+.milieu select, .milieu button { font: 800 .95rem Overpass, sans-serif; border-radius: 999px; padding: .6rem 1.1rem; border: 0; min-height: 44px; }
+.milieu button { background: var(--or); color: #1d1a16; cursor: pointer; }
+.verdict { font-weight: 800; font-size: 1.1rem; max-width: 24ch; }
+@media (max-width: 760px) { .bataille { grid-template-columns: 1fr 1fr; } .milieu { grid-column: 1 / -1; grid-row: 1; } .eventail svg { margin: 0 -4%; } }
+</style>
+</head>
+<body>
+<div class="page">
+ <header class="tete"><span>Le métro des fromages</span><span>Le jeu des 7 familles</span></header>
+ <h1>Dans la famille Persillée, je voudrais le Roquefort.</h1>
+ <p class="sous">Sept lignes, sept familles, 47 cartes. Chaque carte porte le dessin du fromage et ses cinq notes de goût.</p>
+ <div class="eventail" data-role="eventail"></div>
+ <section class="bataille" aria-live="polite">
+  <div class="main" data-role="g"></div>
+  <div class="milieu"><b>VS</b><select data-role="axe" aria-label="Axe comparé"></select><span class="verdict" data-role="verdict"></span><button type="button" data-role="donne">Nouvelle donne</button></div>
+  <div class="main" data-role="d"></div>
+ </section>
+</div>
+<script type="module">
+import { reseau, ordre, AXES, nom, val, carte, ruban } from './commun.js';
+ruban(8);
+const tete = reseau.lignes.map((l) => l.stations.find((s) => ['roquefort', 'comte', 'munster', 'camembert-de-normandie', 'crottin-de-chavignol', 'saint-nectaire', 'brocciu'].includes(s)) || l.stations[0]);
+document.querySelector('[data-role=eventail]').innerHTML = tete.map((s, i) => carte(s).replace('<svg', `<svg style="--r:${(i - 3) * 7}deg;transform:rotate(${(i - 3) * 7}deg) translateY(${Math.abs(i - 3) * 9}px)"`)).join('');
+const axe = document.querySelector('[data-role=axe]');
+axe.innerHTML = AXES.map(([k, t]) => `<option value="${k}">${t}</option>`).join('');
+axe.value = 'piquant_sale';
+let g = 'roquefort', d = 'munster';
+const jouer = () => {
+  const k = axe.value, vg = val(g, k), vd = val(d, k);
+  document.querySelector('[data-role=g]').innerHTML = carte(g, { surligne: k });
+  document.querySelector('[data-role=d]').innerHTML = carte(d, { surligne: k });
+  document.querySelector('[data-role=verdict]').textContent = vg === vd ? 'Égalité !' : `${nom(vg > vd ? g : d)} l'emporte, ${Math.max(vg, vd)} à ${Math.min(vg, vd)}.`;
+};
+axe.addEventListener('change', jouer);
+document.querySelector('[data-role=donne]').addEventListener('click', () => { g = ordre[Math.floor(Math.random() * 47)]; do d = ordre[Math.floor(Math.random() * 47)]; while (d === g); jouer(); });
+jouer();
+</script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+[
+ {
+  "id": "chevre",
+  "nom": "Chèvre",
+  "categorie_inao": "Chèvre",
+  "nombre_stations": 15
+ },
+ {
+  "id": "pressee-non-cuite",
+  "nom": "Pâte pressée non cuite",
+  "categorie_inao": "Pâte pressée non cuite",
+  "nombre_stations": 8
+ },
+ {
+  "id": "persillee",
+  "nom": "Pâte persillée",
+  "categorie_inao": "Pâte persillée",
+  "nombre_stations": 7
+ },
+ {
+  "id": "croute-lavee",
+  "nom": "Pâte molle à croûte lavée",
+  "categorie_inao": "Pâte molle et croûte lavée",
+  "nombre_stations": 7
+ },
+ {
+  "id": "croute-fleurie",
+  "nom": "Pâte molle à croûte fleurie",
+  "categorie_inao": "Pâte molle et croûte fleurie",
+  "nombre_stations": 5
+ },
+ {
+  "id": "pressee-cuite",
+  "nom": "Pâte pressée cuite",
+  "categorie_inao": "Pâte pressée cuite",
+  "nombre_stations": 3
+ },
+ {
+  "id": "frais",
+  "nom": "Fromage frais",
+  "categorie_inao": "autres fromages (frais, blanc, fondu...)",
+  "nombre_stations": 2
+ }
+]

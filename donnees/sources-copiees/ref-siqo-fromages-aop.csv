@@ -1,0 +1,48 @@
+signe_fr,signe_ue,id_categorie_produit,categorie,id_type_produit,classe_ue,secteur,id_appellation,appellation,id_denomination_geo,denomination,produit,idproduit,pro_etat,lib_etat,cvi_douane,reference_produit,comite_national,comite_regional,site_inao,delegation_territoriale_inao,date_extraction
+AOC  ,AOP  ,26,Pâte pressée cuite,6,Fromages,LAITIER,1179,Abondance,1520,Abondance,Abondance,17637,2,Publié,0,,CNAOP,,Mâcon,2 Centre-Est,2025-12-31
+AOC  ,AOP  ,26,Pâte pressée cuite,6,Fromages,LAITIER,404,Beaufort,1521,Beaufort,Beaufort,22661,2,Publié,0,,CNAOP,,Mâcon,2 Centre-Est,2025-12-31
+AOC  ,AOP  ,28,Pâte persillée,6,Fromages,LAITIER,405,Bleu d'Auvergne,1522,Bleu d'Auvergne,Bleu d'Auvergne,4562,2,Publié,0,,CNAOP,,Aurillac,6 Auvergne-Limousin,2025-12-31
+AOC  ,AOP  ,28,Pâte persillée,6,Fromages,LAITIER,406,Bleu des Causses,1523,Bleu des Causses,Bleu des Causses,14230,2,Publié,0,,CNAOP,,Aurillac,6 Auvergne-Limousin,2025-12-31
+AOC  ,AOP  ,28,Pâte persillée,6,Fromages,LAITIER,407,Bleu de Gex haut Jura ou Bleu de Septmoncel,1524,Bleu de Gex haut Jura ou Bleu de Septmoncel,Bleu de Gex haut Jura ou Bleu de Septmoncel,13171,2,Publié,0,,CNAOP,,Dijon,2 Centre-Est,2025-12-31
+AOC  ,AOP  ,29,Pâte molle et croûte fleurie,6,Fromages,LAITIER,408,Brie de Meaux,1525,Brie de Meaux,Brie de Meaux,16167,2,Publié,0,,CNAOP,,Epernay,1 Nord-Est,2025-12-31
+AOC  ,AOP  ,29,Pâte molle et croûte fleurie,6,Fromages,LAITIER,409,Brie de Melun,1526,Brie de Melun,Brie de Melun,16351,2,Publié,0,,CNAOP,,Epernay,1 Nord-Est,2025-12-31
+AOC  ,AOP  ,72,"autres fromages (frais, blanc, fondu...)",6,Fromages,LAITIER,410,Brocciu ou Brocciu Corse,1527,Brocciu,Brocciu,16325,2,Publié,0,,CNAOP,,Corse,3 Sud-Est,2025-12-31
+AOC  ,AOP  ,29,Pâte molle et croûte fleurie,6,Fromages,LAITIER,411,Camembert de Normandie,1528,Camembert de Normandie,Camembert de Normandie,21884,2,Publié,0,,CNAOP,,Caen,8 Ouest,2025-12-31
+AOC  ,AOP  ,25,Pâte pressée non cuite,6,Fromages,LAITIER,412,Cantal ou Fourme de Cantal,1529,Cantal,Cantal ou Fourme de Cantal,15010,2,Publié,0,,CNAOP,,Aurillac,6 Auvergne-Limousin,2025-12-31
+AOC  ,AOP  ,27,Chèvre,6,Fromages,LAITIER,413,Chabichou du Poitou,1530,Chabichou du Poitou,Chabichou du Poitou,16081,2,Publié,0,,CNAOP,,Cognac,5 Aquitaine - Poitou-Charentes,2025-12-31
+AOC  ,AOP  ,26,Pâte pressée cuite,6,Fromages,LAITIER,414,Comté,1531,Comté,Comté,14400,2,Publié,0,,CNAOP,,Dijon,2 Centre-Est,2025-12-31
+AOC  ,AOP  ,29,Pâte molle et croûte fleurie,6,Fromages,LAITIER,415,Chaource,1532,Chaource,Chaource,22317,2,Publié,0,,CNAOP,,Epernay,1 Nord-Est,2025-12-31
+AOC  ,AOP  ,27,Chèvre,6,Fromages,LAITIER,416,Chavignol ou Crottin de Chavignol,1533,Chavignol,Chavignol,16448,2,Publié,0,,CNAOP,,Tours,7 Val de Loire,2025-12-31
+AOC  ,AOP  ,30,Pâte molle et croûte lavée,6,Fromages,LAITIER,417,Epoisses,1534,Epoisses,Epoisses,7148,2,Publié,0,,CNAOP,,Dijon,2 Centre-Est,2025-12-31
+AOC  ,AOP  ,28,Pâte persillée,6,Fromages,LAITIER,418,Fourme d'Ambert,1535,Fourme d'Ambert,Fourme d'Ambert,13163,2,Publié,0,,CNAOP,,Aurillac,6 Auvergne-Limousin,2025-12-31
+AOC  ,AOP  ,25,Pâte pressée non cuite,6,Fromages,LAITIER,419,Laguiole,1536,Laguiole,Laguiole,16326,2,Publié,0,,CNAOP,,Aurillac,6 Auvergne-Limousin,2025-12-31
+AOC  ,AOP  ,30,Pâte molle et croûte lavée,6,Fromages,LAITIER,420,Langres,1537,Langres,Langres,4202,2,Publié,0,,CNAOP,,Dijon,2 Centre-Est,2025-12-31
+AOC  ,AOP  ,30,Pâte molle et croûte lavée,6,Fromages,LAITIER,421,Livarot,1538,Livarot,Livarot,4593,2,Publié,0,,CNAOP,,Caen,8 Ouest,2025-12-31
+AOC  ,AOP  ,30,Pâte molle et croûte lavée,6,Fromages,LAITIER,422,Maroilles ou Marolles,1539,Maroilles ou Marolles,Maroilles ou Marolles,13200,2,Publié,0,,CNAOP,,Epernay,1 Nord-Est,2025-12-31
+AOC  ,AOP  ,30,Pâte molle et croûte lavée,6,Fromages,LAITIER,423,Mont d'Or ou Vacherin du Haut-Doubs ,1540,Mont d'Or,Mont d'Or ou Vacherin du Haut-Doubs,10687,2,Publié,0,,CNAOP,,Dijon,2 Centre-Est,2025-12-31
+AOC  ,AOP  ,30,Pâte molle et croûte lavée,6,Fromages,LAITIER,424,Munster ou Munster Géromé,1541,Munster,Munster,16348,2,Publié,0,,CNAOP,,Epernay,1 Nord-Est,2025-12-31
+AOC  ,AOP  ,29,Pâte molle et croûte fleurie,6,Fromages,LAITIER,425,Neufchâtel,1542,Neufchâtel,Neufchâtel,13169,2,Publié,0,,CNAOP,,Caen,8 Ouest,2025-12-31
+AOC  ,AOP  ,25,Pâte pressée non cuite,6,Fromages,LAITIER,426,Ossau-Iraty,1543,Ossau-Iraty,Ossau-Iraty,13705,2,Publié,0,,CNAOP,,Pau,5 Aquitaine - Poitou-Charentes,2025-12-31
+AOC  ,AOP  ,27,Chèvre,6,Fromages,LAITIER,427,Picodon,1544,Picodon,Picodon,4229,2,Publié,0,,CNAOP,,Valence,3 Sud-Est,2025-12-31
+AOC  ,AOP  ,30,Pâte molle et croûte lavée,6,Fromages,LAITIER,428,Pont-l'Évêque,1545,Pont-l'Évêque,Pont-l'Évêque,13477,2,Publié,0,,CNAOP,,Caen,8 Ouest,2025-12-31
+AOC  ,AOP  ,27,Chèvre,6,Fromages,LAITIER,429,Pouligny-Saint-Pierre,1546,Pouligny-Saint-Pierre,Pouligny-Saint-Pierre,4583,2,Publié,0,,CNAOP,,Tours,7 Val de Loire,2025-12-31
+AOC  ,AOP  ,25,Pâte pressée non cuite,6,Fromages,LAITIER,430,Reblochon ou Reblochon de Savoie,1547,Reblochon ou Reblochon de Savoie,Reblochon ou Reblochon de Savoie,16291,2,Publié,0,,CNAOP,,Mâcon,2 Centre-Est,2025-12-31
+AOC  ,AOP  ,27,Chèvre,6,Fromages,LAITIER,431,Rocamadour,1548,Rocamadour,Rocamadour,13352,2,Publié,0,,CNAOP,,Gaillac,4 Occitanie,2025-12-31
+AOC  ,AOP  ,28,Pâte persillée,6,Fromages,LAITIER,432,Roquefort,1549,Roquefort,Roquefort,17002,2,Publié,0,,CNAOP,,Aurillac,6 Auvergne-Limousin,2025-12-31
+AOC  ,AOP  ,25,Pâte pressée non cuite,6,Fromages,LAITIER,433,Saint-Nectaire,1550,Saint-Nectaire,Saint-Nectaire,24296,2,Publié,0,,CNAOP,,Aurillac,6 Auvergne-Limousin,2025-12-31
+AOC  ,AOP  ,27,Chèvre,6,Fromages,LAITIER,434,Sainte-Maure de Touraine,1551,Sainte-Maure de Touraine,Sainte-Maure de Touraine,16988,2,Publié,0,,CNAOP,,Tours,7 Val de Loire,2025-12-31
+AOC  ,AOP  ,25,Pâte pressée non cuite,6,Fromages,LAITIER,435,Salers,1552,Salers,Salers,16449,2,Publié,0,,CNAOP,,Aurillac,6 Auvergne-Limousin,2025-12-31
+AOC  ,AOP  ,27,Chèvre,6,Fromages,LAITIER,436,Selles-sur-Cher,1553,Selles-sur-Cher,Selles-sur-Cher,13168,2,Publié,0,,CNAOP,,Tours,7 Val de Loire,2025-12-31
+AOC  ,AOP  ,28,Pâte persillée,6,Fromages,LAITIER,442,Bleu du Vercors-Sassenage,1559,Bleu du Vercors-Sassenage,Bleu du Vercors-Sassenage,16082,2,Publié,0,,CNAOP,,Valence,3 Sud-Est,2025-12-31
+AOC  ,AOP  ,27,Chèvre,6,Fromages,LAITIER,443,Valençay,1560,Valençay,Valençay,13170,2,Publié,0,,CNAOP,,Tours,7 Val de Loire,2025-12-31
+AOC  ,AOP  ,27,Chèvre,6,Fromages,LAITIER,444,Pélardon,1561,Pélardon,Pélardon,4532,2,Publié,0,,CNAOP,,Montpellier,4 Occitanie,2025-12-31
+AOC  ,AOP  ,25,Pâte pressée non cuite,6,Fromages,LAITIER,445,Morbier,1562,Morbier,Morbier,13160,2,Publié,0,,CNAOP,,Dijon,2 Centre-Est,2025-12-31
+AOC  ,AOP  ,28,Pâte persillée,6,Fromages,LAITIER,471,Fourme de Montbrison,1589,Fourme de Montbrison,Fourme de Montbrison,22287,2,Publié,0,,CNAOP,,Aurillac,6 Auvergne-Limousin,2025-12-31
+AOC  ,AOP  ,27,Chèvre,6,Fromages,LAITIER,472,Chevrotin,1590,Chevrotin,Chevrotin,13476,2,Publié,0,,CNAOP,,Mâcon,2 Centre-Est,2025-12-31
+AOC  ,AOP  ,25,Pâte pressée non cuite,6,Fromages,LAITIER,476,Tome des Bauges,1595,Tome des Bauges,Tome des Bauges,7886,2,Publié,0,,CNAOP,,Mâcon,2 Centre-Est,2025-12-31
+AOC  ,AOP  ,27,Chèvre,6,Fromages,LAITIER,480,Banon,1601,Banon,Banon,15965,2,Publié,0,,CNAOP,,Avignon,3 Sud-Est,2025-12-31
+AOC  ,AOP  ,27,Chèvre,6,Fromages,LAITIER,596,Mâconnais,1753,Mâconnais,Mâconnais,7110,2,Publié,0,,CNAOP,,Mâcon,2 Centre-Est,2025-12-31
+AOC  ,AOP  ,27,Chèvre,6,Fromages,LAITIER,657,Charolais,1820,Charolais,Charolais,13191,2,Publié,0,,CNAOP,,Mâcon,2 Centre-Est,2025-12-31
+AOC  ,AOP  ,27,Chèvre,6,Fromages,LAITIER,660,Mothais sur feuille,1823,Mothais sur feuille,Mothais sur feuille,4192,2,Publié,0,,CNAOP,,Tours,7 Val de Loire,2025-12-31
+AOC  ,AOP  ,27,Chèvre,6,Fromages,LAITIER,666,Rigotte de Condrieu,1829,Rigotte de Condrieu,Rigotte de Condrieu,16969,2,Publié,0,,CNAOP,,Valence,3 Sud-Est,2025-12-31
+AOC  ,AOP  ,72,"autres fromages (frais, blanc, fondu...)",6,Fromages,LAITIER,728,Brousse du Rove,1891,Brousse du Rove,Brousse du Rove,16353,2,Publié,0,,CNAOP,,La Valette du Var,3 Sud-Est,2025-12-31

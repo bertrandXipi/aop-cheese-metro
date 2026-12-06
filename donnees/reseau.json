@@ -1,0 +1,220 @@
+{
+ "version": 1,
+ "empreinte_entrees": "b3f37c01a8794b1e2a30e2e4eeee93fec2d75a06abf103d9e5beb881bdd993ff",
+ "ponderations": {
+  "axes": 0.7,
+  "accords": 0.2,
+  "lait": 0.1
+ },
+ "lignes": [
+  {
+   "id": "chevre",
+   "stations": [
+    "chevrotin",
+    "charolais",
+    "picodon",
+    "pelardon",
+    "crottin-de-chavignol",
+    "chabichou-du-poitou",
+    "maconnais",
+    "pouligny-saint-pierre",
+    "sainte-maure-de-touraine",
+    "mothais-sur-feuille",
+    "rigotte-de-condrieu",
+    "selles-sur-cher",
+    "valencay",
+    "banon",
+    "rocamadour"
+   ]
+  },
+  {
+   "id": "croute-fleurie",
+   "stations": [
+    "brie-de-meaux",
+    "brie-de-melun",
+    "camembert-de-normandie",
+    "neufchatel",
+    "chaource"
+   ]
+  },
+  {
+   "id": "croute-lavee",
+   "stations": [
+    "langres",
+    "epoisses",
+    "maroilles",
+    "munster",
+    "livarot",
+    "pont-l-eveque",
+    "mont-d-or"
+   ]
+  },
+  {
+   "id": "frais",
+   "stations": [
+    "brocciu",
+    "brousse-du-rove"
+   ]
+  },
+  {
+   "id": "persillee",
+   "stations": [
+    "bleu-de-gex-haut-jura",
+    "bleu-du-vercors-sassenage",
+    "fourme-de-montbrison",
+    "fourme-d-ambert",
+    "bleu-d-auvergne",
+    "bleu-des-causses",
+    "roquefort"
+   ]
+  },
+  {
+   "id": "pressee-cuite",
+   "stations": [
+    "abondance",
+    "comte",
+    "beaufort"
+   ]
+  },
+  {
+   "id": "pressee-non-cuite",
+   "stations": [
+    "ossau-iraty",
+    "laguiole",
+    "cantal",
+    "salers",
+    "saint-nectaire",
+    "tome-des-bauges",
+    "morbier",
+    "reblochon"
+   ]
+  }
+ ],
+ "correspondances": [
+  {
+   "id": "C01",
+   "a": "camembert-de-normandie",
+   "b": "pont-l-eveque",
+   "distance": 0.15,
+   "motif": "texture",
+   "regle": "arbre",
+   "justification": "{'valeur': 'Camembert de Normandie', 'statut': 'sourcé', 'source': 'inao-referentiel-siqo', 'date': '2025-12-31', 'raison': None} – {'valeur': \"Pont-l'Évêque\", 'statut': 'sourcé', 'source': 'inao-referentiel-siqo', 'date': '2025-12-31', 'raison': None} : plus courte liaison entre la ligne croute-fleurie et la ligne croute-lavee encore séparées. Profils de goût très proches : 2 points d'écart sur 20. Accords partagés : cidre ou poiré, eau-de-vie ou marc et fruits frais. Lait de vache des deux côtés."
+  },
+  {
+   "id": "C02",
+   "a": "chevrotin",
+   "b": "morbier",
+   "distance": 0.15,
+   "motif": "texture",
+   "regle": "arbre",
+   "justification": "{'valeur': 'Chevrotin', 'statut': 'sourcé', 'source': 'inao-referentiel-siqo', 'date': '2025-12-31', 'raison': None} – {'valeur': 'Morbier', 'statut': 'sourcé', 'source': 'inao-referentiel-siqo', 'date': '2025-12-31', 'raison': None} : plus courte liaison entre la ligne chevre et la ligne pressee-non-cuite encore séparées. Profils de goût très proches : 0 point d'écart sur 20. Accords partagés : charcuterie, pomme de terre et vin blanc sec. Laits différents : chèvre et vache."
+  },
+  {
+   "id": "C03",
+   "a": "bleu-de-gex-haut-jura",
+   "b": "morbier",
+   "distance": 0.168333,
+   "motif": "texture",
+   "regle": "arbre",
+   "justification": "{'valeur': 'Bleu de Gex haut Jura', 'statut': 'sourcé', 'source': 'inao-referentiel-siqo', 'date': '2025-12-31', 'raison': 'forme de la dénomination « Bleu de Gex haut Jura ou Bleu de Septmoncel » du référentiel'} – {'valeur': 'Morbier', 'statut': 'sourcé', 'source': 'inao-referentiel-siqo', 'date': '2025-12-31', 'raison': None} : plus courte liaison entre la ligne persillee et la ligne pressee-non-cuite encore séparées. Profils de goût très proches : 1 point d'écart sur 20. Accords partagés : pomme de terre et vin blanc sec. Lait de vache des deux côtés."
+  },
+  {
+   "id": "C04",
+   "a": "brie-de-meaux",
+   "b": "fourme-de-montbrison",
+   "distance": 0.168333,
+   "motif": "texture",
+   "regle": "arbre",
+   "justification": "{'valeur': 'Brie de Meaux', 'statut': 'sourcé', 'source': 'inao-referentiel-siqo', 'date': '2025-12-31', 'raison': None} – {'valeur': 'Fourme de Montbrison', 'statut': 'sourcé', 'source': 'inao-referentiel-siqo', 'date': '2025-12-31', 'raison': None} : plus courte liaison entre la ligne croute-fleurie et la ligne persillee encore séparées. Profils de goût très proches : 1 point d'écart sur 20. Accords partagés : fruits secs et noix et vin rouge léger. Lait de vache des deux côtés."
+  },
+  {
+   "id": "C05",
+   "a": "abondance",
+   "b": "morbier",
+   "distance": 0.18,
+   "motif": "gout",
+   "regle": "arbre",
+   "justification": "{'valeur': 'Abondance', 'statut': 'sourcé', 'source': 'inao-referentiel-siqo', 'date': '2025-12-31', 'raison': None} – {'valeur': 'Morbier', 'statut': 'sourcé', 'source': 'inao-referentiel-siqo', 'date': '2025-12-31', 'raison': None} : plus courte liaison entre la ligne pressee-cuite et la ligne pressee-non-cuite encore séparées. Profils de goût à 4 points d'écart sur 20, surtout en fermeté (3 contre 2). Accords partagés : charcuterie, pomme de terre et vin blanc sec. Lait de vache des deux côtés."
+  },
+  {
+   "id": "C06",
+   "a": "bleu-d-auvergne",
+   "b": "brie-de-melun",
+   "distance": 0.185,
+   "motif": "texture",
+   "regle": "voisins",
+   "justification": "{'valeur': \"Bleu d'Auvergne\", 'statut': 'sourcé', 'source': 'inao-referentiel-siqo', 'date': '2025-12-31', 'raison': None} – {'valeur': 'Brie de Melun', 'statut': 'sourcé', 'source': 'inao-referentiel-siqo', 'date': '2025-12-31', 'raison': None} : l'un est le plus proche voisin de l'autre hors de sa ligne. Profils de goût à 3 points d'écart sur 20, surtout en lactique (1 contre 2). Accords partagés : fruits secs et noix, pain de seigle ou complet et vin rouge charpenté. Lait de vache des deux côtés."
+  },
+  {
+   "id": "C07",
+   "a": "bleu-du-vercors-sassenage",
+   "b": "tome-des-bauges",
+   "distance": 0.185,
+   "motif": "gout",
+   "regle": "voisins",
+   "justification": "{'valeur': 'Bleu du Vercors-Sassenage', 'statut': 'sourcé', 'source': 'inao-referentiel-siqo', 'date': '2025-12-31', 'raison': None} – {'valeur': 'Tome des Bauges', 'statut': 'sourcé', 'source': 'inao-referentiel-siqo', 'date': '2025-12-31', 'raison': None} : l'un est le plus proche voisin de l'autre hors de sa ligne. Profils de goût à 3 points d'écart sur 20, surtout en affiné-animal (1 contre 3). Accords partagés : fruits secs et noix, vin blanc sec et vin rouge léger. Lait de vache des deux côtés."
+  },
+  {
+   "id": "C08",
+   "a": "brie-de-meaux",
+   "b": "saint-nectaire",
+   "distance": 0.185,
+   "motif": "gout",
+   "regle": "voisins",
+   "justification": "{'valeur': 'Brie de Meaux', 'statut': 'sourcé', 'source': 'inao-referentiel-siqo', 'date': '2025-12-31', 'raison': None} – {'valeur': 'Saint-Nectaire', 'statut': 'sourcé', 'source': 'inao-referentiel-siqo', 'date': '2025-12-31', 'raison': None} : l'un est le plus proche voisin de l'autre hors de sa ligne. Profils de goût à 3 points d'écart sur 20, surtout en fermeté (1 contre 2). Accords partagés : fruits secs et noix, pain de seigle ou complet et vin rouge léger. Lait de vache des deux côtés."
+  },
+  {
+   "id": "C09",
+   "a": "mont-d-or",
+   "b": "reblochon",
+   "distance": 0.185,
+   "motif": "gout",
+   "regle": "voisins",
+   "justification": "{'valeur': \"Mont d'Or\", 'statut': 'sourcé', 'source': 'inao-referentiel-siqo', 'date': '2025-12-31', 'raison': \"forme de la dénomination « Mont d'Or ou Vacherin du Haut-Doubs » du référentiel\"} – {'valeur': 'Reblochon', 'statut': 'sourcé', 'source': 'inao-referentiel-siqo', 'date': '2025-12-31', 'raison': 'forme de la dénomination « Reblochon ou Reblochon de Savoie » du référentiel'} : l'un est le plus proche voisin de l'autre hors de sa ligne. Profils de goût à 3 points d'écart sur 20, surtout en fermeté (0 contre 1). Accords partagés : charcuterie, pomme de terre et vin blanc sec. Lait de vache des deux côtés."
+  },
+  {
+   "id": "C10",
+   "a": "brie-de-melun",
+   "b": "langres",
+   "distance": 0.2,
+   "motif": "gout",
+   "regle": "voisins",
+   "justification": "{'valeur': 'Brie de Melun', 'statut': 'sourcé', 'source': 'inao-referentiel-siqo', 'date': '2025-12-31', 'raison': None} – {'valeur': 'Langres', 'statut': 'sourcé', 'source': 'inao-referentiel-siqo', 'date': '2025-12-31', 'raison': None} : l'un est le plus proche voisin de l'autre hors de sa ligne. Profils de goût très proches : 0 point d'écart sur 20. Aucun accord en commun. Lait de vache des deux côtés."
+  },
+  {
+   "id": "C11",
+   "a": "chaource",
+   "b": "mothais-sur-feuille",
+   "distance": 0.2,
+   "motif": "texture",
+   "regle": "voisins",
+   "justification": "{'valeur': 'Chaource', 'statut': 'sourcé', 'source': 'inao-referentiel-siqo', 'date': '2025-12-31', 'raison': None} – {'valeur': 'Mothais sur feuille', 'statut': 'sourcé', 'source': 'inao-referentiel-siqo', 'date': '2025-12-31', 'raison': None} : l'un est le plus proche voisin de l'autre hors de sa ligne. Profils de goût très proches : 0 point d'écart sur 20. Accords partagés : fruits frais et vin blanc sec. Laits différents : vache et chèvre."
+  },
+  {
+   "id": "C12",
+   "a": "chaource",
+   "b": "rigotte-de-condrieu",
+   "distance": 0.2,
+   "motif": "texture",
+   "regle": "voisins",
+   "justification": "{'valeur': 'Chaource', 'statut': 'sourcé', 'source': 'inao-referentiel-siqo', 'date': '2025-12-31', 'raison': None} – {'valeur': 'Rigotte de Condrieu', 'statut': 'sourcé', 'source': 'inao-referentiel-siqo', 'date': '2025-12-31', 'raison': None} : l'un est le plus proche voisin de l'autre hors de sa ligne. Profils de goût très proches : 0 point d'écart sur 20. Accords partagés : fruits frais et vin blanc sec. Laits différents : vache et chèvre."
+  },
+  {
+   "id": "C13",
+   "a": "banon",
+   "b": "brousse-du-rove",
+   "distance": 0.26,
+   "motif": "texture",
+   "regle": "arbre",
+   "justification": "{'valeur': 'Banon', 'statut': 'sourcé', 'source': 'inao-referentiel-siqo', 'date': '2025-12-31', 'raison': None} – {'valeur': 'Brousse du Rove', 'statut': 'sourcé', 'source': 'inao-referentiel-siqo', 'date': '2025-12-31', 'raison': None} : plus courte liaison entre la ligne chevre et la ligne frais encore séparées. Profils de goût à 6 points d'écart sur 20, surtout en lactique (2 contre 4). Accords partagés : confiture ou miel, fruits frais et vin blanc sec. Lait de chèvre des deux côtés."
+  }
+ ],
+ "meta": {
+  "nb_correspondances": 13,
+  "dont_arbre": 6,
+  "dont_voisins": 7,
+  "seuil_voisins": 0.2,
+  "max_par_station": 2,
+  "connexe": true
+ }
+}

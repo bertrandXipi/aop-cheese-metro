@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.env*
+__pycache__/
+.DS_Store
+*.log
+# Banc de contrôles (S2) : caches et rapports lourds
+.outils/
+banc/rapports/lighthouse/*.html
+banc/rapports/captures/
+banc/rapports/tmp/
+banc/rapports/temoins/*/lighthouse/
+banc/rapports/temoins/*/captures/
+banc/temoins/cas/
+identite/sources/

@@ -1,0 +1,1162 @@
+[
+ {
+  "url": "https://geo.api.gouv.fr/robots.txt",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 43,
+  "robots_txt_respecte": true,
+  "objet": "robots.txt"
+ },
+ {
+  "url": "https://geo.api.gouv.fr/departements?fields=nom,code,codeRegion",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 5083,
+  "robots_txt_respecte": true,
+  "objet": "Code officiel géographique (departements.json)"
+ },
+ {
+  "url": "https://geo.api.gouv.fr/regions?fields=nom,code",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 653,
+  "robots_txt_respecte": true,
+  "objet": "Code officiel géographique (regions.json)"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/robots.txt",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 4025,
+  "robots_txt_respecte": true,
+  "objet": "robots.txt"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/abondance-17637",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 283744,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO abondance"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/robots.txt",
+  "date": "2026-10-26",
+  "statut_http": 404,
+  "octets": 315,
+  "robots_txt_respecte": true,
+  "objet": "robots.txt absent (aucune restriction)"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-63b62c15-490c-417a-bde8-c73f4f4c4711/telechargement",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 75093,
+  "robots_txt_respecte": true,
+  "objet": "cahier des charges abondance"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/robots.txt",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 4025,
+  "robots_txt_respecte": true,
+  "objet": "robots.txt"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/mothais-sur-feuille-4192",
+  "date": "2026-10-26",
+  "statut_http": 403,
+  "octets": 49878,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO mothais-sur-feuille"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/rechercher-un-produit?search_api_fulltext=Mothais+sur+feuille",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 162993,
+  "robots_txt_respecte": true,
+  "objet": "recherche INAO mothais-sur-feuille"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/robots.txt",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 4025,
+  "robots_txt_respecte": true,
+  "objet": "robots.txt"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/banon-15965",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 301807,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO banon"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/robots.txt",
+  "date": "2026-10-26",
+  "statut_http": 404,
+  "octets": 315,
+  "robots_txt_respecte": true,
+  "objet": "robots.txt absent (aucune restriction)"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-61842710-fdab-4bd0-98ed-79dc950b4a3d/telechargement",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 161792,
+  "robots_txt_respecte": true,
+  "objet": "cahier des charges banon"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/beaufort-22661",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 444119,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO beaufort"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-f7903f6f-258b-447a-b978-cfa35c7a0112/telechargement",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 298254,
+  "robots_txt_respecte": true,
+  "objet": "cahier des charges beaufort"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/bleu-d-auvergne-4562",
+  "date": "2026-10-26",
+  "statut_http": 404,
+  "octets": 49811,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO bleu-d-auvergne"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/rechercher-un-produit?search_api_fulltext=Bleu+d%27Auvergne",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 164731,
+  "robots_txt_respecte": true,
+  "objet": "recherche INAO bleu-d-auvergne"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/bleu-dauvergne-4562",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 692650,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO bleu-d-auvergne"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-710d3e0c-449b-40f1-a1ee-bada81ef7a31/telechargement",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 291204,
+  "robots_txt_respecte": true,
+  "objet": "cahier des charges bleu-d-auvergne"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/bleu-de-gex-haut-jura-ou-bleu-de-septmoncel-13171",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 306430,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO bleu-de-gex-haut-jura"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-284cbb3d-8503-4801-acc2-dcd2bdb9ff8f/telechargement",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 139433,
+  "robots_txt_respecte": true,
+  "objet": "cahier des charges bleu-de-gex-haut-jura"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/bleu-des-causses-14230",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 546851,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO bleu-des-causses"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-4a26bad1-2827-4edb-b58e-b06c876f6781/telechargement",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 179618,
+  "robots_txt_respecte": true,
+  "objet": "cahier des charges bleu-des-causses"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/bleu-du-vercors-sassenage-16082",
+  "date": "2026-10-26",
+  "statut_http": 403,
+  "octets": 49880,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO bleu-du-vercors-sassenage"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/rechercher-un-produit?search_api_fulltext=Bleu+du+Vercors-Sassenage",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 160627,
+  "robots_txt_respecte": true,
+  "objet": "recherche INAO bleu-du-vercors-sassenage"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/bleu-du-vercors-sassenage-24380",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 332751,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO bleu-du-vercors-sassenage"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-06255107-9f99-4fce-8a66-b76a1b2657be/telechargement",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 270878,
+  "robots_txt_respecte": true,
+  "objet": "cahier des charges bleu-du-vercors-sassenage"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/brie-de-meaux-16167",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 585250,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO brie-de-meaux"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-ae0b0910-e850-4bfa-8073-c982f410d0c0/telechargement",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 596701,
+  "robots_txt_respecte": true,
+  "objet": "cahier des charges brie-de-meaux"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/brie-de-melun-16351",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 340134,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO brie-de-melun"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-6210b11a-c4f3-464c-adb6-84c7cf424e35/telechargement",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 502176,
+  "robots_txt_respecte": true,
+  "objet": "cahier des charges brie-de-melun"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/brocciu-16325",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 178177,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO brocciu"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-19c0f164-2a4c-4ca3-b316-c5c57e18f7db/telechargement",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 182943,
+  "robots_txt_respecte": true,
+  "objet": "cahier des charges brocciu"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/brousse-du-rove-16353",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 90786,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO brousse-du-rove"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-2f44ed9d-5a36-43e1-8d03-50914bed5f04/telechargement",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 477577,
+  "robots_txt_respecte": true,
+  "objet": "cahier des charges brousse-du-rove"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/camembert-de-normandie-21884",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 2925700,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO camembert-de-normandie"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-7e7900a5-cc0a-4a58-b5bc-c0a6204c3f20/telechargement",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 207962,
+  "robots_txt_respecte": true,
+  "objet": "cahier des charges camembert-de-normandie"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/cantal-ou-fourme-de-cantal-15010",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 431910,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO cantal"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-820ee4d1-d6a5-49ac-ad77-26b4bcee90a0/telechargement",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 277281,
+  "robots_txt_respecte": true,
+  "objet": "cahier des charges cantal"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/chabichou-du-poitou-16081",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 350164,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO chabichou-du-poitou"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-5e3ac3fc-de33-401d-a82c-b4528803ebef/telechargement",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 123809,
+  "robots_txt_respecte": true,
+  "objet": "cahier des charges chabichou-du-poitou"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/chaource-22317",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 317749,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO chaource"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-c145bd00-ae19-412b-8b9f-9303fc69583d/telechargement",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 192012,
+  "robots_txt_respecte": true,
+  "objet": "cahier des charges chaource"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/charolais-13191",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 249473,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO charolais"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-756e665a-2838-4cef-8e28-04906a1b374d/telechargement",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 241287,
+  "robots_txt_respecte": true,
+  "objet": "cahier des charges charolais"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/chavignol-16448",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 391070,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO crottin-de-chavignol"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-10f7d543-ce73-49ef-b0ce-8eaa6576e2dc/telechargement",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 582198,
+  "robots_txt_respecte": true,
+  "objet": "cahier des charges crottin-de-chavignol"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/chevrotin-13476",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 1538263,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO chevrotin"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-c3b143d1-4c22-49f2-9ff9-1def3bcba296/telechargement",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 171593,
+  "robots_txt_respecte": true,
+  "objet": "cahier des charges chevrotin"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/comte-14400",
+  "date": "2026-10-26",
+  "statut_http": 403,
+  "octets": 49860,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO comte"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/rechercher-un-produit?search_api_fulltext=Comt%C3%A9",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 203940,
+  "robots_txt_respecte": true,
+  "objet": "recherche INAO comte"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/comte-21935",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 1055398,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO comte"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-a5dc2d3a-eff7-49bd-a9c7-387919793b41/telechargement",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 618345,
+  "robots_txt_respecte": true,
+  "objet": "cahier des charges comte"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/epoisses-7148",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 376089,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO epoisses"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/fourme-d-ambert-13163",
+  "date": "2026-10-26",
+  "statut_http": 404,
+  "octets": 49814,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO fourme-d-ambert"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/rechercher-un-produit?search_api_fulltext=Fourme+d%27Ambert",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 161007,
+  "robots_txt_respecte": true,
+  "objet": "recherche INAO fourme-d-ambert"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/fourme-dambert-13163",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 483819,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO fourme-d-ambert"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-f539a44c-6486-49b1-a26e-65af495ee3ff/telechargement",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 282687,
+  "robots_txt_respecte": true,
+  "objet": "cahier des charges fourme-d-ambert"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/fourme-de-montbrison-22287",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 313173,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO fourme-de-montbrison"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-ed0a24fa-0dbd-44b8-8154-591b0b5d271b/telechargement",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 220698,
+  "robots_txt_respecte": true,
+  "objet": "cahier des charges fourme-de-montbrison"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/laguiole-16326",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 417563,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO laguiole"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-90d6b8cf-7708-4493-8879-136160fd5256/telechargement",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 568795,
+  "robots_txt_respecte": true,
+  "objet": "cahier des charges laguiole"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/langres-4202",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 270662,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO langres"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-90ae0fef-68ec-4330-9088-b3629b078c4a/telechargement",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 4901,
+  "robots_txt_respecte": true,
+  "objet": "cahier des charges langres"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/livarot-4593",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 377013,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO livarot"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-d2b230b8-b562-4a36-b87d-77ac5428287f/telechargement",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 150627,
+  "robots_txt_respecte": true,
+  "objet": "cahier des charges livarot"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/maconnais-7110",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 205530,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO maconnais"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/maroilles-ou-marolles-13200",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 373612,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO maroilles"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-d2d8b040-611d-4631-94ed-6dc1141858c6/telechargement",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 242774,
+  "robots_txt_respecte": true,
+  "objet": "cahier des charges maroilles"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/mont-d-or-ou-vacherin-du-haut-doubs-10687",
+  "date": "2026-10-26",
+  "statut_http": 404,
+  "octets": 49835,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO mont-d-or"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/rechercher-un-produit?search_api_fulltext=Mont+d%27Or",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 197121,
+  "robots_txt_respecte": true,
+  "objet": "recherche INAO mont-d-or"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/morbier-13160",
+  "date": "2026-10-26",
+  "statut_http": 403,
+  "octets": 49866,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO morbier"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/rechercher-un-produit?search_api_fulltext=Morbier",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 161854,
+  "robots_txt_respecte": true,
+  "objet": "recherche INAO morbier"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/morbier-21936",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 404018,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO morbier"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-5759f38d-2678-4639-9b82-7d7541359a02/telechargement",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 308951,
+  "robots_txt_respecte": true,
+  "objet": "cahier des charges morbier"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/mothais-sur-feuille-4192",
+  "date": "2026-10-26",
+  "statut_http": 403,
+  "octets": 49878,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO mothais-sur-feuille"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/mothais-sur-feuille-23085",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 91651,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO mothais-sur-feuille"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-f03561cd-cc53-4c44-b94b-838e6a29ccfb/telechargement",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 432570,
+  "robots_txt_respecte": true,
+  "objet": "cahier des charges mothais-sur-feuille"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/munster-16348",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 561588,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO munster"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-4e2c987c-80c8-4071-a5c9-dda91955e185/telechargement",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 266289,
+  "robots_txt_respecte": true,
+  "objet": "cahier des charges munster"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/neufchatel-13169",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 336130,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO neufchatel"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-2d7535ad-1db9-40ae-938b-1ca1a86b34e7/telechargement",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 162639,
+  "robots_txt_respecte": true,
+  "objet": "cahier des charges neufchatel"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/ossau-iraty-13705",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 291918,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO ossau-iraty"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-0fd35bf1-0c5a-4c41-9c9e-dc679224a7ba/telechargement",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 173812,
+  "robots_txt_respecte": true,
+  "objet": "cahier des charges ossau-iraty"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/pelardon-4532",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 558846,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO pelardon"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/picodon-4229",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 385534,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO picodon"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-5a38782c-cfc7-4c37-a3ee-0aee048b1664/telechargement",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 352391,
+  "robots_txt_respecte": true,
+  "objet": "cahier des charges picodon"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/pont-l-eveque-13477",
+  "date": "2026-10-26",
+  "statut_http": 404,
+  "octets": 49810,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO pont-l-eveque"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/rechercher-un-produit?search_api_fulltext=Pont-l%27%C3%89v%C3%AAque",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 161768,
+  "robots_txt_respecte": true,
+  "objet": "recherche INAO pont-l-eveque"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/pont-leveque-13477",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 480099,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO pont-l-eveque"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-ac804943-a1ef-4e58-aec3-f5508ee8f1f8/telechargement",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 322936,
+  "robots_txt_respecte": true,
+  "objet": "cahier des charges pont-l-eveque"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/pouligny-saint-pierre-4583",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 235173,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO pouligny-saint-pierre"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-bfd80968-c68a-4f01-9412-dcc3868d03ec/telechargement",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 62665,
+  "robots_txt_respecte": true,
+  "objet": "cahier des charges pouligny-saint-pierre"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/reblochon-ou-reblochon-de-savoie-16291",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 246858,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO reblochon"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-8edfe34a-d472-4f74-9c4a-8f06b6b3dee2/telechargement",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 548368,
+  "robots_txt_respecte": true,
+  "objet": "cahier des charges reblochon"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/rigotte-de-condrieu-16969",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 216796,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO rigotte-de-condrieu"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-423d5444-b239-4166-96ee-327fe057d3a2/telechargement",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 811321,
+  "robots_txt_respecte": true,
+  "objet": "cahier des charges rigotte-de-condrieu"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/rocamadour-13352",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 321288,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO rocamadour"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-ab406329-e35e-4155-adb7-c276fbba1221/telechargement",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 432772,
+  "robots_txt_respecte": true,
+  "objet": "cahier des charges rocamadour"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/roquefort-17002",
+  "date": "2026-10-26",
+  "statut_http": 403,
+  "octets": 49865,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO roquefort"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/rechercher-un-produit?search_api_fulltext=Roquefort",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 162414,
+  "robots_txt_respecte": true,
+  "objet": "recherche INAO roquefort"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/roquefort-24302",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 528749,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO roquefort"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-56d1c189-14dd-4062-9c4e-805d92aa1bc5/telechargement",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 322886,
+  "robots_txt_respecte": true,
+  "objet": "cahier des charges roquefort"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/saint-nectaire-24296",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 473048,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO saint-nectaire"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-77cf54d6-a0da-46f7-9e10-76f1e8d7f30c/telechargement",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 397711,
+  "robots_txt_respecte": true,
+  "objet": "cahier des charges saint-nectaire"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/sainte-maure-de-touraine-16988",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 312270,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO sainte-maure-de-touraine"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-0044ace0-9759-4aae-a3cf-fe706eac1395/telechargement",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 516120,
+  "robots_txt_respecte": true,
+  "objet": "cahier des charges sainte-maure-de-touraine"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/salers-16449",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 432760,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO salers"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-4d8c1931-0682-4d15-8aa2-1ff06e7c6494/telechargement",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 679455,
+  "robots_txt_respecte": true,
+  "objet": "cahier des charges salers"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/selles-sur-cher-13168",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 397059,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO selles-sur-cher"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-16585dce-91c1-45de-95eb-d935bbe00e3b/telechargement",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 145544,
+  "robots_txt_respecte": true,
+  "objet": "cahier des charges selles-sur-cher"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/tome-des-bauges-7886",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 134393,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO tome-des-bauges"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-e0ce815f-32cb-4e80-8710-d48016527e19/telechargement",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 146863,
+  "robots_txt_respecte": true,
+  "objet": "cahier des charges tome-des-bauges"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/valencay-13170",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 287108,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO valencay"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-a6948b01-108c-494f-8ba7-f9e3f0930356/telechargement",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 137777,
+  "robots_txt_respecte": true,
+  "objet": "cahier des charges valencay"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/robots.txt",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 4025,
+  "robots_txt_respecte": true,
+  "objet": "robots.txt"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/bleu-d-auvergne-4562",
+  "date": "2026-10-26",
+  "statut_http": 404,
+  "octets": 49811,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO bleu-d-auvergne"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/bleu-du-vercors-sassenage-16082",
+  "date": "2026-10-26",
+  "statut_http": 403,
+  "octets": 49881,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO bleu-du-vercors-sassenage"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/comte-14400",
+  "date": "2026-10-26",
+  "statut_http": 403,
+  "octets": 49865,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO comte"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/fourme-d-ambert-13163",
+  "date": "2026-10-26",
+  "statut_http": 404,
+  "octets": 49809,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO fourme-d-ambert"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/mont-d-or-ou-vacherin-du-haut-doubs-10687",
+  "date": "2026-10-26",
+  "statut_http": 404,
+  "octets": 49827,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO mont-d-or"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/mont-dor-ou-vacherin-du-haut-doubs-21970",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 247986,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO mont-d-or"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/robots.txt",
+  "date": "2026-10-26",
+  "statut_http": 404,
+  "octets": 315,
+  "robots_txt_respecte": true,
+  "objet": "robots.txt absent (aucune restriction)"
+ },
+ {
+  "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-df170b14-acad-47fe-9d18-f6aa0f4538bf/telechargement",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 318792,
+  "robots_txt_respecte": true,
+  "objet": "cahier des charges mont-d-or"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/morbier-13160",
+  "date": "2026-10-26",
+  "statut_http": 403,
+  "octets": 49863,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO morbier"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/mothais-sur-feuille-4192",
+  "date": "2026-10-26",
+  "statut_http": 403,
+  "octets": 49877,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO mothais-sur-feuille"
+ },
+ {
+  "url": "http://agriculture.gouv.fr/robots.txt",
+  "date": "2026-10-26",
+  "statut_http": 200,
+  "octets": 2005,
+  "robots_txt_respecte": true,
+  "objet": "robots.txt"
+ },
+ {
+  "url": "http://agriculture.gouv.fr/telecharger/69879?token=7370d20f0d0b10172bcb63f1d863df6c",
+  "date": "2026-10-26",
+  "statut_http": 404,
+  "octets": 30139,
+  "robots_txt_respecte": true,
+  "objet": "cahier des charges pelardon"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/pont-l-eveque-13477",
+  "date": "2026-10-26",
+  "statut_http": 404,
+  "octets": 49810,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO pont-l-eveque"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/roquefort-17002",
+  "date": "2026-10-26",
+  "statut_http": 403,
+  "octets": 49871,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO roquefort"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/robots.txt",
+  "date": "2026-10-27",
+  "statut_http": 200,
+  "octets": 4025,
+  "robots_txt_respecte": true,
+  "objet": "robots.txt"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/mothais-sur-feuille-4192",
+  "date": "2026-10-27",
+  "statut_http": 403,
+  "octets": 49875,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO mothais-sur-feuille"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/robots.txt",
+  "date": "2026-10-27",
+  "statut_http": 200,
+  "octets": 4025,
+  "robots_txt_respecte": true,
+  "objet": "robots.txt"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/bleu-d-auvergne-4562",
+  "date": "2026-10-27",
+  "statut_http": 404,
+  "octets": 49813,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO bleu-d-auvergne"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/bleu-du-vercors-sassenage-16082",
+  "date": "2026-10-27",
+  "statut_http": 403,
+  "octets": 49884,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO bleu-du-vercors-sassenage"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/comte-14400",
+  "date": "2026-10-27",
+  "statut_http": 403,
+  "octets": 49864,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO comte"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/fourme-d-ambert-13163",
+  "date": "2026-10-27",
+  "statut_http": 404,
+  "octets": 49806,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO fourme-d-ambert"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/mont-d-or-ou-vacherin-du-haut-doubs-10687",
+  "date": "2026-10-27",
+  "statut_http": 404,
+  "octets": 49835,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO mont-d-or"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/morbier-13160",
+  "date": "2026-10-27",
+  "statut_http": 403,
+  "octets": 49863,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO morbier"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/mothais-sur-feuille-4192",
+  "date": "2026-10-27",
+  "statut_http": 403,
+  "octets": 49875,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO mothais-sur-feuille"
+ },
+ {
+  "url": "http://agriculture.gouv.fr/robots.txt",
+  "date": "2026-10-27",
+  "statut_http": 200,
+  "octets": 2005,
+  "robots_txt_respecte": true,
+  "objet": "robots.txt"
+ },
+ {
+  "url": "http://agriculture.gouv.fr/telecharger/69879?token=7370d20f0d0b10172bcb63f1d863df6c",
+  "date": "2026-10-27",
+  "statut_http": 404,
+  "octets": 30139,
+  "robots_txt_respecte": true,
+  "objet": "cahier des charges pelardon"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/pont-l-eveque-13477",
+  "date": "2026-10-27",
+  "statut_http": 404,
+  "octets": 49812,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO pont-l-eveque"
+ },
+ {
+  "url": "https://www.inao.gouv.fr/produit/roquefort-17002",
+  "date": "2026-10-27",
+  "statut_http": 403,
+  "octets": 49866,
+  "robots_txt_respecte": true,
+  "objet": "fiche produit INAO roquefort"
+ }
+]

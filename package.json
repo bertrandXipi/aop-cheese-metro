@@ -1,0 +1,15 @@
+{
+  "name": "metro-des-fromages",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Le plan de métro des fromages AOP (pilote local, non publié)",
+  "scripts": {
+    "banc": "bash banc/lancer.sh",
+    "banc:temoins": "bash banc/temoins/lancer-temoins.sh"
+  },
+  "devDependencies": {
+    "axe-core": "4.13.0",
+    "lighthouse": "13.4.0",
+    "playwright": "1.63.0"
+  }
+}

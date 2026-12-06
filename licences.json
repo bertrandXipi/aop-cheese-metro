@@ -1,0 +1,107 @@
+{
+ "date": "2026-10-27",
+ "regle": "Chaque police, icône, dépendance et jeu de données du dépôt figure ici avec sa licence et l'URL de sa source (G15).",
+ "ressources": [
+  {
+   "chemin": "app/icone.svg",
+   "type": "icone",
+   "licence": "CC0-1.0",
+   "url": "app/icone.svg (dessinée pour le projet, aucune source tierce)",
+   "auteur": "projet metro-des-fromages",
+   "note": "pictogramme original : trait de ligne et station"
+  },
+  {
+   "paquet": "playwright",
+   "type": "bibliotheque",
+   "version": "1.63.0",
+   "licence": "Apache-2.0",
+   "url": "https://github.com/microsoft/playwright",
+   "usage": "banc de contrôles uniquement, jamais servi"
+  },
+  {
+   "paquet": "axe-core",
+   "type": "bibliotheque",
+   "version": "4.13.0",
+   "licence": "MPL-2.0",
+   "url": "https://github.com/dequelabs/axe-core",
+   "usage": "banc de contrôles uniquement, jamais servi"
+  },
+  {
+   "paquet": "lighthouse",
+   "type": "bibliotheque",
+   "version": "13.4.0",
+   "licence": "Apache-2.0",
+   "url": "https://github.com/GoogleChrome/lighthouse",
+   "usage": "banc de contrôles uniquement, jamais servi"
+  },
+  {
+   "chemin": "donnees/sources-copiees/ref-siqo-fromages-aop.csv",
+   "type": "donnees",
+   "licence": "Licence Ouverte Etalab 2.0",
+   "url": "https://www.data.gouv.fr/datasets/ (référentiel des produits SIQO, INAO)",
+   "usage": "liste des 47 AOP, familles"
+  },
+  {
+   "chemin": "donnees/sources-copiees/zones-aop.geojson",
+   "type": "donnees",
+   "licence": "Licence Ouverte Etalab 2.0",
+   "url": "https://www.data.gouv.fr/datasets/delimitation-des-aires-geographiques-des-siqo",
+   "usage": "aires INAO, simplifiées dans app/geo/zones-aop.min.geojson",
+   "verifie_le": "2026-10-27 (API data.gouv.fr : license lov2)"
+  },
+  {
+   "chemin": "donnees/sources-copiees/communes-aires-fromages-aop.csv",
+   "type": "donnees",
+   "licence": "Licence Ouverte Etalab 2.0",
+   "url": "https://www.data.gouv.fr/datasets/aires-geographiques-des-aoc-aop",
+   "usage": "communes des aires INAO, régions"
+  },
+  {
+   "chemin": "donnees/sources-copiees/geo/departements.json",
+   "type": "donnees",
+   "licence": "Licence Ouverte Etalab 2.0",
+   "url": "https://geo.api.gouv.fr/departements",
+   "usage": "Code officiel géographique (départements → régions)"
+  },
+  {
+   "chemin": "donnees/sources-copiees/geo/departements-1000m.geojson",
+   "type": "donnees",
+   "licence": "ODbL-1.0",
+   "url": "https://www.data.gouv.fr/datasets/contours-administratifs",
+   "usage": "fond de carte, simplifié dans app/geo/france.min.geojson (base dérivée sous ODbL, attribution © contributeurs OpenStreetMap affichée)",
+   "verifie_le": "2026-10-27 (API data.gouv.fr : license odc-odbl)"
+  },
+  {
+   "chemin": "donnees/sources-copiees/cdc/",
+   "type": "donnees",
+   "licence": "Licence Ouverte Etalab 2.0",
+   "url": "https://info.agriculture.gouv.fr/ (Bulletin officiel du ministère de l'Agriculture)",
+   "usage": "cahiers des charges INAO cités (lait, affinage, saison)",
+   "note": "textes réglementaires publiés au BO"
+  },
+  {
+   "chemin": "donnees/producteurs/",
+   "type": "donnees",
+   "licence": "Licence Ouverte Etalab 2.0",
+   "url": "https://www.inao.gouv.fr/ et sites des syndicats d'AOP (une source par fichier, voir donnees/sources.json)",
+   "usage": "liste des producteurs par AOP, sans téléphone, courriel ni nom de personne",
+   "note": "droits de réutilisation des listes de syndicats NON VÉRIFIÉS : question « droits sur les données » ouverte pour Bertrand"
+  },
+  {
+   "chemin": "https://unpkg.com/maplibre-gl@4.7.1",
+   "type": "bibliotheque",
+   "licence": "BSD-3-Clause",
+   "url": "https://github.com/maplibre/maplibre-gl-js",
+   "auteur": "MapLibre",
+   "note": "carte zoomable de la maquette 1"
+  },
+  {
+   "chemin": "https://tiles.openfreemap.org/styles/positron",
+   "type": "fond-de-carte",
+   "licence": "ODbL (données OpenStreetMap), OpenMapTiles",
+   "url": "https://openfreemap.org",
+   "auteur": "OpenFreeMap, contributeurs OpenStreetMap",
+   "note": "style recoloré à l'exécution, attribution affichée sur la carte"
+  }
+ ]
+}

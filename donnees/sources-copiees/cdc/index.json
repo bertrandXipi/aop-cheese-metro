@@ -1,0 +1,1137 @@
+{
+ "abondance": {
+  "date_consultation": "2026-10-27",
+  "extraction": "pdftotext (poppler) -enc UTF-8, sans mise en page ; courriels et téléphones masqués",
+  "idproduit": "17637",
+  "libelle_cdc": "Cahier des charges de l’appellation d’origine protégée Abondance - BO n°37 du 13 septembre 2018",
+  "liens_section_cdc": [
+   {
+    "libelle": "Arrêté du 29 août 2018 relatif à la modification du cahier des charges de l'appellation d'origine protégée Abondance - JORF n°0205 du 6 septembre 2018 texte n°23",
+    "url": "https://www.legifrance.gouv.fr/affichTexte.do;jsessionid=C1BE98068E48A2742F0039426C2C7DDC.tplgfr35s_1?cidTexte=JORFTEXT000037368058&dateTexte=&oldAction=rechJO&categorieLien=id&idJO=JORFCONT000037367657"
+   },
+   {
+    "libelle": "Cahier des charges de l’appellation d’origine protégée Abondance - BO n°37 du 13 septembre 2018",
+    "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-63b62c15-490c-417a-bde8-c73f4f4c4711/telechargement"
+   }
+  ],
+  "octets_pdf": 75093,
+  "page_inao": "https://www.inao.gouv.fr/produit/abondance-17637",
+  "sha256_pdf": "3f242e25be24f4f3968693c993fbb8d1494e675651ef5f2e5fb253f16567c304",
+  "slug": "abondance",
+  "texte": "donnees/sources-copiees/cdc/abondance.txt",
+  "texte_fiche": "donnees/sources-copiees/fiches-inao/abondance.txt",
+  "url_cdc": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-63b62c15-490c-417a-bde8-c73f4f4c4711/telechargement"
+ },
+ "banon": {
+  "date_consultation": "2026-10-27",
+  "extraction": "pdftotext (poppler) -enc UTF-8, sans mise en page ; courriels et téléphones masqués",
+  "idproduit": "15965",
+  "libelle_cdc": "Cahier des charges associé à l'avis relatif à l'approbation par la Commission européenne de la modification du cahier des charges de l'appellation d'origine protégée Banon - BO n°27 du 03 juillet 2014",
+  "liens_section_cdc": [
+   {
+    "libelle": "Avis relatif à l'approbation par la Commission européenne de la modification du cahier des charges de l'appellation d'origine protégée Banon - JORF n°0150 du 1 juillet 2014 page 10874 texte n°105",
+    "url": "http://www.legifrance.gouv.fr/affichTexte.do;jsessionid=?cidTexte=JORFTEXT000029169025&dateTexte=&oldAction=dernierJO&categorieLien=id"
+   },
+   {
+    "libelle": "Cahier des charges associé à l'avis relatif à l'approbation par la Commission européenne de la modification du cahier des charges de l'appellation d'origine protégée Banon - BO n°27 du 03 juillet 2014",
+    "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-61842710-fdab-4bd0-98ed-79dc950b4a3d/telechargement"
+   },
+   {
+    "libelle": "Règlement d’exécution (UE) 2019/1684 de la Commission du 2 octobre 2019 approuvant une modification non mineure du cahier des charges d’une dénomination enregistrée dans le registre des appellations d’origine protégées et des indications géographiques protégées [Banon (AOP)] - JOUE L 258 du 9 octobre 2019",
+    "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32019R1684&from=FR"
+   },
+   {
+    "libelle": "Avis relatif à l'approbation d'une modification non mineure du cahier des charges par la Commission européenne de la dénomination Banon accompagné du cahier des charges correspondant - BO n°42 du 17 octobre",
+    "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-b0948729-65aa-40fa-b344-6b664d5ecccf/telechargement"
+   }
+  ],
+  "octets_pdf": 161792,
+  "page_inao": "https://www.inao.gouv.fr/produit/banon-15965",
+  "sha256_pdf": "b903e69ca02d0a8e72ee9a545c0eccbff11da30e87dad4bbb9b53f86f0c2fdae",
+  "slug": "banon",
+  "texte": "donnees/sources-copiees/cdc/banon.txt",
+  "texte_fiche": "donnees/sources-copiees/fiches-inao/banon.txt",
+  "url_cdc": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-61842710-fdab-4bd0-98ed-79dc950b4a3d/telechargement"
+ },
+ "beaufort": {
+  "date_consultation": "2026-10-27",
+  "extraction": "pdftotext (poppler) -enc UTF-8, sans mise en page ; courriels et téléphones masqués",
+  "idproduit": "22661",
+  "libelle_cdc": "Cahier des charges de l'AOP Beaufort - BO n°15 du 10 avril 2025",
+  "liens_section_cdc": [
+   {
+    "libelle": "Arrêté du 4 avril 2025 relatif à la modification du cahier des charges de l'appellation d'origine protégée Beaufort - JORF n°0083 du 6 avril 2025 Texte n°60",
+    "url": "https://www.legifrance.gouv.fr/eli/arrete/2025/4/4/AGRT2510188A/jo/texte"
+   },
+   {
+    "libelle": "Cahier des charges de l'AOP Beaufort - BO n°15 du 10 avril 2025",
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-f7903f6f-258b-447a-b978-cfa35c7a0112/telechargement"
+   }
+  ],
+  "octets_pdf": 298254,
+  "page_inao": "https://www.inao.gouv.fr/produit/beaufort-22661",
+  "sha256_pdf": "b9743f5f15fea204f4fb8fe570bb8ce12e4d2847ef911a6c72a24d64d3e6cf43",
+  "slug": "beaufort",
+  "texte": "donnees/sources-copiees/cdc/beaufort.txt",
+  "texte_fiche": "donnees/sources-copiees/fiches-inao/beaufort.txt",
+  "url_cdc": "https://info.agriculture.gouv.fr/boagri/document_administratif-f7903f6f-258b-447a-b978-cfa35c7a0112/telechargement"
+ },
+ "bleu-d-auvergne": {
+  "date_consultation": "2026-10-27",
+  "extraction": "pdftotext (poppler) -enc UTF-8, sans mise en page ; courriels et téléphones masqués",
+  "idproduit": "4562",
+  "libelle_cdc": "Cahier des charges de l'appellation d'origine protégée Bleu d'Auvergne - B.O. n°53 du 29 décembre 2016",
+  "liens_section_cdc": [
+   {
+    "libelle": "Arrêté du 16 décembre 2016 relatif à l'appellation d'origine protégée Bleu d'Auvergne - JORF n°0297 du 22 décembre 2016 texte n°109",
+    "url": "https://www.legifrance.gouv.fr/affichTexte.do;jsessionid=D9534C65BEFC3C6858B3D6FE14FEA39A.tplgfr36s_2?cidTexte=JORFTEXT000033665942&dateTexte=&oldAction=rechJO&categorieLien=id&idJO=JORFCONT000033664602"
+   },
+   {
+    "libelle": "Cahier des charges de l'appellation d'origine protégée Bleu d'Auvergne - B.O. n°53 du 29 décembre 2016",
+    "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-710d3e0c-449b-40f1-a1ee-bada81ef7a31/telechargement"
+   },
+   {
+    "libelle": "Règlement d'exécution (UE) 2017/1931 de la Commission du 17 octobre 2017 approuvant une modification non mineure du cahier des charges d'une dénomination enregistrée dans le registre des appellations d'origine protégées et des indications géographiques protégées [Bleu d'Auvergne (AOP)] - JOUE L 273 du 24 octobre 2017",
+    "url": "http://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32017R1931&from=FR"
+   },
+   {
+    "libelle": "Avis relatif à l'approbation par la Commission européenne de la modification non mineure du cahier des charges de l'appellation d'origine protégée Bleu d'Auvergne accompagné du cahier des charges - B.O. n°43 du 26 octobre 2017",
+    "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-8bf7da2c-9d03-45cd-a4a2-40bb93d884d8/telechargement"
+   }
+  ],
+  "octets_pdf": 291204,
+  "page_inao": "https://www.inao.gouv.fr/produit/bleu-dauvergne-4562",
+  "sha256_pdf": "b38a521c426309392070c5c160eb3253d9fddca4594f9bd94e877cf8ee00a0ce",
+  "slug": "bleu-d-auvergne",
+  "texte": "donnees/sources-copiees/cdc/bleu-d-auvergne.txt",
+  "texte_fiche": "donnees/sources-copiees/fiches-inao/bleu-d-auvergne.txt",
+  "url_cdc": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-710d3e0c-449b-40f1-a1ee-bada81ef7a31/telechargement"
+ },
+ "bleu-de-gex-haut-jura": {
+  "date_consultation": "2026-10-27",
+  "extraction": "pdftotext (poppler) -enc UTF-8, sans mise en page ; courriels et téléphones masqués",
+  "idproduit": "13171",
+  "libelle_cdc": "Cahier des charges associé à l'avis relatif à l'approbation par la Commission européenne de la modification du cahier des charges de l'appellation d'origine protégée Bleu de Gex Haut-Jura/Bleu de Septmoncel - BO n°27 du 03 juillet 2014",
+  "liens_section_cdc": [
+   {
+    "libelle": "Avis relatif à l'approbation par la Commission européenne de la modification du cahier des charges de l'appellation d'origine protégée Bleu de Gex Haut-Jura/Bleu de Septmoncel - JORF n°0150 du 1 juillet 2014 page 10875 texte n°113",
+    "url": "http://www.legifrance.gouv.fr/affichTexte.do;jsessionid=?cidTexte=JORFTEXT000029169042&dateTexte=&oldAction=dernierJO&categorieLien=id"
+   },
+   {
+    "libelle": "Cahier des charges associé à l'avis relatif à l'approbation par la Commission européenne de la modification du cahier des charges de l'appellation d'origine protégée Bleu de Gex Haut-Jura/Bleu de Septmoncel - BO n°27 du 03 juillet 2014",
+    "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-284cbb3d-8503-4801-acc2-dcd2bdb9ff8f/telechargement"
+   }
+  ],
+  "octets_pdf": 139433,
+  "page_inao": "https://www.inao.gouv.fr/produit/bleu-de-gex-haut-jura-ou-bleu-de-septmoncel-13171",
+  "sha256_pdf": "f4ac721d296b8953067ac1e7f3864f9ad54a95bb0e062c33e3f97f328b1c3ad0",
+  "slug": "bleu-de-gex-haut-jura",
+  "texte": "donnees/sources-copiees/cdc/bleu-de-gex-haut-jura.txt",
+  "texte_fiche": "donnees/sources-copiees/fiches-inao/bleu-de-gex-haut-jura.txt",
+  "url_cdc": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-284cbb3d-8503-4801-acc2-dcd2bdb9ff8f/telechargement"
+ },
+ "bleu-des-causses": {
+  "date_consultation": "2026-10-27",
+  "extraction": "pdftotext (poppler) -enc UTF-8, sans mise en page ; courriels et téléphones masqués",
+  "idproduit": "14230",
+  "libelle_cdc": "Cahier des charges de l'appellation d'origine protégée Bleu des Causses, tel que modifié sur proposition de la commission permanente du comité national des appellations laitières, agroalimentaires et forestières de l'Institut national de l'origine et de la qualité - B.O. n°12 du 23 mars 2017",
+  "liens_section_cdc": [
+   {
+    "libelle": "Arrêté du 8 mars 2017 relatif à l'appellation d'origine protégée Bleu des Causses - JORF n°0064 du 16 mars 2017 texte n°29",
+    "url": "https://www.legifrance.gouv.fr/affichTexte.do;jsessionid=1A50050060E83C87A24079E6EA273E4F.tpdila22v_1?cidTexte=JORFTEXT000034195240&dateTexte=&oldAction=rechJO&categorieLien=id&idJO=JORFCONT000034194924"
+   },
+   {
+    "libelle": "Cahier des charges de l'appellation d'origine protégée Bleu des Causses, tel que modifié sur proposition de la commission permanente du comité national des appellations laitières, agroalimentaires et forestières de l'Institut national de l'origine et de la qualité - B.O. n°12 du 23 mars 2017",
+    "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-4a26bad1-2827-4edb-b58e-b06c876f6781/telechargement"
+   },
+   {
+    "libelle": "Règlement d'exécution (UE) 2018/1244 de la Commission du 4 septembre 2018 approuvant une modification non mineure du cahier des charges d'une dénomination enregistrée dans le registre des appellations d'origine protégées et des indications géographiques protégées Bleu des Causses (AOP) - JOUE L 233 du 18 septembre 2018",
+    "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32018R1244&from=FR"
+   },
+   {
+    "libelle": "Avis relatif à l'approbation d'une modification non mineure du cahier des charges par la Commission européenne de la dénomination Bleu des Causses - BO n°39 du 27 septembre 2018",
+    "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-c25d2a07-5901-4fe5-9dfa-4b8910733b14/telechargement"
+   }
+  ],
+  "octets_pdf": 179618,
+  "page_inao": "https://www.inao.gouv.fr/produit/bleu-des-causses-14230",
+  "sha256_pdf": "3229be49109f7216e0b7a74b6fd9777d16f6408d34dac7ee94f4e83fb8316d79",
+  "slug": "bleu-des-causses",
+  "texte": "donnees/sources-copiees/cdc/bleu-des-causses.txt",
+  "texte_fiche": "donnees/sources-copiees/fiches-inao/bleu-des-causses.txt",
+  "url_cdc": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-4a26bad1-2827-4edb-b58e-b06c876f6781/telechargement"
+ },
+ "bleu-du-vercors-sassenage": {
+  "date_consultation": "2026-10-27",
+  "extraction": "pdftotext (poppler) -enc UTF-8, sans mise en page ; courriels et téléphones masqués",
+  "idproduit": "16082",
+  "libelle_cdc": "Cahier des charges modifié de l'AOP Bleu du Vercors - Sassenage - BO n°51 du 18 décembre 2025",
+  "liens_section_cdc": [
+   {
+    "libelle": "Arrêté du 5 décembre 2025 relatif à la modification du cahier des charges de l'appellation d'origine protégée Bleu du Vercors-Sassenage - JORF n°0296 du 18 décembre 2025 Texte n°64",
+    "url": "https://www.legifrance.gouv.fr/eli/arrete/2025/12/5/AGRT2532501A/jo/texte"
+   },
+   {
+    "libelle": "Cahier des charges modifié de l'AOP Bleu du Vercors - Sassenage - BO n°51 du 18 décembre 2025",
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-06255107-9f99-4fce-8a66-b76a1b2657be/telechargement"
+   }
+  ],
+  "octets_pdf": 270878,
+  "page_inao": "https://www.inao.gouv.fr/produit/bleu-du-vercors-sassenage-24380",
+  "sha256_pdf": "17d59f637f1c940c8a86110f910a2c539304a2da09301cb48d56d6a20b3975ee",
+  "slug": "bleu-du-vercors-sassenage",
+  "texte": "donnees/sources-copiees/cdc/bleu-du-vercors-sassenage.txt",
+  "texte_fiche": "donnees/sources-copiees/fiches-inao/bleu-du-vercors-sassenage.txt",
+  "url_cdc": "https://info.agriculture.gouv.fr/boagri/document_administratif-06255107-9f99-4fce-8a66-b76a1b2657be/telechargement"
+ },
+ "brie-de-meaux": {
+  "date_consultation": "2026-10-27",
+  "extraction": "pdftotext (poppler) -enc UTF-8, sans mise en page ; courriels et téléphones masqués",
+  "idproduit": "16167",
+  "libelle_cdc": "Avis relatif à l’approbation par la Commission européenne de la modification du cahier des charges de l'appellation d'origine protégée Brie de Meaux - BO n°41 du 08 octobre 2020",
+  "liens_section_cdc": [
+   {
+    "libelle": "Règlement d’exécution (UE) 2020/1390 de la Commission du 28 septembre 2020 rectifiant le règlement d’exécution (UE) 2020/914 approuvant une modification non mineure du cahier des charges d’une dénomination enregistrée dans le registre des appellations d’origine protégées et des indications géographiques protégées Brie de Meaux (AOP) - JOUE L 321 du 5 octobre 2020",
+    "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32020R1390&from=FR"
+   },
+   {
+    "libelle": "Avis relatif à l’approbation par la Commission européenne de la modification du cahier des charges de l'appellation d'origine protégée Brie de Meaux - BO n°41 du 08 octobre 2020",
+    "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-ae0b0910-e850-4bfa-8073-c982f410d0c0/telechargement"
+   }
+  ],
+  "octets_pdf": 596701,
+  "page_inao": "https://www.inao.gouv.fr/produit/brie-de-meaux-16167",
+  "sha256_pdf": "eea407f71053f22aa167e4574912173e71d8556a2933df277c0dd72cb76ac2a5",
+  "slug": "brie-de-meaux",
+  "texte": "donnees/sources-copiees/cdc/brie-de-meaux.txt",
+  "texte_fiche": "donnees/sources-copiees/fiches-inao/brie-de-meaux.txt",
+  "url_cdc": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-ae0b0910-e850-4bfa-8073-c982f410d0c0/telechargement"
+ },
+ "brie-de-melun": {
+  "date_consultation": "2026-10-27",
+  "extraction": "pdftotext (poppler) -enc UTF-8, sans mise en page ; courriels et téléphones masqués",
+  "idproduit": "16351",
+  "libelle_cdc": "Avis relatif à l'approbation par la Commission européenne d'une modification non mineure du cahier des charges de l'indication géographique protégée Brie de Melun, et cahier des charges associé - BO n°32 du 6 août 2020",
+  "liens_section_cdc": [
+   {
+    "libelle": "Règlement d’exécution (UE) 2020/1103 de la Commission du 22 juillet 2020 approuvant une modification non mineure du cahier des charges d’une dénomination enregistrée dans le registre des appellations d’origine protégées et des indications géographiques protégées Brie de Melun (AOP) - JOUE L 242 du 28 juillet 2020",
+    "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32020R1103&from=FR"
+   },
+   {
+    "libelle": "Avis relatif à l'approbation par la Commission européenne d'une modification non mineure du cahier des charges de l'indication géographique protégée Brie de Melun, et cahier des charges associé - BO n°32 du 6 août 2020",
+    "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-6210b11a-c4f3-464c-adb6-84c7cf424e35/telechargement"
+   }
+  ],
+  "octets_pdf": 502176,
+  "page_inao": "https://www.inao.gouv.fr/produit/brie-de-melun-16351",
+  "sha256_pdf": "aa60cf7d4d91f6d1d3cdb4b348842629ec353c21b8a4cd1d7dc66ac30754ff47",
+  "slug": "brie-de-melun",
+  "texte": "donnees/sources-copiees/cdc/brie-de-melun.txt",
+  "texte_fiche": "donnees/sources-copiees/fiches-inao/brie-de-melun.txt",
+  "url_cdc": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-6210b11a-c4f3-464c-adb6-84c7cf424e35/telechargement"
+ },
+ "brocciu": {
+  "date_consultation": "2026-10-27",
+  "extraction": "pdftotext (poppler) -enc UTF-8, sans mise en page ; courriels et téléphones masqués",
+  "idproduit": "16325",
+  "libelle_cdc": "Cahier des charge relatif à l’appellation d’origine protégée Brocciu corse ou Brocciu homologué par le décret n°2013- 849 du 23 septembre 2013 JORF du 25 septembre 2013 - BO n°39 du 27 septembre 2013",
+  "liens_section_cdc": [
+   {
+    "libelle": "Décret n° 2013-849 du 23 septembre 2013 relatif à l'appellation d'origine protégée Brocciu corse ou Brocciu - JORF n°0223 du 25 septembre 2013 page 15973 texte n°21",
+    "url": "http://www.legifrance.gouv.fr/affichTexte.do;jsessionid=?cidTexte=JORFTEXT000027990193&dateTexte=&oldAction=dernierJO&categorieLien=id"
+   },
+   {
+    "libelle": "Cahier des charge relatif à l’appellation d’origine protégée Brocciu corse ou Brocciu homologué par le décret n°2013- 849 du 23 septembre 2013 JORF du 25 septembre 2013 - BO n°39 du 27 septembre 2013",
+    "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-19c0f164-2a4c-4ca3-b316-c5c57e18f7db/telechargement"
+   }
+  ],
+  "octets_pdf": 182943,
+  "page_inao": "https://www.inao.gouv.fr/produit/brocciu-16325",
+  "sha256_pdf": "7ab995fd42f45d7860edaf2bc596a6723252e06f27df2e498987e404ec9dc1c0",
+  "slug": "brocciu",
+  "texte": "donnees/sources-copiees/cdc/brocciu.txt",
+  "texte_fiche": "donnees/sources-copiees/fiches-inao/brocciu.txt",
+  "url_cdc": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-19c0f164-2a4c-4ca3-b316-c5c57e18f7db/telechargement"
+ },
+ "brousse-du-rove": {
+  "date_consultation": "2026-10-27",
+  "extraction": "pdftotext (poppler) -enc UTF-8, sans mise en page ; courriels et téléphones masqués",
+  "idproduit": "16353",
+  "libelle_cdc": "Cahier des charges de l'appellation d'origine contrôlée Brousse du Rove - BO n°24 du 14 juin 2018",
+  "liens_section_cdc": [
+   {
+    "libelle": "Arrêté du 31 mai 2018 relatif à l'appellation d'origine contrôlée Brousse du Rove - JORF n°0130 du 8 juin 2018 texte n°22",
+    "url": "https://www.legifrance.gouv.fr/eli/arrete/2018/5/31/AGRT1809550A/jo/texte"
+   },
+   {
+    "libelle": "Avis relatif à la demande d'enregistrement en appellation d’origine protégée de la dénomination Brousse du Rove - B.O. n°28 du 12 juillet 2018",
+    "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-8dee76c1-b5bb-4536-9a32-13df82cbe08a/telechargement"
+   },
+   {
+    "libelle": "Cahier des charges de l'appellation d'origine contrôlée Brousse du Rove - BO n°24 du 14 juin 2018",
+    "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-2f44ed9d-5a36-43e1-8d03-50914bed5f04/telechargement"
+   }
+  ],
+  "octets_pdf": 477577,
+  "page_inao": "https://www.inao.gouv.fr/produit/brousse-du-rove-16353",
+  "sha256_pdf": "c6459eb53ebf8997db7a5ab48d1cfbca68b899e0bf80571aad0cfb50b915400e",
+  "slug": "brousse-du-rove",
+  "texte": "donnees/sources-copiees/cdc/brousse-du-rove.txt",
+  "url_cdc": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-2f44ed9d-5a36-43e1-8d03-50914bed5f04/telechargement"
+ },
+ "camembert-de-normandie": {
+  "date_consultation": "2026-10-27",
+  "extraction": "pdftotext (poppler) -enc UTF-8, sans mise en page ; courriels et téléphones masqués",
+  "idproduit": "21884",
+  "libelle_cdc": "Cahier des charges associé au décret n°2013-1059 du 22 novembre 2013 relatif à l’appellation d’origine contrôlée Camembert de Normandie - BO n°48 du 29 novembre 2013",
+  "liens_section_cdc": [
+   {
+    "libelle": "Décret n°2013-1059 du 22 novembre 2013 relatif à l'appellation d'origine contrôlée Camembert de Normandie - JORF n°0273 du 24 novembre 2013 page 19103 texte n°25",
+    "url": "http://www.legifrance.gouv.fr/affichTexte.do;jsessionid=?cidTexte=JORFTEXT000028225105&dateTexte=&oldAction=dernierJO&categorieLien=id"
+   },
+   {
+    "libelle": "Cahier des charges associé au décret n°2013-1059 du 22 novembre 2013 relatif à l’appellation d’origine contrôlée Camembert de Normandie - BO n°48 du 29 novembre 2013",
+    "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-7e7900a5-cc0a-4a58-b5bc-c0a6204c3f20/telechargement"
+   }
+  ],
+  "octets_pdf": 207962,
+  "page_inao": "https://www.inao.gouv.fr/produit/camembert-de-normandie-21884",
+  "sha256_pdf": "b447d41c007986c02557392a4d15889ec85915f05a57b05e2f7055d89f1bf118",
+  "slug": "camembert-de-normandie",
+  "texte": "donnees/sources-copiees/cdc/camembert-de-normandie.txt",
+  "texte_fiche": "donnees/sources-copiees/fiches-inao/camembert-de-normandie.txt",
+  "url_cdc": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-7e7900a5-cc0a-4a58-b5bc-c0a6204c3f20/telechargement"
+ },
+ "cantal": {
+  "date_consultation": "2026-10-27",
+  "extraction": "pdftotext (poppler) -enc UTF-8, sans mise en page ; courriels et téléphones masqués",
+  "idproduit": "15010",
+  "libelle_cdc": "Avis relatif à l'approbation par la Commission européenne de la modification du cahier des charges de l'appellation d'origine protégée Cantal / fourme de Cantal / cantalet - BO n°29 du 16 juillet 2020",
+  "liens_section_cdc": [
+   {
+    "libelle": "Arrêté du 3 janvier 2019 relatif à la modification du cahier des charges de l'appellation d'origine protégée Cantal ou Fourme de Cantal - JORF n°0009 du 11 janvier 2019 texte n°33",
+    "url": "https://www.legifrance.gouv.fr/affichTexte.do;jsessionid=78D3C5DC311461A3BA7D63F0387313FB.tplgfr31s_2?cidTexte=JORFTEXT000037972271&dateTexte=&oldAction=rechJO&categorieLien=id&idJO=JORFCONT000037972008"
+   },
+   {
+    "libelle": "Règlement d’exécution (UE) 2020/861 de la Commission du 16 juin 2020 approuvant une modification non mineure du cahier des charges d’une dénomination enregistrée dans le registre des appellations d’origine protégées et des indications géographiques protégées Cantal ou fourme de Cantal ou cantalet (AOP) - JOUE L 197 du 22 juin 2020",
+    "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32020R0861&from=FR"
+   },
+   {
+    "libelle": "Avis relatif à l'approbation par la Commission européenne de la modification du cahier des charges de l'appellation d'origine protégée Cantal / fourme de Cantal / cantalet - BO n°29 du 16 juillet 2020",
+    "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-820ee4d1-d6a5-49ac-ad77-26b4bcee90a0/telechargement"
+   }
+  ],
+  "octets_pdf": 277281,
+  "page_inao": "https://www.inao.gouv.fr/produit/cantal-ou-fourme-de-cantal-15010",
+  "sha256_pdf": "779fb9ef6524f503cc4521fb45d1e9b36e69d174e4feb71eaa94712be70832e1",
+  "slug": "cantal",
+  "texte": "donnees/sources-copiees/cdc/cantal.txt",
+  "texte_fiche": "donnees/sources-copiees/fiches-inao/cantal.txt",
+  "url_cdc": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-820ee4d1-d6a5-49ac-ad77-26b4bcee90a0/telechargement"
+ },
+ "chabichou-du-poitou": {
+  "date_consultation": "2026-10-27",
+  "extraction": "pdftotext (poppler) -enc UTF-8, sans mise en page ; annexe nominative des périodes transitoires retirée ; courriels et téléphones masqués",
+  "idproduit": "16081",
+  "libelle_cdc": "Cahier des charges de l'appellation d'origine protégée Chabichou du Poitou et périodes transitoires accordées - BO n°03 du 16 janvier 2020",
+  "liens_section_cdc": [
+   {
+    "libelle": "Arrêté du 7 novembre 2018 relatif à la modification du cahier des charges de l'appellation d'origine protégée Chabichou du Poitou - JORF n°0263 du 14 novembre 2018 texte n°36",
+    "url": "https://www.legifrance.gouv.fr/affichTexte.do;jsessionid=17DA197290496900958E8B77A5B0C524.tplgfr34s_2?cidTexte=JORFTEXT000037608430&dateTexte=&oldAction=rechJO&categorieLien=id&idJO=JORFCONT000037608179"
+   },
+   {
+    "libelle": "Cahier des charges de l'appellation d'origine protégée Chabichou du Poitou et périodes transitoires accordées - BO n°03 du 16 janvier 2020",
+    "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-5e3ac3fc-de33-401d-a82c-b4528803ebef/telechargement"
+   },
+   {
+    "libelle": "Arrêté du 24 décembre 2019 modifiant l'arrêté du 7 novembre 2018 relatif à la modification du cahier des charges de l'appellation d'origine protégée Chabichou du Poitou - JORF n°0008 du 10 janvier 2020 texte n°35",
+    "url": "https://www.legifrance.gouv.fr/affichTexte.do;jsessionid=96FDD9AD1B1756875D331D73339ED057.tplgfr28s_3?cidTexte=JORFTEXT000039803961&dateTexte=&oldAction=rechJO&categorieLien=id&idJO=JORFCONT000039803591"
+   }
+  ],
+  "octets_pdf": 123809,
+  "page_inao": "https://www.inao.gouv.fr/produit/chabichou-du-poitou-16081",
+  "sha256_pdf": "0ab03f7b1906902fe49a0e0da5806ccf12ec8693e08ea1b4749a6b24ec12a03c",
+  "slug": "chabichou-du-poitou",
+  "texte": "donnees/sources-copiees/cdc/chabichou-du-poitou.txt",
+  "texte_fiche": "donnees/sources-copiees/fiches-inao/chabichou-du-poitou.txt",
+  "url_cdc": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-5e3ac3fc-de33-401d-a82c-b4528803ebef/telechargement"
+ },
+ "chaource": {
+  "date_consultation": "2026-10-27",
+  "extraction": "pdftotext (poppler) -enc UTF-8, sans mise en page ; courriels et téléphones masqués",
+  "idproduit": "22317",
+  "libelle_cdc": "Cahier des charges associé au décret n°2013-1063 du 25 novembre 2013 relatif à l’appellation d’origine contrôlée Chaource - BO n°48 du 29 novembre 2013",
+  "liens_section_cdc": [
+   {
+    "libelle": "Décret n°2013-1063 du 25 novembre 2013 relatif à l'appellation d'origine contrôlée Chaource - JORF n°0275 du 27 novembre 2013 page 19216 texte n°11",
+    "url": "http://www.legifrance.gouv.fr/affichTexte.do;jsessionid=52F5E4997E24B7501CBCBA8C624C7223.tpdjo09v_3?cidTexte=JORFTEXT000028243069&dateTexte=&oldAction=rechJO&categorieLien=id&idJO=JORFCONT000028242942"
+   },
+   {
+    "libelle": "Cahier des charges associé au décret n°2013-1063 du 25 novembre 2013 relatif à l’appellation d’origine contrôlée Chaource - BO n°48 du 29 novembre 2013",
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-c145bd00-ae19-412b-8b9f-9303fc69583d/telechargement"
+   }
+  ],
+  "octets_pdf": 192012,
+  "page_inao": "https://www.inao.gouv.fr/produit/chaource-22317",
+  "sha256_pdf": "6cb74d1bd3e25d2c0ac8e1eb08fdb889db743c70e59f997fb62d62fcdb492255",
+  "slug": "chaource",
+  "texte": "donnees/sources-copiees/cdc/chaource.txt",
+  "texte_fiche": "donnees/sources-copiees/fiches-inao/chaource.txt",
+  "url_cdc": "https://info.agriculture.gouv.fr/boagri/document_administratif-c145bd00-ae19-412b-8b9f-9303fc69583d/telechargement"
+ },
+ "charolais": {
+  "date_consultation": "2026-10-27",
+  "extraction": "pdftotext (poppler) -enc UTF-8, sans mise en page ; courriels et téléphones masqués",
+  "idproduit": "13191",
+  "libelle_cdc": "Cahier des charges associé à l'avis relatif à l'enregistrement par la Commission européenne en appellation d'origine protégée de la dénomination Charolais - BO n°28 du 10 juillet 2014",
+  "liens_section_cdc": [
+   {
+    "libelle": "Avis relatif à l'enregistrement par la Commission européenne en appellation d'origine protégée de la dénomination Charolais - JORF n°0157 du 9 juillet 2014 page 11397 texte n°131",
+    "url": "http://www.legifrance.gouv.fr/affichTexte.do;jsessionid=?cidTexte=JORFTEXT000029211396&dateTexte=&oldAction=dernierJO&categorieLien=id"
+   },
+   {
+    "libelle": "Cahier des charges associé à l'avis relatif à l'enregistrement par la Commission européenne en appellation d'origine protégée de la dénomination Charolais - BO n°28 du 10 juillet 2014",
+    "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-756e665a-2838-4cef-8e28-04906a1b374d/telechargement"
+   }
+  ],
+  "octets_pdf": 241287,
+  "page_inao": "https://www.inao.gouv.fr/produit/charolais-13191",
+  "sha256_pdf": "7e70549d16726c9e49d025b2509cb801f27dbaea97a4a7e880e40477e2c94bfb",
+  "slug": "charolais",
+  "texte": "donnees/sources-copiees/cdc/charolais.txt",
+  "texte_fiche": "donnees/sources-copiees/fiches-inao/charolais.txt",
+  "url_cdc": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-756e665a-2838-4cef-8e28-04906a1b374d/telechargement"
+ },
+ "chevrotin": {
+  "date_consultation": "2026-10-27",
+  "extraction": "pdftotext (poppler) -enc UTF-8, sans mise en page ; courriels et téléphones masqués",
+  "idproduit": "13476",
+  "libelle_cdc": "Avis relatif à l'approbation par la Commission européenne de la modification du cahier des charges de l'appellation d'origine protégée Chevrotin - BO n°24 du 11 juin 2015",
+  "liens_section_cdc": [
+   {
+    "libelle": "Avis relatif à l'approbation par la Commission européenne de la modification du cahier des charges de l'appellation d'origine protégée Chevrotin - JORF n°0128 du 5 juin 2015 page 9360 texte n°145",
+    "url": "http://www.legifrance.gouv.fr/affichTexte.do;jsessionid=38B0E93D0AE04935C59A6690A78EC5A8.tpdila18v_1?cidTexte=JORFTEXT000030674857&dateTexte=&oldAction=rechJO&categorieLien=id&idJO=JORFCONT000030673079"
+   },
+   {
+    "libelle": "Avis relatif à l'approbation par la Commission européenne de la modification du cahier des charges de l'appellation d'origine protégée Chevrotin - BO n°24 du 11 juin 2015",
+    "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-c3b143d1-4c22-49f2-9ff9-1def3bcba296/telechargement"
+   }
+  ],
+  "octets_pdf": 171593,
+  "page_inao": "https://www.inao.gouv.fr/produit/chevrotin-13476",
+  "sha256_pdf": "7f87de402075fa1f5c662dace4ac375bfd41b55559a4553905b0e9e30bbd41a7",
+  "slug": "chevrotin",
+  "texte": "donnees/sources-copiees/cdc/chevrotin.txt",
+  "texte_fiche": "donnees/sources-copiees/fiches-inao/chevrotin.txt",
+  "url_cdc": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-c3b143d1-4c22-49f2-9ff9-1def3bcba296/telechargement"
+ },
+ "comte": {
+  "date_consultation": "2026-10-27",
+  "extraction": "pdftotext (poppler) -enc UTF-8, sans mise en page ; courriels et téléphones masqués",
+  "idproduit": "14400",
+  "libelle_cdc": "Cahier des charges modifié de l'AOP Comté - BO n°02 du 08 janvier 2026",
+  "liens_section_cdc": [
+   {
+    "libelle": "Arrêté du 18 décembre 2025 relatif à la modification du cahier des charges de l'appellation d'origine protégée Comté - JORF n°0005 du 7 janvier 2026 Texte n°8",
+    "url": "https://www.legifrance.gouv.fr/eli/arrete/2025/12/18/AGRT2533333A/jo/texte"
+   },
+   {
+    "libelle": "Cahier des charges modifié de l'AOP Comté - BO n°02 du 08 janvier 2026",
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-a5dc2d3a-eff7-49bd-a9c7-387919793b41/telechargement"
+   }
+  ],
+  "octets_pdf": 618345,
+  "page_inao": "https://www.inao.gouv.fr/produit/comte-21935",
+  "sha256_pdf": "88f1a0119be145eb74efb257aa8ba6c604931bf0d006737d2f1548cc5a723c2f",
+  "slug": "comte",
+  "texte": "donnees/sources-copiees/cdc/comte.txt",
+  "texte_fiche": "donnees/sources-copiees/fiches-inao/comte.txt",
+  "url_cdc": "https://info.agriculture.gouv.fr/boagri/document_administratif-a5dc2d3a-eff7-49bd-a9c7-387919793b41/telechargement"
+ },
+ "crottin-de-chavignol": {
+  "date_consultation": "2026-10-27",
+  "extraction": "pdftotext (poppler) -enc UTF-8, sans mise en page ; courriels et téléphones masqués",
+  "idproduit": "16448",
+  "libelle_cdc": "Cahier des charges de l'appellation d'origine protégée Crottin de Chavignol ou Chavignol - B.O. n°14 du 31 mars 2022",
+  "liens_section_cdc": [
+   {
+    "libelle": "Arrêté du 21 mars 2022 relatif à la modification du cahier des charges de l'appellation d'origine protégée Crottin de Chavignol ou Chavignol - JORF n°0071 du 25 mars 2022 Texte n°48",
+    "url": "https://www.legifrance.gouv.fr/eli/arrete/2022/3/21/AGRT2203443A/jo/texte"
+   },
+   {
+    "libelle": "Arrêté du 19 décembre 2022 modifiant l'arrêté du 21 mars 2022 relatif à la modification du cahier des charges de l'appellation d'origine protégée Crottin de Chavignol ou Chavignol - JORF n°0298 du 24 décembre 2022 Texte n°86",
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046793281"
+   },
+   {
+    "libelle": "Cahier des charges de l'appellation d'origine protégée Crottin de Chavignol ou Chavignol - B.O. n°14 du 31 mars 2022",
+    "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-10f7d543-ce73-49ef-b0ce-8eaa6576e2dc/telechargement"
+   }
+  ],
+  "octets_pdf": 582198,
+  "page_inao": "https://www.inao.gouv.fr/produit/chavignol-16448",
+  "sha256_pdf": "82e828170c8b4f47100436ce4c93d32ba66bb2aac1a2fa8ae48da33869da7c69",
+  "slug": "crottin-de-chavignol",
+  "texte": "donnees/sources-copiees/cdc/crottin-de-chavignol.txt",
+  "texte_fiche": "donnees/sources-copiees/fiches-inao/crottin-de-chavignol.txt",
+  "url_cdc": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-10f7d543-ce73-49ef-b0ce-8eaa6576e2dc/telechargement"
+ },
+ "epoisses": {
+  "date_consultation": "2026-10-27",
+  "erreur": "aucun téléchargement BO agri dans la section « Cahier des charges » de la fiche INAO ; le lien mène à Légifrance, protégé par un défi anti-robot (Cloudflare) et donc inaccessible à un script",
+  "idproduit": "7148",
+  "liens_section_cdc": [
+   {
+    "libelle": "Accéder au cahier des charges",
+    "url": "http://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000022825025&dateTexte=vig"
+   }
+  ],
+  "page_inao": "https://www.inao.gouv.fr/produit/epoisses-7148",
+  "slug": "epoisses",
+  "texte_fiche": "donnees/sources-copiees/fiches-inao/epoisses.txt"
+ },
+ "fourme-d-ambert": {
+  "date_consultation": "2026-10-27",
+  "extraction": "pdftotext (poppler) -enc UTF-8, sans mise en page ; courriels et téléphones masqués",
+  "idproduit": "13163",
+  "libelle_cdc": "Cahier des charges associé à l'avis relatif à l'approbation par la Commission européenne de la modification du cahier des charges de l'appellation d'origine protégée Fourme d'Ambert - BO n°27 du 03 juillet 2014",
+  "liens_section_cdc": [
+   {
+    "libelle": "Avis relatif à l'approbation par la Commission européenne de la modification du cahier des charges de l'appellation d'origine protégée Fourme d'Ambert - JORF n°0150 du 1 juillet 2014 page 10874 texte n°103",
+    "url": "http://www.legifrance.gouv.fr/affichTexte.do;jsessionid=?cidTexte=JORFTEXT000029169021&dateTexte=&oldAction=dernierJO&categorieLien=id"
+   },
+   {
+    "libelle": "Cahier des charges associé à l'avis relatif à l'approbation par la Commission européenne de la modification du cahier des charges de l'appellation d'origine protégée Fourme d'Ambert - BO n°27 du 03 juillet 2014",
+    "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-f539a44c-6486-49b1-a26e-65af495ee3ff/telechargement"
+   }
+  ],
+  "octets_pdf": 282687,
+  "page_inao": "https://www.inao.gouv.fr/produit/fourme-dambert-13163",
+  "sha256_pdf": "fbeb3a58ce78d916960b5b174dcd48cb3cefa556772a5e7e0542cd764e4a18ee",
+  "slug": "fourme-d-ambert",
+  "texte": "donnees/sources-copiees/cdc/fourme-d-ambert.txt",
+  "texte_fiche": "donnees/sources-copiees/fiches-inao/fourme-d-ambert.txt",
+  "url_cdc": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-f539a44c-6486-49b1-a26e-65af495ee3ff/telechargement"
+ },
+ "fourme-de-montbrison": {
+  "date_consultation": "2026-10-27",
+  "extraction": "pdftotext (poppler) -enc UTF-8, sans mise en page ; courriels et téléphones masqués",
+  "idproduit": "22287",
+  "libelle_cdc": "Cahier des charges modifié de l'AOP Fourme de Montbrison - BO n°7 du 13 février 2025",
+  "liens_section_cdc": [
+   {
+    "libelle": "Arrêté du 5 février 2025 relatif à la modification du cahier des charges de l'appellation d'origine protégée Fourme de Montbrison - JORF n°0034 du 9 février 2025 Texte n°35",
+    "url": "https://www.legifrance.gouv.fr/eli/arrete/2025/2/5/AGRT2502191A/jo/texte"
+   },
+   {
+    "libelle": "Cahier des charges modifié de l'AOP Fourme de Montbrison - BO n°7 du 13 février 2025",
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-ed0a24fa-0dbd-44b8-8154-591b0b5d271b/telechargement"
+   }
+  ],
+  "octets_pdf": 220698,
+  "page_inao": "https://www.inao.gouv.fr/produit/fourme-de-montbrison-22287",
+  "sha256_pdf": "004f1684e1d9126e6a157e022520e928e6b378464671978b0df2d37b931d19d9",
+  "slug": "fourme-de-montbrison",
+  "texte": "donnees/sources-copiees/cdc/fourme-de-montbrison.txt",
+  "texte_fiche": "donnees/sources-copiees/fiches-inao/fourme-de-montbrison.txt",
+  "url_cdc": "https://info.agriculture.gouv.fr/boagri/document_administratif-ed0a24fa-0dbd-44b8-8154-591b0b5d271b/telechargement"
+ },
+ "laguiole": {
+  "date_consultation": "2026-10-27",
+  "extraction": "pdftotext (poppler) -enc UTF-8, sans mise en page ; courriels et téléphones masqués",
+  "idproduit": "16326",
+  "libelle_cdc": "Cahier des charges de l'appellation d'origine protégée Laguiole - BO n°33 du 13 août 2020",
+  "liens_section_cdc": [
+   {
+    "libelle": "Publication du document unique modifié à la suite de l’approbation d’une modification mineure conformément à l’article 53, paragraphe 2, deuxième alinéa, du règlement (UE) n°1151/2012 AOP Laguiole - JOUE C 59 du 19 février 2021",
+    "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:52021XC0219(02)&from=FR"
+   },
+   {
+    "libelle": "Avis relatif à l’approbation par la Commission européenne d’une modification mineure du cahier des charges de l’appellation d’origine protégée (AOP) Laguiole - BO n°13 du 25 mars 2021",
+    "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-65eee511-eef4-4390-930d-364a741c5449/telechargement"
+   },
+   {
+    "libelle": "Arrêté du 31 juillet 2020 relatif à la modification du cahier des charges de l'appellation d'origine protégée Laguiole - JORF n°0196 du 11 août 2020 Texte n°22",
+    "url": "https://www.legifrance.gouv.fr/eli/arrete/2020/7/31/AGRT2018365A/jo/texte"
+   },
+   {
+    "libelle": "Cahier des charges de l'appellation d'origine protégée Laguiole - BO n°33 du 13 août 2020",
+    "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-90d6b8cf-7708-4493-8879-136160fd5256/telechargement"
+   }
+  ],
+  "octets_pdf": 568795,
+  "page_inao": "https://www.inao.gouv.fr/produit/laguiole-16326",
+  "sha256_pdf": "828101d7b506e233b0f96cab65a0601c7f4ba65fe184d105fc5f7a44a71099e3",
+  "slug": "laguiole",
+  "texte": "donnees/sources-copiees/cdc/laguiole.txt",
+  "texte_fiche": "donnees/sources-copiees/fiches-inao/laguiole.txt",
+  "url_cdc": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-90d6b8cf-7708-4493-8879-136160fd5256/telechargement"
+ },
+ "langres": {
+  "date_consultation": "2026-10-27",
+  "erreur": "aucun téléchargement BO agri dans la section « Cahier des charges » de la fiche INAO ; le lien mène à Légifrance, protégé par un défi anti-robot (Cloudflare) et donc inaccessible à un script",
+  "idproduit": "4202",
+  "liens_section_cdc": [
+   {
+    "libelle": "Décret n°2009-48 du 13 janvier 2009 relatif à l'appellation d'origine contrôlée Langres - JORF n°0012 du 15 janvier 2009 page 797 texte n°11",
+    "url": "http://www.legifrance.gouv.fr/affichTexte.do;jsessionid=41710DED325735E396F7095B8D9267AA.tpdjo01v_1?cidTexte=JORFTEXT000020094297&dateTexte=&oldAction=rechJO&categorieLien=id"
+   }
+  ],
+  "page_inao": "https://www.inao.gouv.fr/produit/langres-4202",
+  "slug": "langres",
+  "texte_fiche": "donnees/sources-copiees/fiches-inao/langres.txt"
+ },
+ "livarot": {
+  "date_consultation": "2026-10-27",
+  "extraction": "pdftotext (poppler) -enc UTF-8, sans mise en page ; courriels et téléphones masqués",
+  "idproduit": "4593",
+  "libelle_cdc": "Cahier des charges de l'AOP Livarot - BO n°39 du 25 septembre 2014",
+  "liens_section_cdc": [
+   {
+    "libelle": "Avis relatif à l'approbation par la Commission européenne de la modification du cahier des charges de l'appellation d'origine protégée Livarot - JORF n°0218 du 20 septembre 2014 page 15443 texte n°99",
+    "url": "http://www.legifrance.gouv.fr/affichTexte.do;jsessionid=F6C2D96FECE29379DE4C780AA9653D1F.tpdjo02v_1?cidTexte=JORFTEXT000029476797&dateTexte=&oldAction=rechJO&categorieLien=id&idJO=JORFCONT000029476159"
+   },
+   {
+    "libelle": "Cahier des charges de l'AOP Livarot - BO n°39 du 25 septembre 2014",
+    "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-d2b230b8-b562-4a36-b87d-77ac5428287f/telechargement"
+   }
+  ],
+  "octets_pdf": 150627,
+  "page_inao": "https://www.inao.gouv.fr/produit/livarot-4593",
+  "sha256_pdf": "6e9415ad134186760b4c49777c8f0fe585b5589452264f5f592ba3515fad87c5",
+  "slug": "livarot",
+  "texte": "donnees/sources-copiees/cdc/livarot.txt",
+  "texte_fiche": "donnees/sources-copiees/fiches-inao/livarot.txt",
+  "url_cdc": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-d2b230b8-b562-4a36-b87d-77ac5428287f/telechargement"
+ },
+ "maconnais": {
+  "date_consultation": "2026-10-27",
+  "erreur": "aucun téléchargement BO agri dans la section « Cahier des charges » de la fiche INAO ; le lien mène à Légifrance, protégé par un défi anti-robot (Cloudflare) et donc inaccessible à un script",
+  "idproduit": "7110",
+  "liens_section_cdc": [
+   {
+    "libelle": "Accéder au cahier des charges",
+    "url": "http://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000022408470&dateTexte=vig"
+   }
+  ],
+  "page_inao": "https://www.inao.gouv.fr/produit/maconnais-7110",
+  "slug": "maconnais",
+  "texte_fiche": "donnees/sources-copiees/fiches-inao/maconnais.txt"
+ },
+ "maroilles": {
+  "date_consultation": "2026-10-27",
+  "extraction": "pdftotext (poppler) -enc UTF-8, sans mise en page ; courriels et téléphones masqués",
+  "idproduit": "13200",
+  "libelle_cdc": "Accéder au cahier des charges",
+  "liens_section_cdc": [
+   {
+    "libelle": "Accéder au cahier des charges",
+    "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-d2d8b040-611d-4631-94ed-6dc1141858c6/telechargement"
+   }
+  ],
+  "octets_pdf": 242774,
+  "page_inao": "https://www.inao.gouv.fr/produit/maroilles-ou-marolles-13200",
+  "sha256_pdf": "db5a064d660b0e80d32496634cd4fef6ac8048fa50ca728cd97f9b4064638fbf",
+  "slug": "maroilles",
+  "texte": "donnees/sources-copiees/cdc/maroilles.txt",
+  "texte_fiche": "donnees/sources-copiees/fiches-inao/maroilles.txt",
+  "url_cdc": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-d2d8b040-611d-4631-94ed-6dc1141858c6/telechargement"
+ },
+ "mont-d-or": {
+  "date_consultation": "2026-10-27",
+  "extraction": "pdftotext (poppler) -enc UTF-8, sans mise en page ; courriels et téléphones masqués",
+  "idproduit": "10687",
+  "libelle_cdc": "Cahier des charges modifié de l'appellation d'origine protégée Mont d'Or ou Vacherin du Haut-Doubs - BO n°03 du 15 janvier 2026",
+  "liens_section_cdc": [
+   {
+    "libelle": "Arrêté du 18 décembre 2025 relatif à la modification du cahier des charges de l'appellation d'origine protégée Mont d'Or ou Vacherin du Haut-Doubs NOR : AGRT2533335 - JORF n°0007 du 9 janvier 2026 Texte n°14",
+    "url": "https://www.legifrance.gouv.fr/eli/arrete/2025/12/18/AGRT2533335A/jo/texte"
+   },
+   {
+    "libelle": "Cahier des charges modifié de l'appellation d'origine protégée Mont d'Or ou Vacherin du Haut-Doubs - BO n°03 du 15 janvier 2026",
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-df170b14-acad-47fe-9d18-f6aa0f4538bf/telechargement"
+   }
+  ],
+  "octets_pdf": 318792,
+  "page_inao": "https://www.inao.gouv.fr/produit/mont-dor-ou-vacherin-du-haut-doubs-21970",
+  "sha256_pdf": "f186e686f623facaef2e9e4eeaa09f6983e87651ac1726846a739386b5ffbfcf",
+  "slug": "mont-d-or",
+  "texte": "donnees/sources-copiees/cdc/mont-d-or.txt",
+  "texte_fiche": "donnees/sources-copiees/fiches-inao/mont-d-or.txt",
+  "url_cdc": "https://info.agriculture.gouv.fr/boagri/document_administratif-df170b14-acad-47fe-9d18-f6aa0f4538bf/telechargement"
+ },
+ "morbier": {
+  "date_consultation": "2026-10-27",
+  "extraction": "pdftotext (poppler) -enc UTF-8, sans mise en page ; courriels et téléphones masqués",
+  "idproduit": "13160",
+  "libelle_cdc": "Cahier des charges modifié de l'AOP Morbier - BO n°02 du 08 janvier 2026",
+  "liens_section_cdc": [
+   {
+    "libelle": "Arrêté du 18 décembre 2025 relatif à la modification du cahier des charges de l'appellation d'origine protégée Morbier - JORF n°0005 du 7 janvier 2026 Texte n°9",
+    "url": "https://www.legifrance.gouv.fr/eli/arrete/2025/12/18/AGRT2533334A/jo/texte"
+   },
+   {
+    "libelle": "Cahier des charges modifié de l'AOP Morbier - BO n°02 du 08 janvier 2026",
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-5759f38d-2678-4639-9b82-7d7541359a02/telechargement"
+   }
+  ],
+  "octets_pdf": 308951,
+  "page_inao": "https://www.inao.gouv.fr/produit/morbier-21936",
+  "sha256_pdf": "1e8f25aa98d7e1530a796b74470e5725dd0c2359a7c51c3be0515ed5f60b6616",
+  "slug": "morbier",
+  "texte": "donnees/sources-copiees/cdc/morbier.txt",
+  "texte_fiche": "donnees/sources-copiees/fiches-inao/morbier.txt",
+  "url_cdc": "https://info.agriculture.gouv.fr/boagri/document_administratif-5759f38d-2678-4639-9b82-7d7541359a02/telechargement"
+ },
+ "mothais-sur-feuille": {
+  "date_consultation": "2026-10-27",
+  "extraction": "pdftotext (poppler) -enc UTF-8, sans mise en page ; annexe nominative des périodes transitoires retirée ; courriels et téléphones masqués",
+  "idproduit": "4192",
+  "libelle_cdc": "Avis relatif à l'enregistrement en AOP, par la commission européenne, de la dénomination Mothais sur feuille - BO n°26 du 25 juin 2026",
+  "liens_section_cdc": [
+   {
+    "libelle": "Règlement d’exécution (UE) 2026/1276 de la Commission du 4 juin 2026 enregistrant l’indication géographique Mothais sur feuille (AOP) dans le registre des indications géographiques de l’Union conformément au règlement (UE) 2024/1143 du Parlement européen et du Conseil - JOUE JO L, 2026/1276 du 11 juin 2026",
+    "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=OJ:L_202601276"
+   },
+   {
+    "libelle": "Avis relatif à l'enregistrement en AOP, par la commission européenne, de la dénomination Mothais sur feuille - BO n°26 du 25 juin 2026",
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-f03561cd-cc53-4c44-b94b-838e6a29ccfb/telechargement"
+   }
+  ],
+  "octets_pdf": 432570,
+  "page_inao": "https://www.inao.gouv.fr/produit/mothais-sur-feuille-23085",
+  "sha256_pdf": "0379fae8a61b93ff79fb59fbed5983ec023ecd67907e21f17132b920beabdc10",
+  "slug": "mothais-sur-feuille",
+  "texte": "donnees/sources-copiees/cdc/mothais-sur-feuille.txt",
+  "url_cdc": "https://info.agriculture.gouv.fr/boagri/document_administratif-f03561cd-cc53-4c44-b94b-838e6a29ccfb/telechargement"
+ },
+ "munster": {
+  "date_consultation": "2026-10-27",
+  "extraction": "document Word (docx) : texte des paragraphes de word/document.xml (zipfile, bibliothèque standard) ; annexe nominative des périodes transitoires retirée ; courriels et téléphones masqués",
+  "idproduit": "16348",
+  "libelle_cdc": "Cahier des charges de l'appellation d'origine protégée Munster ou Munster-Géromé et périodes transitoires accordées - BO n°31 du 1er août 2019",
+  "liens_section_cdc": [
+   {
+    "libelle": "Arrêté du 8 novembre 2018 relatif à la modification du cahier des charges de l'appellation d'origine protégée Munster ou Munster-Géromé - JORF n°0269 du 21 novembre 2018 texte n°21",
+    "url": "https://www.legifrance.gouv.fr/affichTexte.do;jsessionid=6384D9775E4795518F5CA03F0BF1808E.tplgfr29s_2?cidTexte=JORFTEXT000037627490&dateTexte=&oldAction=rechJO&categorieLien=id&idJO=JORFCONT000037627150"
+   },
+   {
+    "libelle": "Cahier des charges de l'appellation d'origine protégée Munster ou Munster-Géromé et périodes transitoires accordées - BO n°31 du 1er août 2019",
+    "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-4e2c987c-80c8-4071-a5c9-dda91955e185/telechargement"
+   },
+   {
+    "libelle": "Arrêté du 18 juillet 2019 modifiant l'arrêté du 8 novembre 2018 relatif à la modification du cahier des charges de l'appellation d'origine protégée Munster ou Munster-Géromé - JORF n°0172 du 26 juillet 2019 texte n°75",
+    "url": "https://www.legifrance.gouv.fr/affichTexte.do;jsessionid=658486650A064FD284F8ECCBAD0A5035.tplgfr38s_1?cidTexte=JORFTEXT000038822080&dateTexte=&oldAction=rechJO&categorieLien=id&idJO=JORFCONT000038821228"
+   },
+   {
+    "libelle": "Cahier des charges de l'appellation d'origine protégée Munster ou Munster-Géromé - BO n°49 du 6 décembre 2018",
+    "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-240db8dc-da02-49a7-bae5-865ef67f88c6/telechargement"
+   }
+  ],
+  "octets_pdf": 266289,
+  "page_inao": "https://www.inao.gouv.fr/produit/munster-16348",
+  "sha256_pdf": "104a6380b0e4dee9883b1e6ab8e2e39aae9101985313974b3cd53bb114859100",
+  "slug": "munster",
+  "texte": "donnees/sources-copiees/cdc/munster.txt",
+  "texte_fiche": "donnees/sources-copiees/fiches-inao/munster.txt",
+  "url_cdc": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-4e2c987c-80c8-4071-a5c9-dda91955e185/telechargement"
+ },
+ "neufchatel": {
+  "date_consultation": "2026-10-27",
+  "extraction": "pdftotext (poppler) -enc UTF-8, sans mise en page ; courriels et téléphones masqués",
+  "idproduit": "13169",
+  "libelle_cdc": "Cahier des charges associé à l'avis relatif à l'approbation par la Commission européenne de la modification du cahier des charges de l'appellation d'origine protégée Neufchâtel - BO n°27 du 03 juillet 2014",
+  "liens_section_cdc": [
+   {
+    "libelle": "Avis relatif à l'approbation par la Commission européenne de la modification du cahier des charges de l'appellation d'origine protégée Neufchâtel - JORF n°0150 du 1 juillet 2014 page 10875 texte n°111",
+    "url": "http://www.legifrance.gouv.fr/affichTexte.do;jsessionid=?cidTexte=JORFTEXT000029169037&dateTexte=&oldAction=dernierJO&categorieLien=id"
+   },
+   {
+    "libelle": "Cahier des charges associé à l'avis relatif à l'approbation par la Commission européenne de la modification du cahier des charges de l'appellation d'origine protégée Neufchâtel - BO n°27 du 03 juillet 2014",
+    "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-2d7535ad-1db9-40ae-938b-1ca1a86b34e7/telechargement"
+   }
+  ],
+  "octets_pdf": 162639,
+  "page_inao": "https://www.inao.gouv.fr/produit/neufchatel-13169",
+  "sha256_pdf": "7c10429d198c0f83a9904757505b8f98697c2f74138de63dc2d375a9b5a82072",
+  "slug": "neufchatel",
+  "texte": "donnees/sources-copiees/cdc/neufchatel.txt",
+  "texte_fiche": "donnees/sources-copiees/fiches-inao/neufchatel.txt",
+  "url_cdc": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-2d7535ad-1db9-40ae-938b-1ca1a86b34e7/telechargement"
+ },
+ "ossau-iraty": {
+  "date_consultation": "2026-10-27",
+  "extraction": "pdftotext (poppler) -enc UTF-8, sans mise en page ; courriels et téléphones masqués",
+  "idproduit": "13705",
+  "libelle_cdc": "Cahier des charges de l'AOP Ossau-Iraty - BO n°10 du 05 mars 2015",
+  "liens_section_cdc": [
+   {
+    "libelle": "Cahier des charges de l'AOP Ossau-Iraty - BO n°10 du 05 mars 2015",
+    "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-0fd35bf1-0c5a-4c41-9c9e-dc679224a7ba/telechargement"
+   },
+   {
+    "libelle": "Décret n°2015-1225 du 2 octobre 2015 relatif à l'appellation d'origine protégée Ossau-Iraty - JORF n°0230 du 4 octobre 2015 page 18014 texte n°16",
+    "url": "http://www.legifrance.gouv.fr/affichTexte.do;jsessionid=91CF6B7F106BA480E7E270A1166E286C.tpdila14v_3?cidTexte=JORFTEXT000031260163&dateTexte=&oldAction=rechJO&categorieLien=id&idJO=JORFCONT000031259799"
+   }
+  ],
+  "octets_pdf": 173812,
+  "page_inao": "https://www.inao.gouv.fr/produit/ossau-iraty-13705",
+  "sha256_pdf": "1286f84bc99c195a15f4b2ac56eb3354bdddac18c1baa001865ff187f16e8b0b",
+  "slug": "ossau-iraty",
+  "texte": "donnees/sources-copiees/cdc/ossau-iraty.txt",
+  "texte_fiche": "donnees/sources-copiees/fiches-inao/ossau-iraty.txt",
+  "url_cdc": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-0fd35bf1-0c5a-4c41-9c9e-dc679224a7ba/telechargement"
+ },
+ "pelardon": {
+  "date_consultation": "2026-10-27",
+  "erreur": "téléchargement du cahier des charges en échec ou fichier non PDF (tous les liens BO agri essayés)",
+  "idproduit": "4532",
+  "liens_section_cdc": [
+   {
+    "libelle": "Décret n° 2011-1605 du 21 novembre 2011 relatif à l'appellation d'origine contrôlée Pélardon - JORF n°0271 du 23 novembre 2011 page 19653 texte n°20",
+    "url": "http://www.legifrance.gouv.fr/affichTexte.do;jsessionid=FD5CA968E6C19639B0438E3D8BB494A7.tpdjo17v_1?cidTexte=JORFTEXT000024831809&dateTexte=&oldAction=rechJO&categorieLien=id"
+   },
+   {
+    "libelle": "Cahiers des charges des appelations d’origines suivantes (en lien, le JORF ; pour les cahiers des charges eux-mêmes, cliquer sur le titre ci-dessus) : Banon, Béa du Roussillon, Selles-sur-Cher et Pélardon - BO n°47 du 25 novembre 2011",
+    "url": "http://agriculture.gouv.fr/telecharger/69879?token=7370d20f0d0b10172bcb63f1d863df6c"
+   }
+  ],
+  "page_inao": "https://www.inao.gouv.fr/produit/pelardon-4532",
+  "slug": "pelardon",
+  "texte_fiche": "donnees/sources-copiees/fiches-inao/pelardon.txt"
+ },
+ "picodon": {
+  "date_consultation": "2026-10-27",
+  "extraction": "pdftotext (poppler) -enc UTF-8, sans mise en page ; courriels et téléphones masqués",
+  "idproduit": "4229",
+  "libelle_cdc": "Cahier des charges de l'appellation d'origine protégée Picodon - B.O. n°10 du 03 mars 2016",
+  "liens_section_cdc": [
+   {
+    "libelle": "Arrêté du 17 février 2016 relatif à l'appellation d'origine protégée Picodon - JORF n°0048 du 26 février 2016 texte n°35",
+    "url": "https://www.legifrance.gouv.fr/affichTexte.do;jsessionid=CF9DDE6DE2B0F4B0E0A4487854D771D0.tpdila21v_3?cidTexte=JORFTEXT000032107149&dateTexte=&oldAction=rechJO&categorieLien=id&idJO=JORFCONT000032106756"
+   },
+   {
+    "libelle": "Cahier des charges de l'appellation d'origine protégée Picodon - B.O. n°10 du 03 mars 2016",
+    "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-5a38782c-cfc7-4c37-a3ee-0aee048b1664/telechargement"
+   }
+  ],
+  "octets_pdf": 352391,
+  "page_inao": "https://www.inao.gouv.fr/produit/picodon-4229",
+  "sha256_pdf": "594ba110d6923abd28e4512532d44dda464853f30377aeae52ec73faa1fb98dd",
+  "slug": "picodon",
+  "texte": "donnees/sources-copiees/cdc/picodon.txt",
+  "texte_fiche": "donnees/sources-copiees/fiches-inao/picodon.txt",
+  "url_cdc": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-5a38782c-cfc7-4c37-a3ee-0aee048b1664/telechargement"
+ },
+ "pont-l-eveque": {
+  "date_consultation": "2026-10-27",
+  "extraction": "pdftotext (poppler) -enc UTF-8, sans mise en page ; courriels et téléphones masqués",
+  "idproduit": "13477",
+  "libelle_cdc": "Avis relatif à l'approbation par la Commission européenne de la modification du cahier des charges de l'appellation d'origine protégée Pont-l'Evêque - BO n°24 du 11 juin 2015",
+  "liens_section_cdc": [
+   {
+    "libelle": "Avis relatif à l'approbation par la Commission européenne de la modification du cahier des charges de l'appellation d'origine protégée Pont-l'Evêque - JORF n°0128 du 5 juin 2015 page 9360 texte n°146",
+    "url": "http://www.legifrance.gouv.fr/affichTexte.do;jsessionid=38B0E93D0AE04935C59A6690A78EC5A8.tpdila18v_1?cidTexte=JORFTEXT000030674859&dateTexte=&oldAction=rechJO&categorieLien=id&idJO=JORFCONT000030673079"
+   },
+   {
+    "libelle": "Avis relatif à l'approbation par la Commission européenne de la modification du cahier des charges de l'appellation d'origine protégée Pont-l'Evêque - BO n°24 du 11 juin 2015",
+    "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-ac804943-a1ef-4e58-aec3-f5508ee8f1f8/telechargement"
+   }
+  ],
+  "octets_pdf": 322936,
+  "page_inao": "https://www.inao.gouv.fr/produit/pont-leveque-13477",
+  "sha256_pdf": "9fa4336b5f349d8a66426a632204f5b5a04ef9c80e1754ee56dddd36396f5926",
+  "slug": "pont-l-eveque",
+  "texte": "donnees/sources-copiees/cdc/pont-l-eveque.txt",
+  "texte_fiche": "donnees/sources-copiees/fiches-inao/pont-l-eveque.txt",
+  "url_cdc": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-ac804943-a1ef-4e58-aec3-f5508ee8f1f8/telechargement"
+ },
+ "pouligny-saint-pierre": {
+  "date_consultation": "2026-10-27",
+  "extraction": "pdftotext (poppler) -enc UTF-8, sans mise en page ; courriels et téléphones masqués",
+  "idproduit": "4583",
+  "libelle_cdc": "Cahier des charges de l'appellation d'origine protégée Pouligny Saint-Pierre - BO n°50 du 13 décembre 2018",
+  "liens_section_cdc": [
+   {
+    "libelle": "Arrêté du 22 novembre 2018 relatif à la modification du cahier des charges de l'appellation d'origine protégée Pouligny-Saint-Pierre - JORF n°0284 du 8 décembre 2018 texte n°27",
+    "url": "https://www.legifrance.gouv.fr/affichTexte.do;jsessionid=7D6340ACFD9FBE0DE870A4797267B578.tplgfr33s_2?cidTexte=JORFTEXT000037782247&dateTexte=&oldAction=rechJO&categorieLien=id&idJO=JORFCONT000037779507"
+   },
+   {
+    "libelle": "Cahier des charges de l'appellation d'origine protégée Pouligny Saint-Pierre - BO n°50 du 13 décembre 2018",
+    "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-bfd80968-c68a-4f01-9412-dcc3868d03ec/telechargement"
+   }
+  ],
+  "octets_pdf": 62665,
+  "page_inao": "https://www.inao.gouv.fr/produit/pouligny-saint-pierre-4583",
+  "sha256_pdf": "5ba3449264baa7607d8c711b6bf80c66f25e5bd2ac2b90f99e2e9704e0deb9c7",
+  "slug": "pouligny-saint-pierre",
+  "texte": "donnees/sources-copiees/cdc/pouligny-saint-pierre.txt",
+  "texte_fiche": "donnees/sources-copiees/fiches-inao/pouligny-saint-pierre.txt",
+  "url_cdc": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-bfd80968-c68a-4f01-9412-dcc3868d03ec/telechargement"
+ },
+ "reblochon": {
+  "date_consultation": "2026-10-27",
+  "extraction": "pdftotext (poppler) -enc UTF-8, sans mise en page ; courriels et téléphones masqués",
+  "idproduit": "16291",
+  "libelle_cdc": "Cahier des charges de l'appellation d'origine protégée Reblochon ou Reblochon de Savoie - BO n°33 du 13 août 2020",
+  "liens_section_cdc": [
+   {
+    "libelle": "Arrêté du 31 juillet 2020 relatif à la modification du cahier des charges de l'appellation d'origine protégée Reblochon ou Reblochon de Savoie - JORF n°0194 du 8 août 2020 Texte n°44",
+    "url": "https://www.legifrance.gouv.fr/eli/arrete/2020/7/31/AGRT2018367A/jo/texte"
+   },
+   {
+    "libelle": "Avis relatif à l’approbation par la Commission européenne d’une modification mineure du cahier des charges de l’appellation d’origine protégée (AOP) Reblochon ou Reblochon de Savoie - BO n°52 du 24 décembre 2020",
+    "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-a8f0bf91-2522-4a77-9fea-7c7022f1b965/telechargement"
+   },
+   {
+    "libelle": "Cahier des charges de l'appellation d'origine protégée Reblochon ou Reblochon de Savoie - BO n°33 du 13 août 2020",
+    "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-8edfe34a-d472-4f74-9c4a-8f06b6b3dee2/telechargement"
+   }
+  ],
+  "octets_pdf": 548368,
+  "page_inao": "https://www.inao.gouv.fr/produit/reblochon-ou-reblochon-de-savoie-16291",
+  "sha256_pdf": "b5a86dcdfb3edd8b61eafe1494a1bbc571e564f8c1afae2db50465ba3b6fd28d",
+  "slug": "reblochon",
+  "texte": "donnees/sources-copiees/cdc/reblochon.txt",
+  "texte_fiche": "donnees/sources-copiees/fiches-inao/reblochon.txt",
+  "url_cdc": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-8edfe34a-d472-4f74-9c4a-8f06b6b3dee2/telechargement"
+ },
+ "rigotte-de-condrieu": {
+  "date_consultation": "2026-10-27",
+  "extraction": "pdftotext (poppler) -enc UTF-8, sans mise en page ; courriels et téléphones masqués",
+  "idproduit": "16969",
+  "libelle_cdc": "Cahier des charges de l'appellation d'origine protégée Rigotte de Condrieu homologué par l'arrêté du 21 mars 2022 publié au JORF du 29 mars 2022 - B.O. n°16 du 14 avril 2022",
+  "liens_section_cdc": [
+   {
+    "libelle": "Publication du document unique modifié à la suite de l’approbation d’une modification mineure conformément à l’article 53, paragraphe 2, deuxième alinéa, du règlement (UE) n°1151/2012 AOP Rigotte de Condrieu - JOUE C 312 du 17 août 2022",
+    "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:52022XC0817(01)&from=FR"
+   },
+   {
+    "libelle": "Avis relatif à l'approbation par la Commission européenne d'une modification mineure du cahier des charges de l'appellation d'origine protégée (AOP) Rigotte de Condrieu - BO n°35 du 25 août 2022",
+    "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-f1dc6375-40b9-48e4-a4dc-929b43bf2b63/telechargement"
+   },
+   {
+    "libelle": "Arrêté du 21 mars 2022 relatif à la modification du cahier des charges de l'appellation d'origine protégée Rigotte de Condrieu - JORF n°0074 du 29 mars 2022 Texte n°18",
+    "url": "https://www.legifrance.gouv.fr/eli/arrete/2022/3/21/AGRT2203442A/jo/texte"
+   },
+   {
+    "libelle": "Cahier des charges de l'appellation d'origine protégée Rigotte de Condrieu homologué par l'arrêté du 21 mars 2022 publié au JORF du 29 mars 2022 - B.O. n°16 du 14 avril 2022",
+    "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-423d5444-b239-4166-96ee-327fe057d3a2/telechargement"
+   }
+  ],
+  "octets_pdf": 811321,
+  "page_inao": "https://www.inao.gouv.fr/produit/rigotte-de-condrieu-16969",
+  "sha256_pdf": "f71c3f166358be782768c5826ca714ac7d4e2a90a528a85047f2c9b834e00c3e",
+  "slug": "rigotte-de-condrieu",
+  "texte": "donnees/sources-copiees/cdc/rigotte-de-condrieu.txt",
+  "texte_fiche": "donnees/sources-copiees/fiches-inao/rigotte-de-condrieu.txt",
+  "url_cdc": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-423d5444-b239-4166-96ee-327fe057d3a2/telechargement"
+ },
+ "rocamadour": {
+  "date_consultation": "2026-10-27",
+  "extraction": "pdftotext (poppler) -enc UTF-8, sans mise en page ; courriels et téléphones masqués",
+  "idproduit": "13352",
+  "libelle_cdc": "Cahier des charges relatif à l'appellation d'origine protégée Rocamadour - BO n°42 du 16 octobre 2014",
+  "liens_section_cdc": [
+   {
+    "libelle": "Décret n°2014-1150 du 7 octobre 2014 relatif à l'appellation d'origine protégée Rocamadour - JORF n°0234 du 9 octobre 2014 page 16409 texte n°30",
+    "url": "http://www.legifrance.gouv.fr/affichTexte.do;jsessionid=?cidTexte=JORFTEXT000029555727&dateTexte=&oldAction=dernierJO&categorieLien=id"
+   },
+   {
+    "libelle": "Cahier des charges relatif à l'appellation d'origine protégée Rocamadour - BO n°42 du 16 octobre 2014",
+    "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-ab406329-e35e-4155-adb7-c276fbba1221/telechargement"
+   }
+  ],
+  "octets_pdf": 432772,
+  "page_inao": "https://www.inao.gouv.fr/produit/rocamadour-13352",
+  "sha256_pdf": "0a2a3f6effd121323c9fce282c7d7b2f81d7d5941556fb5b0dc496d1a7b161d1",
+  "slug": "rocamadour",
+  "texte": "donnees/sources-copiees/cdc/rocamadour.txt",
+  "texte_fiche": "donnees/sources-copiees/fiches-inao/rocamadour.txt",
+  "url_cdc": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-ab406329-e35e-4155-adb7-c276fbba1221/telechargement"
+ },
+ "roquefort": {
+  "date_consultation": "2026-10-27",
+  "extraction": "pdftotext (poppler) -enc UTF-8, sans mise en page ; courriels et téléphones masqués",
+  "idproduit": "17002",
+  "libelle_cdc": "Cahier des charges modifié de l'AOP Roquefort - BO n°07 du 12 février 2026",
+  "liens_section_cdc": [
+   {
+    "libelle": "Règlement d'exécution (UE) 2019/1347 de la Commission du 8 août 2019 approuvant une modification non mineure du cahier des charges d'une dénomination enregistrée dans le registre des appellations d'origine protégées et des indications géographiques protégées AOP Roquefort - JOUE L 214 du 16 août 2019",
+    "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32019R1347&from=FR"
+   },
+   {
+    "libelle": "Avis relatif à l’approbation par la Commission européenne de la modification du cahier des charges de l'appellation d'origine protégée Roquefort - BO n°36 du 5 septembre",
+    "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-7e081ea2-74ab-45b3-a706-bea722d445ff/telechargement"
+   },
+   {
+    "libelle": "Arrêté du 6 février 2026 relatif à la modification du cahier des charges de l'appellation d'origine protégée Roquefort - JORF n°0035 du 11 février 2026 Texte n°10",
+    "url": "https://www.legifrance.gouv.fr/eli/arrete/2026/2/6/AGRT2603038A/jo/texte"
+   },
+   {
+    "libelle": "Cahier des charges modifié de l'AOP Roquefort - BO n°07 du 12 février 2026",
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-56d1c189-14dd-4062-9c4e-805d92aa1bc5/telechargement"
+   }
+  ],
+  "octets_pdf": 322886,
+  "page_inao": "https://www.inao.gouv.fr/produit/roquefort-24302",
+  "sha256_pdf": "6db23242daae5ed5411028089b779c3067486a3ac8e177d7b5fc0534a7eba198",
+  "slug": "roquefort",
+  "texte": "donnees/sources-copiees/cdc/roquefort.txt",
+  "texte_fiche": "donnees/sources-copiees/fiches-inao/roquefort.txt",
+  "url_cdc": "https://info.agriculture.gouv.fr/boagri/document_administratif-56d1c189-14dd-4062-9c4e-805d92aa1bc5/telechargement"
+ },
+ "saint-nectaire": {
+  "date_consultation": "2026-10-27",
+  "extraction": "pdftotext (poppler) -enc UTF-8, sans mise en page ; courriels et téléphones masqués",
+  "idproduit": "24296",
+  "libelle_cdc": "Cahier des charges modifié de l'AOP Saint-Nectaire, homologué par l’arrêté du 6 novembre 2025 relatif à la modification du cahier des charges de l'appellation d'origine protégée Saint-Nectaire - BO n°47 du 20 novembre 2025",
+  "liens_section_cdc": [
+   {
+    "libelle": "Arrêté du 6 novembre 2025 relatif à la modification du cahier des charges de l'appellation d'origine protégée Saint-Nectaire - JORF n°0271 du 19 novembre 2025 Texte n°21",
+    "url": "https://www.legifrance.gouv.fr/eli/arrete/2025/11/6/AGRT2527197A/jo/texte"
+   },
+   {
+    "libelle": "Cahier des charges modifié de l'AOP Saint-Nectaire, homologué par l’arrêté du 6 novembre 2025 relatif à la modification du cahier des charges de l'appellation d'origine protégée Saint-Nectaire - BO n°47 du 20 novembre 2025",
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-77cf54d6-a0da-46f7-9e10-76f1e8d7f30c/telechargement"
+   }
+  ],
+  "octets_pdf": 397711,
+  "page_inao": "https://www.inao.gouv.fr/produit/saint-nectaire-24296",
+  "sha256_pdf": "9296e13b83ee26427ac217fbc9bae8213684ee7b8e44d3d047632e1664ed5697",
+  "slug": "saint-nectaire",
+  "texte": "donnees/sources-copiees/cdc/saint-nectaire.txt",
+  "texte_fiche": "donnees/sources-copiees/fiches-inao/saint-nectaire.txt",
+  "url_cdc": "https://info.agriculture.gouv.fr/boagri/document_administratif-77cf54d6-a0da-46f7-9e10-76f1e8d7f30c/telechargement"
+ },
+ "sainte-maure-de-touraine": {
+  "date_consultation": "2026-10-27",
+  "extraction": "pdftotext (poppler) -enc UTF-8, sans mise en page ; courriels et téléphones masqués",
+  "idproduit": "16988",
+  "libelle_cdc": "Cahier des charges de l'appellation d'origine protégée Sainte-Maure de Touraine, homologué par l'arrêté du 17 novembre 2021 publié au JORF du 27 novembre 2021 - BO n°49 du 2 décembre 2021",
+  "liens_section_cdc": [
+   {
+    "libelle": "Arrêté du 17 novembre 2021 relatif à la modification du cahier des charges de l'appellation d'origine protégée Sainte-Maure de Touraine - JORF n°0276 du 27 novembre 2021 Texte n°20",
+    "url": "https://www.legifrance.gouv.fr/eli/arrete/2021/11/17/AGRT2129609A/jo/texte"
+   },
+   {
+    "libelle": "Avis relatif à l’approbation par la Commission européenne d’une modification mineure du cahier des charges de l’appellation d’origine protégée AOP Sainte-Maure de Touraine - B.O. n°17 du 21 avril 2022",
+    "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-4d854f83-20c5-42cd-aa1b-897832d47ca6/telechargement"
+   },
+   {
+    "libelle": "Cahier des charges de l'appellation d'origine protégée Sainte-Maure de Touraine, homologué par l'arrêté du 17 novembre 2021 publié au JORF du 27 novembre 2021 - BO n°49 du 2 décembre 2021",
+    "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-0044ace0-9759-4aae-a3cf-fe706eac1395/telechargement"
+   }
+  ],
+  "octets_pdf": 516120,
+  "page_inao": "https://www.inao.gouv.fr/produit/sainte-maure-de-touraine-16988",
+  "sha256_pdf": "589db077cc78c86e5b2a9b6b3bd373ec53b85d7b09ff55e64b147aceb0271a94",
+  "slug": "sainte-maure-de-touraine",
+  "texte": "donnees/sources-copiees/cdc/sainte-maure-de-touraine.txt",
+  "texte_fiche": "donnees/sources-copiees/fiches-inao/sainte-maure-de-touraine.txt",
+  "url_cdc": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-0044ace0-9759-4aae-a3cf-fe706eac1395/telechargement"
+ },
+ "salers": {
+  "date_consultation": "2026-10-27",
+  "extraction": "pdftotext (poppler) -enc UTF-8, sans mise en page ; courriels et téléphones masqués",
+  "idproduit": "16449",
+  "libelle_cdc": "Avis relatif à l’approbation par la Commission européenne d’une modification non mineure du cahier des charges de l’appellation d’origine protégée Salers - BO n°8 du 23 février 2023",
+  "liens_section_cdc": [
+   {
+    "libelle": "Décret du 14 mars 2000 relatif à l'appellation d'origine contrôlée « Salers » - J.O n° 65 du 17 Mars 2000",
+    "url": "http://www.legifrance.gouv.fr/WAspad/UnTexteDeJorf?numjo=ECOC9900189D"
+   },
+   {
+    "libelle": "Décret n° 2008-356 du 15 avril 2008 portant suppression de l'obligation d'apposition du logo spécifique aux appellations d'origine contrôlées (AOC) fromagères - JORF n°0091 du 17 avril 2008 page 6396 texte n° 37",
+    "url": "http://www.legifrance.gouv.fr/affichTexte.do;jsessionid=?cidTexte=JORFTEXT000018656340&dateTexte=&oldAction=rechJO"
+   },
+   {
+    "libelle": "Règlement d’exécution (UE) 2023/1 de la Commission du 21 décembre 2022 approuvant une modification non mineure du cahier des charges d’une dénomination enregistrée dans le registre des appellations d’origine protégées et des indications géographiques protégées Salers (AOP) - JOUE L 1 du 3 janvier 2023",
+    "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/PDF/?uri=CELEX:32023R0001&from=FR"
+   },
+   {
+    "libelle": "Avis relatif à l’approbation par la Commission européenne d’une modification non mineure du cahier des charges de l’appellation d’origine protégée Salers - BO n°8 du 23 février 2023",
+    "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-4d8c1931-0682-4d15-8aa2-1ff06e7c6494/telechargement"
+   }
+  ],
+  "octets_pdf": 679455,
+  "page_inao": "https://www.inao.gouv.fr/produit/salers-16449",
+  "sha256_pdf": "25209d40782891af7045aafab16ae5f56891a7f283f6cdb262517ceeae7b3e33",
+  "slug": "salers",
+  "texte": "donnees/sources-copiees/cdc/salers.txt",
+  "texte_fiche": "donnees/sources-copiees/fiches-inao/salers.txt",
+  "url_cdc": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-4d8c1931-0682-4d15-8aa2-1ff06e7c6494/telechargement"
+ },
+ "selles-sur-cher": {
+  "date_consultation": "2026-10-27",
+  "extraction": "pdftotext (poppler) -enc UTF-8, sans mise en page ; courriels et téléphones masqués",
+  "idproduit": "13168",
+  "libelle_cdc": "Cahier des charges à l'avis relatif à l'approbation par la Commission européenne de la modification du cahier des charges de l'appellation d'origine protégée Selles-sur-Cher - BO n°27 du 03 juillet 2014",
+  "liens_section_cdc": [
+   {
+    "libelle": "Avis relatif à l'approbation par la Commission européenne de la modification du cahier des charges de l'appellation d'origine protégée Selles-sur-Cher - JORF n°0150 du 1 juillet 2014 page 10875 texte n°110",
+    "url": "http://www.legifrance.gouv.fr/affichTexte.do;jsessionid=?cidTexte=JORFTEXT000029169035&dateTexte=&oldAction=dernierJO&categorieLien=id"
+   },
+   {
+    "libelle": "Cahier des charges à l'avis relatif à l'approbation par la Commission européenne de la modification du cahier des charges de l'appellation d'origine protégée Selles-sur-Cher - BO n°27 du 03 juillet 2014",
+    "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-16585dce-91c1-45de-95eb-d935bbe00e3b/telechargement"
+   }
+  ],
+  "octets_pdf": 145544,
+  "page_inao": "https://www.inao.gouv.fr/produit/selles-sur-cher-13168",
+  "sha256_pdf": "c215bbaa6a46a30f8f2133e21b200731e23249d8f563857d744ff3fd789ceb30",
+  "slug": "selles-sur-cher",
+  "texte": "donnees/sources-copiees/cdc/selles-sur-cher.txt",
+  "texte_fiche": "donnees/sources-copiees/fiches-inao/selles-sur-cher.txt",
+  "url_cdc": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-16585dce-91c1-45de-95eb-d935bbe00e3b/telechargement"
+ },
+ "tome-des-bauges": {
+  "date_consultation": "2026-10-27",
+  "extraction": "pdftotext (poppler) -enc UTF-8, sans mise en page ; courriels et téléphones masqués",
+  "idproduit": "7886",
+  "libelle_cdc": "Cahier des charges Tome des Bauges - BO n°14 du 02 avril 2015",
+  "liens_section_cdc": [
+   {
+    "libelle": "Décret n°2015-347 du 26 mars 2015 relatif à l'appellation d'origine protégée Tome des Bauges - JORF n°0074 du 28 mars 2015 page 5631 texte n°49",
+    "url": "http://legifrance.gouv.fr/affichTexte.do;jsessionid=EFB504724E7B2131CD04323DD9C799F5.tpdila13v_1?cidTexte=JORFTEXT000030405491&dateTexte=&oldAction=rechJO&categorieLien=id&idJO=JORFCONT000030405039"
+   },
+   {
+    "libelle": "Cahier des charges Tome des Bauges - BO n°14 du 02 avril 2015",
+    "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-e0ce815f-32cb-4e80-8710-d48016527e19/telechargement"
+   }
+  ],
+  "octets_pdf": 146863,
+  "page_inao": "https://www.inao.gouv.fr/produit/tome-des-bauges-7886",
+  "sha256_pdf": "fe8a9ac638b8797dfb80963ca522fa61d58e7acb155fe60e81a4827d99985d5c",
+  "slug": "tome-des-bauges",
+  "texte": "donnees/sources-copiees/cdc/tome-des-bauges.txt",
+  "texte_fiche": "donnees/sources-copiees/fiches-inao/tome-des-bauges.txt",
+  "url_cdc": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-e0ce815f-32cb-4e80-8710-d48016527e19/telechargement"
+ },
+ "valencay": {
+  "date_consultation": "2026-10-27",
+  "extraction": "pdftotext (poppler) -enc UTF-8, sans mise en page ; courriels et téléphones masqués",
+  "idproduit": "13170",
+  "libelle_cdc": "Cahier des charges associé à l'avis relatif à l'approbation par la Commission européenne de la modification du cahier des charges de l'appellation d'origine protégée Valençay - BO n°27 du 03 juillet 2014",
+  "liens_section_cdc": [
+   {
+    "libelle": "Avis relatif à l'approbation par la Commission européenne de la modification du cahier des charges de l'appellation d'origine protégée Valençay - JORF n°0150 du 1 juillet 2014 page 10875 texte n°112",
+    "url": "http://www.legifrance.gouv.fr/affichTexte.do;jsessionid=?cidTexte=JORFTEXT000029169039&dateTexte=&oldAction=dernierJO&categorieLien=id"
+   },
+   {
+    "libelle": "Cahier des charges associé à l'avis relatif à l'approbation par la Commission européenne de la modification du cahier des charges de l'appellation d'origine protégée Valençay - BO n°27 du 03 juillet 2014",
+    "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-a6948b01-108c-494f-8ba7-f9e3f0930356/telechargement"
+   },
+   {
+    "libelle": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/historique",
+    "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-a6948b01-108c-494f-8ba7-f9e3f0930356"
+   }
+  ],
+  "octets_pdf": 137777,
+  "page_inao": "https://www.inao.gouv.fr/produit/valencay-13170",
+  "sha256_pdf": "4ee15c2dc544c7633fd6e1d2b676b88995c66616f44c56d18a2e7c602d678272",
+  "slug": "valencay",
+  "texte": "donnees/sources-copiees/cdc/valencay.txt",
+  "texte_fiche": "donnees/sources-copiees/fiches-inao/valencay.txt",
+  "url_cdc": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-a6948b01-108c-494f-8ba7-f9e3f0930356/telechargement"
+ }
+}

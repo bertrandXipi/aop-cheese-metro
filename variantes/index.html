@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Variantes — Le métro des fromages</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="../app/icone.svg" type="image/svg+xml">
+<style>
+ :root { --papier: #fbf7ee; --encre: #1d1a16; --douce: #5b544b; --trait: #d9d0c1; }
+ body { margin: 0; background: var(--papier); color: var(--encre); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+ header { padding: 1.5rem 1rem .5rem; max-width: 1400px; margin: 0 auto; }
+ h1 { margin: 0 0 .3rem; font-size: 1.5rem; }
+ p { margin: 0; color: var(--douce); max-width: 70ch; }
+ .planche { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 1.2rem; padding: 1rem; max-width: 1400px; margin: 0 auto; }
+ figure { margin: 0; background: #fff; border: 1px solid var(--trait); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; }
+ iframe { width: 100%; height: 560px; border: 0; display: block; background: var(--papier); }
+ figcaption { padding: .8rem 1rem 1rem; border-top: 1px solid var(--trait); }
+ figcaption strong { display: block; font-size: 1.05rem; }
+ figcaption a { color: var(--encre); font-weight: 600; }
+ .reco { display: inline-block; margin-left: .4rem; padding: .05rem .5rem; border-radius: 999px; background: var(--encre); color: var(--papier); font-size: .72rem; vertical-align: middle; }
+</style>
+</head>
+<body>
+<header>
+ <h1>Trois variantes graphiques</h1>
+ <p>Le même plan, calculé une seule fois par le moteur, habillé de trois façons. Chaque vignette est l'app complète : on peut cliquer, chercher, tracer un itinéraire.</p>
+</header>
+<main class="planche">
+ <figure><iframe src="metro/index.html?vue=plan" title="Variante métro" loading="lazy"></iframe>
+  <figcaption><strong>Métro <span class="reco">recommandée</span></strong>Couleurs franches, correspondances en double trait, lecture immédiate « plan de transport ». La plus partageable en vignette. <a href="metro/index.html">Ouvrir</a></figcaption></figure>
+ <figure><iframe src="ancienne/index.html?vue=plan" title="Variante carte ancienne" loading="lazy"></iframe>
+  <figcaption><strong>Carte ancienne</strong>Papier vieilli, encre sépia, cartouche d'atlas et rose des vents. Raconte le terroir et le patrimoine, très « fromager ». <a href="ancienne/index.html">Ouvrir</a></figcaption></figure>
+ <figure><iframe src="minimal/index.html?vue=plan" title="Variante minimale" loading="lazy"></iframe>
+  <figcaption><strong>Minimale</strong>Fond blanc, tracés fins, stations-points, correspondances en pointillé. Sobre, éditoriale, s'intègre dans une page de marque. <a href="minimal/index.html">Ouvrir</a></figcaption></figure>
+</main>
+</body>
+</html>

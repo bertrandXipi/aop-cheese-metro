@@ -1,0 +1,712 @@
+{
+ "source": "https://static.data.gouv.fr/resources/referentiel-des-produits-sous-signe-officiel-didentification-de-la-qualite-et-de-lorigine-siqo/20251231-153733/2025-12-31-inao-ref-produit-siqo.csv",
+ "date": "2026-10-26",
+ "aop": [
+  {
+   "slug": "abondance",
+   "nom": "Abondance",
+   "appellation": "Abondance",
+   "lait": [
+    "vache"
+   ],
+   "categorie": "Pâte pressée cuite",
+   "pate": "Pâte pressée cuite",
+   "id_denomination": 1520,
+   "communes": 179,
+   "delegation_inao": "Centre-Est",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  },
+  {
+   "slug": "banon",
+   "nom": "Banon",
+   "appellation": "Banon",
+   "lait": [
+    "chèvre"
+   ],
+   "categorie": "Chèvre",
+   "pate": "Fromage de chèvre",
+   "id_denomination": 1601,
+   "communes": 179,
+   "delegation_inao": "Sud-Est",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  },
+  {
+   "slug": "beaufort",
+   "nom": "Beaufort",
+   "appellation": "Beaufort",
+   "lait": [
+    "vache"
+   ],
+   "categorie": "Pâte pressée cuite",
+   "pate": "Pâte pressée cuite",
+   "id_denomination": 1521,
+   "communes": 113,
+   "delegation_inao": "Centre-Est",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  },
+  {
+   "slug": "bleu-d-auvergne",
+   "nom": "Bleu d'Auvergne",
+   "appellation": "Bleu d'Auvergne",
+   "lait": [
+    "vache"
+   ],
+   "categorie": "Pâte persillée",
+   "pate": "Pâte persillée",
+   "id_denomination": 1522,
+   "communes": 612,
+   "delegation_inao": "Auvergne-Limousin",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  },
+  {
+   "slug": "bleu-de-gex-haut-jura",
+   "nom": "Bleu de Gex haut Jura",
+   "appellation": "Bleu de Gex haut Jura ou Bleu de Septmoncel",
+   "lait": [
+    "vache"
+   ],
+   "categorie": "Pâte persillée",
+   "pate": "Pâte persillée",
+   "id_denomination": 1524,
+   "communes": 74,
+   "delegation_inao": "Centre-Est",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  },
+  {
+   "slug": "bleu-des-causses",
+   "nom": "Bleu des Causses",
+   "appellation": "Bleu des Causses",
+   "lait": [
+    "vache"
+   ],
+   "categorie": "Pâte persillée",
+   "pate": "Pâte persillée",
+   "id_denomination": 1523,
+   "communes": 554,
+   "delegation_inao": "Auvergne-Limousin",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  },
+  {
+   "slug": "bleu-du-vercors-sassenage",
+   "nom": "Bleu du Vercors-Sassenage",
+   "appellation": "Bleu du Vercors-Sassenage",
+   "lait": [
+    "vache"
+   ],
+   "categorie": "Pâte persillée",
+   "pate": "Pâte persillée",
+   "id_denomination": 1559,
+   "communes": 27,
+   "delegation_inao": "Sud-Est",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  },
+  {
+   "slug": "brie-de-meaux",
+   "nom": "Brie de Meaux",
+   "appellation": "Brie de Meaux",
+   "lait": [
+    "vache"
+   ],
+   "categorie": "Pâte molle et croûte fleurie",
+   "pate": "Pâte molle et croûte fleurie",
+   "id_denomination": 1525,
+   "communes": 1409,
+   "delegation_inao": "Nord-Est",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  },
+  {
+   "slug": "brie-de-melun",
+   "nom": "Brie de Melun",
+   "appellation": "Brie de Melun",
+   "lait": [
+    "vache"
+   ],
+   "categorie": "Pâte molle et croûte fleurie",
+   "pate": "Pâte molle et croûte fleurie",
+   "id_denomination": 1526,
+   "communes": 594,
+   "delegation_inao": "Nord-Est",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  },
+  {
+   "slug": "brocciu",
+   "nom": "Brocciu",
+   "appellation": "Brocciu ou Brocciu Corse",
+   "lait": [
+    "brebis",
+    "chèvre"
+   ],
+   "categorie": "autres fromages (frais, blanc, fondu...)",
+   "pate": "Fromage frais",
+   "id_denomination": 1527,
+   "communes": 360,
+   "delegation_inao": "Sud-Est",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  },
+  {
+   "slug": "brousse-du-rove",
+   "nom": "Brousse du Rove",
+   "appellation": "Brousse du Rove",
+   "lait": [
+    "chèvre"
+   ],
+   "categorie": "autres fromages (frais, blanc, fondu...)",
+   "pate": "Fromage frais",
+   "id_denomination": 1891,
+   "communes": 127,
+   "delegation_inao": "Sud-Est",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  },
+  {
+   "slug": "camembert-de-normandie",
+   "nom": "Camembert de Normandie",
+   "appellation": "Camembert de Normandie",
+   "lait": [
+    "vache"
+   ],
+   "categorie": "Pâte molle et croûte fleurie",
+   "pate": "Pâte molle et croûte fleurie",
+   "id_denomination": 1528,
+   "communes": 1555,
+   "delegation_inao": "Ouest",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  },
+  {
+   "slug": "cantal",
+   "nom": "Cantal",
+   "appellation": "Cantal ou Fourme de Cantal",
+   "lait": [
+    "vache"
+   ],
+   "categorie": "Pâte pressée non cuite",
+   "pate": "Pâte pressée non cuite",
+   "id_denomination": 1529,
+   "communes": 280,
+   "delegation_inao": "Auvergne-Limousin",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  },
+  {
+   "slug": "chabichou-du-poitou",
+   "nom": "Chabichou du Poitou",
+   "appellation": "Chabichou du Poitou",
+   "lait": [
+    "chèvre"
+   ],
+   "categorie": "Chèvre",
+   "pate": "Fromage de chèvre",
+   "id_denomination": 1530,
+   "communes": 390,
+   "delegation_inao": "Aquitaine - Poitou-Charentes",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  },
+  {
+   "slug": "chaource",
+   "nom": "Chaource",
+   "appellation": "Chaource",
+   "lait": [
+    "vache"
+   ],
+   "categorie": "Pâte molle et croûte fleurie",
+   "pate": "Pâte molle et croûte fleurie",
+   "id_denomination": 1532,
+   "communes": 233,
+   "delegation_inao": "Nord-Est",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  },
+  {
+   "slug": "charolais",
+   "nom": "Charolais",
+   "appellation": "Charolais",
+   "lait": [
+    "chèvre"
+   ],
+   "categorie": "Chèvre",
+   "pate": "Fromage de chèvre",
+   "id_denomination": 1820,
+   "communes": 287,
+   "delegation_inao": "Centre-Est",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  },
+  {
+   "slug": "crottin-de-chavignol",
+   "nom": "Crottin de Chavignol",
+   "appellation": "Chavignol ou Crottin de Chavignol",
+   "lait": [
+    "chèvre"
+   ],
+   "categorie": "Chèvre",
+   "pate": "Fromage de chèvre",
+   "id_denomination": 1533,
+   "communes": 213,
+   "delegation_inao": "Val de Loire",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  },
+  {
+   "slug": "chevrotin",
+   "nom": "Chevrotin",
+   "appellation": "Chevrotin",
+   "lait": [
+    "chèvre"
+   ],
+   "categorie": "Chèvre",
+   "pate": "Fromage de chèvre",
+   "id_denomination": 1590,
+   "communes": 154,
+   "delegation_inao": "Centre-Est",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  },
+  {
+   "slug": "comte",
+   "nom": "Comté",
+   "appellation": "Comté",
+   "lait": [
+    "vache"
+   ],
+   "categorie": "Pâte pressée cuite",
+   "pate": "Pâte pressée cuite",
+   "id_denomination": 1531,
+   "communes": 1214,
+   "delegation_inao": "Centre-Est",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  },
+  {
+   "slug": "epoisses",
+   "nom": "Epoisses",
+   "appellation": "Epoisses",
+   "lait": [
+    "vache"
+   ],
+   "categorie": "Pâte molle et croûte lavée",
+   "pate": "Pâte molle et croûte lavée",
+   "id_denomination": 1534,
+   "communes": 532,
+   "delegation_inao": "Centre-Est",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  },
+  {
+   "slug": "fourme-d-ambert",
+   "nom": "Fourme d'Ambert",
+   "appellation": "Fourme d'Ambert",
+   "lait": [
+    "vache"
+   ],
+   "categorie": "Pâte persillée",
+   "pate": "Pâte persillée",
+   "id_denomination": 1535,
+   "communes": 363,
+   "delegation_inao": "Auvergne-Limousin",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  },
+  {
+   "slug": "fourme-de-montbrison",
+   "nom": "Fourme de Montbrison",
+   "appellation": "Fourme de Montbrison",
+   "lait": [
+    "vache"
+   ],
+   "categorie": "Pâte persillée",
+   "pate": "Pâte persillée",
+   "id_denomination": 1589,
+   "communes": 33,
+   "delegation_inao": "Auvergne-Limousin",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  },
+  {
+   "slug": "laguiole",
+   "nom": "Laguiole",
+   "appellation": "Laguiole",
+   "lait": [
+    "vache"
+   ],
+   "categorie": "Pâte pressée non cuite",
+   "pate": "Pâte pressée non cuite",
+   "id_denomination": 1536,
+   "communes": 72,
+   "delegation_inao": "Auvergne-Limousin",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  },
+  {
+   "slug": "langres",
+   "nom": "Langres",
+   "appellation": "Langres",
+   "lait": [
+    "vache"
+   ],
+   "categorie": "Pâte molle et croûte lavée",
+   "pate": "Pâte molle et croûte lavée",
+   "id_denomination": 1537,
+   "communes": 347,
+   "delegation_inao": "Centre-Est",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  },
+  {
+   "slug": "livarot",
+   "nom": "Livarot",
+   "appellation": "Livarot",
+   "lait": [
+    "vache"
+   ],
+   "categorie": "Pâte molle et croûte lavée",
+   "pate": "Pâte molle et croûte lavée",
+   "id_denomination": 1538,
+   "communes": 290,
+   "delegation_inao": "Ouest",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  },
+  {
+   "slug": "maconnais",
+   "nom": "Mâconnais",
+   "appellation": "Mâconnais",
+   "lait": [
+    "chèvre"
+   ],
+   "categorie": "Chèvre",
+   "pate": "Fromage de chèvre",
+   "id_denomination": 1753,
+   "communes": 102,
+   "delegation_inao": "Centre-Est",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  },
+  {
+   "slug": "maroilles",
+   "nom": "Maroilles",
+   "appellation": "Maroilles ou Marolles",
+   "lait": [
+    "vache"
+   ],
+   "categorie": "Pâte molle et croûte lavée",
+   "pate": "Pâte molle et croûte lavée",
+   "id_denomination": 1539,
+   "communes": 189,
+   "delegation_inao": "Nord-Est",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  },
+  {
+   "slug": "mont-d-or",
+   "nom": "Mont d'Or",
+   "appellation": "Mont d'Or ou Vacherin du Haut-Doubs",
+   "lait": [
+    "vache"
+   ],
+   "categorie": "Pâte molle et croûte lavée",
+   "pate": "Pâte molle et croûte lavée",
+   "id_denomination": 1540,
+   "communes": 95,
+   "delegation_inao": "Centre-Est",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  },
+  {
+   "slug": "morbier",
+   "nom": "Morbier",
+   "appellation": "Morbier",
+   "lait": [
+    "vache"
+   ],
+   "categorie": "Pâte pressée non cuite",
+   "pate": "Pâte pressée non cuite",
+   "id_denomination": 1562,
+   "communes": 1156,
+   "delegation_inao": "Centre-Est",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  },
+  {
+   "slug": "mothais-sur-feuille",
+   "nom": "Mothais sur feuille",
+   "appellation": "Mothais sur feuille",
+   "lait": [
+    "chèvre"
+   ],
+   "categorie": "Chèvre",
+   "pate": "Fromage de chèvre",
+   "id_denomination": 1823,
+   "communes": 230,
+   "delegation_inao": "Val de Loire",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  },
+  {
+   "slug": "munster",
+   "nom": "Munster",
+   "appellation": "Munster ou Munster Géromé",
+   "lait": [
+    "vache"
+   ],
+   "categorie": "Pâte molle et croûte lavée",
+   "pate": "Pâte molle et croûte lavée",
+   "id_denomination": 1541,
+   "communes": 1341,
+   "delegation_inao": "Nord-Est",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  },
+  {
+   "slug": "neufchatel",
+   "nom": "Neufchâtel",
+   "appellation": "Neufchâtel",
+   "lait": [
+    "vache"
+   ],
+   "categorie": "Pâte molle et croûte fleurie",
+   "pate": "Pâte molle et croûte fleurie",
+   "id_denomination": 1542,
+   "communes": 134,
+   "delegation_inao": "Ouest",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  },
+  {
+   "slug": "ossau-iraty",
+   "nom": "Ossau-Iraty",
+   "appellation": "Ossau-Iraty",
+   "lait": [
+    "brebis"
+   ],
+   "categorie": "Pâte pressée non cuite",
+   "pate": "Pâte pressée non cuite",
+   "id_denomination": 1543,
+   "communes": 377,
+   "delegation_inao": "Aquitaine - Poitou-Charentes",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  },
+  {
+   "slug": "pelardon",
+   "nom": "Pélardon",
+   "appellation": "Pélardon",
+   "lait": [
+    "chèvre"
+   ],
+   "categorie": "Chèvre",
+   "pate": "Fromage de chèvre",
+   "id_denomination": 1561,
+   "communes": 502,
+   "delegation_inao": "Occitanie",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  },
+  {
+   "slug": "picodon",
+   "nom": "Picodon",
+   "appellation": "Picodon",
+   "lait": [
+    "chèvre"
+   ],
+   "categorie": "Chèvre",
+   "pate": "Fromage de chèvre",
+   "id_denomination": 1544,
+   "communes": 720,
+   "delegation_inao": "Sud-Est",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  },
+  {
+   "slug": "pont-l-eveque",
+   "nom": "Pont-l'Évêque",
+   "appellation": "Pont-l'Évêque",
+   "lait": [
+    "vache"
+   ],
+   "categorie": "Pâte molle et croûte lavée",
+   "pate": "Pâte molle et croûte lavée",
+   "id_denomination": 1545,
+   "communes": 1365,
+   "delegation_inao": "Ouest",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  },
+  {
+   "slug": "pouligny-saint-pierre",
+   "nom": "Pouligny-Saint-Pierre",
+   "appellation": "Pouligny-Saint-Pierre",
+   "lait": [
+    "chèvre"
+   ],
+   "categorie": "Chèvre",
+   "pate": "Fromage de chèvre",
+   "id_denomination": 1546,
+   "communes": 22,
+   "delegation_inao": "Val de Loire",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  },
+  {
+   "slug": "reblochon",
+   "nom": "Reblochon",
+   "appellation": "Reblochon ou Reblochon de Savoie",
+   "lait": [
+    "vache"
+   ],
+   "categorie": "Pâte pressée non cuite",
+   "pate": "Pâte pressée non cuite",
+   "id_denomination": 1547,
+   "communes": 185,
+   "delegation_inao": "Centre-Est",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  },
+  {
+   "slug": "rigotte-de-condrieu",
+   "nom": "Rigotte de Condrieu",
+   "appellation": "Rigotte de Condrieu",
+   "lait": [
+    "chèvre"
+   ],
+   "categorie": "Chèvre",
+   "pate": "Fromage de chèvre",
+   "id_denomination": 1829,
+   "communes": 48,
+   "delegation_inao": "Sud-Est",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  },
+  {
+   "slug": "rocamadour",
+   "nom": "Rocamadour",
+   "appellation": "Rocamadour",
+   "lait": [
+    "chèvre"
+   ],
+   "categorie": "Chèvre",
+   "pate": "Fromage de chèvre",
+   "id_denomination": 1548,
+   "communes": 266,
+   "delegation_inao": "Occitanie",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  },
+  {
+   "slug": "roquefort",
+   "nom": "Roquefort",
+   "appellation": "Roquefort",
+   "lait": [
+    "brebis"
+   ],
+   "categorie": "Pâte persillée",
+   "pate": "Pâte persillée",
+   "id_denomination": 1549,
+   "communes": 560,
+   "delegation_inao": "Auvergne-Limousin",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  },
+  {
+   "slug": "saint-nectaire",
+   "nom": "Saint-Nectaire",
+   "appellation": "Saint-Nectaire",
+   "lait": [
+    "vache"
+   ],
+   "categorie": "Pâte pressée non cuite",
+   "pate": "Pâte pressée non cuite",
+   "id_denomination": 1550,
+   "communes": 730,
+   "delegation_inao": "Auvergne-Limousin",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  },
+  {
+   "slug": "sainte-maure-de-touraine",
+   "nom": "Sainte-Maure de Touraine",
+   "appellation": "Sainte-Maure de Touraine",
+   "lait": [
+    "chèvre"
+   ],
+   "categorie": "Chèvre",
+   "pate": "Fromage de chèvre",
+   "id_denomination": 1551,
+   "communes": 453,
+   "delegation_inao": "Val de Loire",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  },
+  {
+   "slug": "salers",
+   "nom": "Salers",
+   "appellation": "Salers",
+   "lait": [
+    "vache"
+   ],
+   "categorie": "Pâte pressée non cuite",
+   "pate": "Pâte pressée non cuite",
+   "id_denomination": 1552,
+   "communes": 174,
+   "delegation_inao": "Auvergne-Limousin",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  },
+  {
+   "slug": "selles-sur-cher",
+   "nom": "Selles-sur-Cher",
+   "appellation": "Selles-sur-Cher",
+   "lait": [
+    "chèvre"
+   ],
+   "categorie": "Chèvre",
+   "pate": "Fromage de chèvre",
+   "id_denomination": 1553,
+   "communes": 137,
+   "delegation_inao": "Val de Loire",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  },
+  {
+   "slug": "tome-des-bauges",
+   "nom": "Tome des Bauges",
+   "appellation": "Tome des Bauges",
+   "lait": [
+    "vache"
+   ],
+   "categorie": "Pâte pressée non cuite",
+   "pate": "Pâte pressée non cuite",
+   "id_denomination": 1595,
+   "communes": 55,
+   "delegation_inao": "Centre-Est",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  },
+  {
+   "slug": "valencay",
+   "nom": "Valençay",
+   "appellation": "Valençay",
+   "lait": [
+    "chèvre"
+   ],
+   "categorie": "Chèvre",
+   "pate": "Fromage de chèvre",
+   "id_denomination": 1560,
+   "communes": 233,
+   "delegation_inao": "Val de Loire",
+   "source": "INAO — référentiel des produits SIQO (2025-12-31)",
+   "date": "2026-10-26"
+  }
+ ]
+}

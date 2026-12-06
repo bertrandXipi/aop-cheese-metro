@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Maquette 3 · Carte murale — Le métro des fromages</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="commun.css">
+<style>
+/* Piste 3 : la carte d'école, toile écrue, baguettes de bois, cahier à carreaux */
+:root { --mur: #d9ccb0; --toile: #f3ead2; --encre: #2f2418; --bois: #7a4e24; --craie: #2f4a3a; --douce: #6b5b45; }
+body { background: var(--mur); color: var(--encre); font: 16px/1.6 "Libre Baskerville", Georgia, serif; }
+.page { max-width: 1280px; margin: 0 auto; padding: 1.4rem max(16px, env(safe-area-inset-left, 0px)) 3rem; display: grid; grid-template-columns: 1fr 340px; gap: 2rem; align-items: start; }
+.carte { position: relative; padding: 22px 14px; }
+.carte::before, .carte::after { content: ""; position: absolute; left: 0; right: 0; height: 18px; border-radius: 9px; background: linear-gradient(#9a6a36, var(--bois) 60%, #4f3115); box-shadow: 0 3px 6px rgba(0, 0, 0, .25); }
+.carte::before { top: 0; } .carte::after { bottom: 0; }
+.toile { background: var(--toile); padding: 1.2rem 1.2rem .8rem; box-shadow: 0 8px 24px rgba(50, 30, 10, .25); }
+.cartouche { display: inline-block; border: 1.5px solid var(--encre); outline: 1px solid var(--encre); outline-offset: 4px; padding: .5rem 1rem; margin: .3rem 0 .8rem .3rem; background: #f8f1dc; }
+.cartouche small { display: block; font-size: .7rem; letter-spacing: .2em; text-transform: uppercase; }
+.cartouche b { font: italic 400 1.5rem/1.2 "Libre Baskerville", Georgia, serif; }
+.toile svg { width: 100%; height: auto; display: block; }
+.legende { columns: 3; font-size: .78rem; margin: .6rem 0 0; padding-left: 1.2rem; font-style: italic; }
+.cahier { background: #fdfbf4 repeating-linear-gradient(#fdfbf4 0 23px, #c9dbe8 23px 24px), #fdfbf4; background-image: linear-gradient(90deg, transparent 0 34px, #e3a3a3 34px 36px, transparent 36px), repeating-linear-gradient(#fdfbf4 0 23px, #c9dbe8 23px 24px); padding: 1.2rem 1.2rem 1.2rem 3rem; box-shadow: 0 8px 20px rgba(50, 30, 10, .2); line-height: 24px; }
+.cahier h1 { font: italic 700 1.5rem/1.2 "Libre Baskerville", Georgia, serif; margin: 0 0 24px; text-decoration: underline; text-decoration-color: #c4462c; text-underline-offset: 5px; }
+.cahier p { margin: 0 0 24px; font-size: .92rem; }
+.cahier ol { margin: 0 0 24px; padding-left: 1.2rem; font-size: .9rem; }
+.question { font-size: .9rem; margin: 0 0 24px; }
+.question b { display: block; }
+.question .choix { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: 6px; }
+.question button { font: italic .85rem "Libre Baskerville", Georgia, serif; background: transparent; border: 1px solid var(--encre); border-radius: 4px; padding: 2px 10px; cursor: pointer; color: var(--encre); }
+.question button.bon { background: var(--craie); color: #fff; } .question button.faux { text-decoration: line-through; opacity: .5; }
+.tableau { background: var(--craie); color: #f1f1e8; padding: 1rem 1.2rem; margin-top: 1rem; font-size: .9rem; border: 8px solid var(--bois); }
+@media (max-width: 960px) { .page { grid-template-columns: 1fr; } .legende { columns: 2; } }
+@media (max-width: 560px) { .legende { columns: 1; } }
+</style>
+</head>
+<body>
+<div class="page">
+ <div class="carte">
+  <div class="toile">
+   <div class="cartouche"><small>Carte n° 47 · Cours moyen</small><b>Les fromages d'appellation d'origine</b></div>
+   <div data-role="plan"></div>
+   <ol class="legende" data-role="legende"></ol>
+  </div>
+ </div>
+ <aside>
+  <div class="cahier">
+   <h1>Leçon : le métro des fromages</h1>
+   <p>Les 47 fromages AOP sont rangés en 7 familles. Chaque famille est une ligne ; deux fromages voisins par le goût sont reliés par une correspondance.</p>
+   <div class="question" data-role="quiz"></div>
+   <p><i>À retenir :</i> la ligne Chèvre est la plus longue, avec 15 stations.</p>
+  </div>
+  <div class="tableau">Interro surprise chaque lundi : une question, la réponse sur la carte.</div>
+ </aside>
+</div>
+<script type="module">
+import { reseau, N, nom, esc, plan, ligneDe, ruban } from './commun.js';
+ruban(3);
+const P = { chevre: '#6d7f3e', 'pressee-non-cuite': '#b07a2e', persillee: '#4d6c8c', 'croute-lavee': '#a3503a', 'croute-fleurie': '#7d6690', 'pressee-cuite': '#7f6232', frais: '#4f7f7a' };
+const r = (x) => `[data-role=plan] ${x}`;
+await plan('plan-autonome.svg', document.querySelector('[data-role=plan]'), [
+  r('rect{fill:#f3ead2!important}'), ...Object.entries(P).map(([k, v]) => r(`[data-ligne=${k}]{--c:${v}}`)),
+  r('.nom{font-family:"Libre Baskerville",Georgia,serif!important;font-style:italic;font-weight:400!important;stroke:#f3ead2!important}'), r('.repere{fill:#f3ead2!important}'), r('.liaison-interieur{stroke:#f3ead2!important}'),
+]);
+document.querySelector('[data-role=legende]').innerHTML = reseau.lignes.map((l) => `<li>Ligne ${esc(N[l.id])}, ${l.stations.length} stations</li>`).join('');
+const q = document.querySelector('[data-role=quiz]');
+q.innerHTML = `<b>Question 1. Sur quelle ligne se trouve le Comté ?</b><span class="choix">${['persillee', 'pressee-cuite', 'croute-lavee'].map((l) => `<button type="button" data-l="${l}">${esc(N[l])}</button>`).join('')}</span>`;
+q.addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) b.classList.add(b.dataset.l === ligneDe('comte') ? 'bon' : 'faux'); });
+</script>
+</body>
+</html>

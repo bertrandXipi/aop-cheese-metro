@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Maquette 7 · Passeport — Le métro des fromages</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&display=swap">
+<link rel="stylesheet" href="commun.css">
+<style>
+/* Piste 7 : le carnet de voyage, couverture bleu nuit, pages guillochées, tampons à l'encre */
+:root { --nuit: #1c2640; --or: #c9a85a; --papier: #f1e8d4; --encre: #2a2a2a; --douce: #6a6253; }
+body { background: var(--nuit); color: var(--papier); font: 16px/1.5 Overpass, "Helvetica Neue", Arial, sans-serif; }
+.page { max-width: 1240px; margin: 0 auto; padding: 1.4rem max(16px, env(safe-area-inset-left, 0px)) 3rem; }
+.tete { display: flex; justify-content: space-between; align-items: center; font-weight: 800; color: var(--or); letter-spacing: .14em; text-transform: uppercase; font-size: .85rem; }
+.une { display: grid; grid-template-columns: .8fr 1.2fr; gap: 2.5rem; align-items: center; padding-block: 2rem; }
+h1 { font-size: clamp(2.4rem, 5vw, 4rem); line-height: .95; letter-spacing: -.02em; margin: 0 0 1rem; font-weight: 800; }
+h1 span { color: var(--or); }
+.une p { color: #c7cbd6; max-width: 40ch; }
+.compte { font: 700 1.2rem "Courier Prime", monospace; color: var(--or); }
+.carnet { display: grid; grid-template-columns: 1fr 1fr; border-radius: 10px; overflow: hidden; box-shadow: 0 30px 60px -20px rgba(0, 0, 0, .6); color: var(--encre); }
+.feuille { background: var(--papier) repeating-radial-gradient(circle at 50% 120%, transparent 0 7px, rgba(60, 90, 140, .07) 7px 8px); padding: 1.2rem; min-width: 0; }
+.feuille + .feuille { border-left: 2px solid #d8ccb2; }
+.feuille h2 { font: 700 .78rem "Courier Prime", monospace; letter-spacing: .14em; text-transform: uppercase; margin: 0 0 .8rem; color: var(--douce); }
+.identite { font: 400 .92rem/1.9 "Courier Prime", monospace; }
+.identite b { display: inline-block; min-width: 10.5rem; font-weight: 700; color: var(--douce); }
+.cases { display: grid; grid-template-columns: repeat(3, 1fr); gap: .3rem; }
+.cases button { all: unset; cursor: pointer; aspect-ratio: 1; display: grid; place-items: center; border-radius: 50%; position: relative; }
+.cases button:not(.fait) { border: 1.5px dashed #b9ad95; margin: 10%; font: 700 .62rem/1.2 "Courier Prime", monospace; color: #9b8f78; text-align: center; padding: .4rem; }
+.cases button svg { width: 100%; height: auto; mix-blend-mode: multiply; }
+.cases button:focus-visible { outline: 3px solid #0b57d0; }
+.ou { margin-top: 2rem; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.ou div { border: 1px solid #3a4666; border-radius: 14px; padding: 1rem; color: #c7cbd6; font-size: .92rem; }
+.ou b { display: block; color: var(--papier); font-size: 1rem; }
+@media (max-width: 900px) { .une { grid-template-columns: 1fr; } .carnet { grid-template-columns: 1fr; } .feuille + .feuille { border-left: 0; border-top: 2px solid #d8ccb2; } .ou { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="page">
+ <header class="tete"><span>Le métro des fromages</span><span>Passeport AOP</span></header>
+ <section class="une">
+  <div>
+   <h1>47 tampons. <span>Combien en avez-vous ?</span></h1>
+   <p>Chaque fromage AOP a son tampon, à l'encre de sa ligne. Faites tamponner votre passeport chez les fromagers partenaires, ou cochez en ligne ceux que vous avez goûtés.</p>
+   <p class="compte" data-role="compte"></p>
+  </div>
+  <div class="carnet">
+   <div class="feuille">
+    <h2>Passeport fromager · page 1</h2>
+    <div class="identite"><b>Titulaire</b>[votre nom]<br><b>Ligne préférée</b><span data-role="pref"></span><br><b>Premier tampon</b>Comté<br><b>Stations visitées</b><span data-role="nb"></span></div>
+    <div data-role="mini" style="margin-top:1rem"></div>
+   </div>
+   <div class="feuille"><h2>Ligne Pressée cuite · Persillée</h2><div class="cases" data-role="cases"></div></div>
+  </div>
+ </section>
+ <section class="ou">
+  <div><b>Chez les fromagers</b>Les boutiques partenaires deviennent des « stations » qui tamponnent.</div>
+  <div><b>Au Salon de l'agriculture</b>Un passeport distribué à l'entrée, stand par stand.</div>
+  <div><b>En ligne</b>Les tampons cochés restent sur votre téléphone.</div>
+ </section>
+</div>
+<script type="module">
+import { reseau, nom, tampon, esc, N, C, ruban } from './commun.js';
+ruban(7);
+const faits = new Set(['comte', 'beaufort', 'roquefort', 'bleu-d-auvergne']);
+const page = [...reseau.lignes.find((l) => l.id === 'pressee-cuite').stations, ...reseau.lignes.find((l) => l.id === 'persillee').stations].slice(0, 9);
+const cases = document.querySelector('[data-role=cases]');
+const rot = (s) => ((s.length * 37) % 25) - 12;
+const dessiner = () => {
+  cases.innerHTML = page.map((s) => faits.has(s) ? `<button type="button" class="fait" data-slug="${s}" aria-pressed="true">${tampon(s, rot(s))}</button>` : `<button type="button" data-slug="${s}" aria-pressed="false">${esc(nom(s))}</button>`).join('');
+  document.querySelector('[data-role=compte]').textContent = `${faits.size} / 47 tampons`;
+  document.querySelector('[data-role=nb]').textContent = `${faits.size}`;
+  const parLigne = reseau.lignes.map((l) => [l.id, l.stations.filter((s) => faits.has(s)).length]).sort((a, b) => b[1] - a[1]);
+  document.querySelector('[data-role=pref]').textContent = N[parLigne[0][0]];
+  document.querySelector('[data-role=mini]').innerHTML = reseau.lignes.map((l) => `<div style="display:flex;gap:.5rem;align-items:center;font:700 .75rem 'Courier Prime',monospace;margin:.25rem 0"><span style="width:7rem">${esc(N[l.id])}</span><span style="flex:1;display:flex;gap:2px">${l.stations.map((s) => `<i style="flex:1;height:7px;border-radius:2px;background:${faits.has(s) ? C[l.id] : '#ddd2bb'}"></i>`).join('')}</span></div>`).join('');
+};
+cases.addEventListener('click', (e) => { const b = e.target.closest('button'); if (!b) return; const s = b.dataset.slug; faits.has(s) ? faits.delete(s) : faits.add(s); dessiner(); });
+dessiner();
+</script>
+</body>
+</html>

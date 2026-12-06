@@ -1,0 +1,2532 @@
+[
+ {
+  "id": "carte-aop-sans-source",
+  "nature": "source",
+  "titre": "AOP sans liste publique de producteurs ou à source partielle (sans-source.json)",
+  "editeur": "projet carte-aop-fromages (relevé du 2026-10-26)",
+  "url": null,
+  "reference": "~/Sites/carte-aop-fromages/data/sans-source.json, copié dans donnees/sources-copiees/sans-source.json",
+  "date_publication": "2026-10-26",
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "cdc-abondance",
+  "nature": "source",
+  "titre": "Cahier des charges de l’appellation d’origine protégée Abondance - BO n°37 du 13 septembre 2018",
+  "editeur": "Ministère de l'Agriculture — Bulletin officiel (lien de la fiche produit INAO)",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-63b62c15-490c-417a-bde8-c73f4f4c4711/telechargement",
+  "reference": "BO n°37 du 13 septembre 2018 ; fiche INAO https://www.inao.gouv.fr/produit/abondance-17637 ; PDF sha256 3f242e25be24f4f3968693c993fbb8d1494e675651ef5f2e5fb253f16567c304",
+  "date_publication": "2018-09-13",
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "cdc-banon",
+  "nature": "source",
+  "titre": "Cahier des charges associé à l'avis relatif à l'approbation par la Commission européenne de la modification du cahier des charges de l'appellation d'origine protégée Banon - BO n°27 du 03 juillet 2014",
+  "editeur": "Ministère de l'Agriculture — Bulletin officiel (lien de la fiche produit INAO)",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-61842710-fdab-4bd0-98ed-79dc950b4a3d/telechargement",
+  "reference": "BO n°27 du 03 juillet 2014 ; fiche INAO https://www.inao.gouv.fr/produit/banon-15965 ; PDF sha256 b903e69ca02d0a8e72ee9a545c0eccbff11da30e87dad4bbb9b53f86f0c2fdae",
+  "date_publication": "2014-07-03",
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "cdc-beaufort",
+  "nature": "source",
+  "titre": "Cahier des charges de l'AOP Beaufort - BO n°15 du 10 avril 2025",
+  "editeur": "Ministère de l'Agriculture — Bulletin officiel (lien de la fiche produit INAO)",
+  "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-f7903f6f-258b-447a-b978-cfa35c7a0112/telechargement",
+  "reference": "BO n°15 du 10 avril 2025 ; fiche INAO https://www.inao.gouv.fr/produit/beaufort-22661 ; PDF sha256 b9743f5f15fea204f4fb8fe570bb8ce12e4d2847ef911a6c72a24d64d3e6cf43",
+  "date_publication": "2025-04-10",
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "cdc-bleu-d-auvergne",
+  "nature": "source",
+  "titre": "Cahier des charges de l'appellation d'origine protégée Bleu d'Auvergne - B.O. n°53 du 29 décembre 2016",
+  "editeur": "Ministère de l'Agriculture — Bulletin officiel (lien de la fiche produit INAO)",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-710d3e0c-449b-40f1-a1ee-bada81ef7a31/telechargement",
+  "reference": "B.O. n°53 du 29 décembre 2016 ; fiche INAO https://www.inao.gouv.fr/produit/bleu-dauvergne-4562 ; PDF sha256 b38a521c426309392070c5c160eb3253d9fddca4594f9bd94e877cf8ee00a0ce",
+  "date_publication": "2016-12-29",
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "cdc-bleu-de-gex-haut-jura",
+  "nature": "source",
+  "titre": "Cahier des charges associé à l'avis relatif à l'approbation par la Commission européenne de la modification du cahier des charges de l'appellation d'origine protégée Bleu de Gex Haut-Jura/Bleu de Septmoncel - BO n°27 du 03 juillet 2014",
+  "editeur": "Ministère de l'Agriculture — Bulletin officiel (lien de la fiche produit INAO)",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-284cbb3d-8503-4801-acc2-dcd2bdb9ff8f/telechargement",
+  "reference": "BO n°27 du 03 juillet 2014 ; fiche INAO https://www.inao.gouv.fr/produit/bleu-de-gex-haut-jura-ou-bleu-de-septmoncel-13171 ; PDF sha256 f4ac721d296b8953067ac1e7f3864f9ad54a95bb0e062c33e3f97f328b1c3ad0",
+  "date_publication": "2014-07-03",
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "cdc-bleu-des-causses",
+  "nature": "source",
+  "titre": "Cahier des charges de l'appellation d'origine protégée Bleu des Causses, tel que modifié sur proposition de la commission permanente du comité national des appellations laitières, agroalimentaires et forestières de l'Institut national de l'origine et de la qualité - B.O. n°12 du 23 mars 2017",
+  "editeur": "Ministère de l'Agriculture — Bulletin officiel (lien de la fiche produit INAO)",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-4a26bad1-2827-4edb-b58e-b06c876f6781/telechargement",
+  "reference": "B.O. n°12 du 23 mars 2017 ; fiche INAO https://www.inao.gouv.fr/produit/bleu-des-causses-14230 ; PDF sha256 3229be49109f7216e0b7a74b6fd9777d16f6408d34dac7ee94f4e83fb8316d79",
+  "date_publication": "2017-03-23",
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "cdc-bleu-du-vercors-sassenage",
+  "nature": "source",
+  "titre": "Cahier des charges modifié de l'AOP Bleu du Vercors - Sassenage - BO n°51 du 18 décembre 2025",
+  "editeur": "Ministère de l'Agriculture — Bulletin officiel (lien de la fiche produit INAO)",
+  "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-06255107-9f99-4fce-8a66-b76a1b2657be/telechargement",
+  "reference": "BO n°51 du 18 décembre 2025 ; fiche INAO https://www.inao.gouv.fr/produit/bleu-du-vercors-sassenage-24380 ; PDF sha256 17d59f637f1c940c8a86110f910a2c539304a2da09301cb48d56d6a20b3975ee",
+  "date_publication": "2025-12-18",
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "cdc-brie-de-meaux",
+  "nature": "source",
+  "titre": "Avis relatif à l’approbation par la Commission européenne de la modification du cahier des charges de l'appellation d'origine protégée Brie de Meaux - BO n°41 du 08 octobre 2020",
+  "editeur": "Ministère de l'Agriculture — Bulletin officiel (lien de la fiche produit INAO)",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-ae0b0910-e850-4bfa-8073-c982f410d0c0/telechargement",
+  "reference": "BO n°41 du 08 octobre 2020 ; fiche INAO https://www.inao.gouv.fr/produit/brie-de-meaux-16167 ; PDF sha256 eea407f71053f22aa167e4574912173e71d8556a2933df277c0dd72cb76ac2a5",
+  "date_publication": "2020-10-08",
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "cdc-brie-de-melun",
+  "nature": "source",
+  "titre": "Avis relatif à l'approbation par la Commission européenne d'une modification non mineure du cahier des charges de l'indication géographique protégée Brie de Melun, et cahier des charges associé - BO n°32 du 6 août 2020",
+  "editeur": "Ministère de l'Agriculture — Bulletin officiel (lien de la fiche produit INAO)",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-6210b11a-c4f3-464c-adb6-84c7cf424e35/telechargement",
+  "reference": "BO n°32 du 6 août 2020 ; fiche INAO https://www.inao.gouv.fr/produit/brie-de-melun-16351 ; PDF sha256 aa60cf7d4d91f6d1d3cdb4b348842629ec353c21b8a4cd1d7dc66ac30754ff47",
+  "date_publication": "2020-08-06",
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "cdc-brocciu",
+  "nature": "source",
+  "titre": "Cahier des charge relatif à l’appellation d’origine protégée Brocciu corse ou Brocciu homologué par le décret n°2013- 849 du 23 septembre 2013 JORF du 25 septembre 2013 - BO n°39 du 27 septembre 2013",
+  "editeur": "Ministère de l'Agriculture — Bulletin officiel (lien de la fiche produit INAO)",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-19c0f164-2a4c-4ca3-b316-c5c57e18f7db/telechargement",
+  "reference": "BO n°39 du 27 septembre 2013 ; fiche INAO https://www.inao.gouv.fr/produit/brocciu-16325 ; PDF sha256 7ab995fd42f45d7860edaf2bc596a6723252e06f27df2e498987e404ec9dc1c0",
+  "date_publication": "2013-09-27",
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "cdc-brousse-du-rove",
+  "nature": "source",
+  "titre": "Cahier des charges de l'appellation d'origine contrôlée Brousse du Rove - BO n°24 du 14 juin 2018",
+  "editeur": "Ministère de l'Agriculture — Bulletin officiel (lien de la fiche produit INAO)",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-2f44ed9d-5a36-43e1-8d03-50914bed5f04/telechargement",
+  "reference": "BO n°24 du 14 juin 2018 ; fiche INAO https://www.inao.gouv.fr/produit/brousse-du-rove-16353 ; PDF sha256 c6459eb53ebf8997db7a5ab48d1cfbca68b899e0bf80571aad0cfb50b915400e",
+  "date_publication": "2018-06-14",
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "cdc-camembert-de-normandie",
+  "nature": "source",
+  "titre": "Cahier des charges associé au décret n°2013-1059 du 22 novembre 2013 relatif à l’appellation d’origine contrôlée Camembert de Normandie - BO n°48 du 29 novembre 2013",
+  "editeur": "Ministère de l'Agriculture — Bulletin officiel (lien de la fiche produit INAO)",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-7e7900a5-cc0a-4a58-b5bc-c0a6204c3f20/telechargement",
+  "reference": "BO n°48 du 29 novembre 2013 ; fiche INAO https://www.inao.gouv.fr/produit/camembert-de-normandie-21884 ; PDF sha256 b447d41c007986c02557392a4d15889ec85915f05a57b05e2f7055d89f1bf118",
+  "date_publication": "2013-11-29",
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "cdc-cantal",
+  "nature": "source",
+  "titre": "Avis relatif à l'approbation par la Commission européenne de la modification du cahier des charges de l'appellation d'origine protégée Cantal / fourme de Cantal / cantalet - BO n°29 du 16 juillet 2020",
+  "editeur": "Ministère de l'Agriculture — Bulletin officiel (lien de la fiche produit INAO)",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-820ee4d1-d6a5-49ac-ad77-26b4bcee90a0/telechargement",
+  "reference": "BO n°29 du 16 juillet 2020 ; fiche INAO https://www.inao.gouv.fr/produit/cantal-ou-fourme-de-cantal-15010 ; PDF sha256 779fb9ef6524f503cc4521fb45d1e9b36e69d174e4feb71eaa94712be70832e1",
+  "date_publication": "2020-07-16",
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "cdc-chabichou-du-poitou",
+  "nature": "source",
+  "titre": "Cahier des charges de l'appellation d'origine protégée Chabichou du Poitou et périodes transitoires accordées - BO n°03 du 16 janvier 2020",
+  "editeur": "Ministère de l'Agriculture — Bulletin officiel (lien de la fiche produit INAO)",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-5e3ac3fc-de33-401d-a82c-b4528803ebef/telechargement",
+  "reference": "BO n°03 du 16 janvier 2020 ; fiche INAO https://www.inao.gouv.fr/produit/chabichou-du-poitou-16081 ; PDF sha256 0ab03f7b1906902fe49a0e0da5806ccf12ec8693e08ea1b4749a6b24ec12a03c",
+  "date_publication": "2020-01-16",
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "cdc-chaource",
+  "nature": "source",
+  "titre": "Cahier des charges associé au décret n°2013-1063 du 25 novembre 2013 relatif à l’appellation d’origine contrôlée Chaource - BO n°48 du 29 novembre 2013",
+  "editeur": "Ministère de l'Agriculture — Bulletin officiel (lien de la fiche produit INAO)",
+  "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-c145bd00-ae19-412b-8b9f-9303fc69583d/telechargement",
+  "reference": "BO n°48 du 29 novembre 2013 ; fiche INAO https://www.inao.gouv.fr/produit/chaource-22317 ; PDF sha256 6cb74d1bd3e25d2c0ac8e1eb08fdb889db743c70e59f997fb62d62fcdb492255",
+  "date_publication": "2013-11-29",
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "cdc-charolais",
+  "nature": "source",
+  "titre": "Cahier des charges associé à l'avis relatif à l'enregistrement par la Commission européenne en appellation d'origine protégée de la dénomination Charolais - BO n°28 du 10 juillet 2014",
+  "editeur": "Ministère de l'Agriculture — Bulletin officiel (lien de la fiche produit INAO)",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-756e665a-2838-4cef-8e28-04906a1b374d/telechargement",
+  "reference": "BO n°28 du 10 juillet 2014 ; fiche INAO https://www.inao.gouv.fr/produit/charolais-13191 ; PDF sha256 7e70549d16726c9e49d025b2509cb801f27dbaea97a4a7e880e40477e2c94bfb",
+  "date_publication": "2014-07-10",
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "cdc-chevrotin",
+  "nature": "source",
+  "titre": "Avis relatif à l'approbation par la Commission européenne de la modification du cahier des charges de l'appellation d'origine protégée Chevrotin - BO n°24 du 11 juin 2015",
+  "editeur": "Ministère de l'Agriculture — Bulletin officiel (lien de la fiche produit INAO)",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-c3b143d1-4c22-49f2-9ff9-1def3bcba296/telechargement",
+  "reference": "BO n°24 du 11 juin 2015 ; fiche INAO https://www.inao.gouv.fr/produit/chevrotin-13476 ; PDF sha256 7f87de402075fa1f5c662dace4ac375bfd41b55559a4553905b0e9e30bbd41a7",
+  "date_publication": "2015-06-11",
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "cdc-comte",
+  "nature": "source",
+  "titre": "Cahier des charges modifié de l'AOP Comté - BO n°02 du 08 janvier 2026",
+  "editeur": "Ministère de l'Agriculture — Bulletin officiel (lien de la fiche produit INAO)",
+  "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-a5dc2d3a-eff7-49bd-a9c7-387919793b41/telechargement",
+  "reference": "BO n°02 du 08 janvier 2026 ; fiche INAO https://www.inao.gouv.fr/produit/comte-21935 ; PDF sha256 88f1a0119be145eb74efb257aa8ba6c604931bf0d006737d2f1548cc5a723c2f",
+  "date_publication": "2026-01-08",
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "cdc-crottin-de-chavignol",
+  "nature": "source",
+  "titre": "Cahier des charges de l'appellation d'origine protégée Crottin de Chavignol ou Chavignol - B.O. n°14 du 31 mars 2022",
+  "editeur": "Ministère de l'Agriculture — Bulletin officiel (lien de la fiche produit INAO)",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-10f7d543-ce73-49ef-b0ce-8eaa6576e2dc/telechargement",
+  "reference": "B.O. n°14 du 31 mars 2022 ; fiche INAO https://www.inao.gouv.fr/produit/chavignol-16448 ; PDF sha256 82e828170c8b4f47100436ce4c93d32ba66bb2aac1a2fa8ae48da33869da7c69",
+  "date_publication": "2022-03-31",
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "cdc-fourme-d-ambert",
+  "nature": "source",
+  "titre": "Cahier des charges associé à l'avis relatif à l'approbation par la Commission européenne de la modification du cahier des charges de l'appellation d'origine protégée Fourme d'Ambert - BO n°27 du 03 juillet 2014",
+  "editeur": "Ministère de l'Agriculture — Bulletin officiel (lien de la fiche produit INAO)",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-f539a44c-6486-49b1-a26e-65af495ee3ff/telechargement",
+  "reference": "BO n°27 du 03 juillet 2014 ; fiche INAO https://www.inao.gouv.fr/produit/fourme-dambert-13163 ; PDF sha256 fbeb3a58ce78d916960b5b174dcd48cb3cefa556772a5e7e0542cd764e4a18ee",
+  "date_publication": "2014-07-03",
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "cdc-fourme-de-montbrison",
+  "nature": "source",
+  "titre": "Cahier des charges modifié de l'AOP Fourme de Montbrison - BO n°7 du 13 février 2025",
+  "editeur": "Ministère de l'Agriculture — Bulletin officiel (lien de la fiche produit INAO)",
+  "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-ed0a24fa-0dbd-44b8-8154-591b0b5d271b/telechargement",
+  "reference": "BO n°7 du 13 février 2025 ; fiche INAO https://www.inao.gouv.fr/produit/fourme-de-montbrison-22287 ; PDF sha256 004f1684e1d9126e6a157e022520e928e6b378464671978b0df2d37b931d19d9",
+  "date_publication": "2025-02-13",
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "cdc-laguiole",
+  "nature": "source",
+  "titre": "Cahier des charges de l'appellation d'origine protégée Laguiole - BO n°33 du 13 août 2020",
+  "editeur": "Ministère de l'Agriculture — Bulletin officiel (lien de la fiche produit INAO)",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-90d6b8cf-7708-4493-8879-136160fd5256/telechargement",
+  "reference": "BO n°33 du 13 août 2020 ; fiche INAO https://www.inao.gouv.fr/produit/laguiole-16326 ; PDF sha256 828101d7b506e233b0f96cab65a0601c7f4ba65fe184d105fc5f7a44a71099e3",
+  "date_publication": "2020-08-13",
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "cdc-livarot",
+  "nature": "source",
+  "titre": "Cahier des charges de l'AOP Livarot - BO n°39 du 25 septembre 2014",
+  "editeur": "Ministère de l'Agriculture — Bulletin officiel (lien de la fiche produit INAO)",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-d2b230b8-b562-4a36-b87d-77ac5428287f/telechargement",
+  "reference": "BO n°39 du 25 septembre 2014 ; fiche INAO https://www.inao.gouv.fr/produit/livarot-4593 ; PDF sha256 6e9415ad134186760b4c49777c8f0fe585b5589452264f5f592ba3515fad87c5",
+  "date_publication": "2014-09-25",
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "cdc-maroilles",
+  "nature": "source",
+  "titre": "Cahier des charges homologué par décret n° 2015-1032 du 19 août 2015",
+  "editeur": "Ministère de l'Agriculture — Bulletin officiel (lien de la fiche produit INAO)",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-d2d8b040-611d-4631-94ed-6dc1141858c6/telechargement",
+  "reference": "décret n° 2015-1032 du 19 août 2015 ; fiche INAO https://www.inao.gouv.fr/produit/maroilles-ou-marolles-13200 ; PDF sha256 db5a064d660b0e80d32496634cd4fef6ac8048fa50ca728cd97f9b4064638fbf",
+  "date_publication": "2015-08-19",
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "cdc-mont-d-or",
+  "nature": "source",
+  "titre": "Cahier des charges modifié de l'appellation d'origine protégée Mont d'Or ou Vacherin du Haut-Doubs - BO n°03 du 15 janvier 2026",
+  "editeur": "Ministère de l'Agriculture — Bulletin officiel (lien de la fiche produit INAO)",
+  "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-df170b14-acad-47fe-9d18-f6aa0f4538bf/telechargement",
+  "reference": "BO n°03 du 15 janvier 2026 ; fiche INAO https://www.inao.gouv.fr/produit/mont-dor-ou-vacherin-du-haut-doubs-21970 ; PDF sha256 f186e686f623facaef2e9e4eeaa09f6983e87651ac1726846a739386b5ffbfcf",
+  "date_publication": "2026-01-15",
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "cdc-morbier",
+  "nature": "source",
+  "titre": "Cahier des charges modifié de l'AOP Morbier - BO n°02 du 08 janvier 2026",
+  "editeur": "Ministère de l'Agriculture — Bulletin officiel (lien de la fiche produit INAO)",
+  "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-5759f38d-2678-4639-9b82-7d7541359a02/telechargement",
+  "reference": "BO n°02 du 08 janvier 2026 ; fiche INAO https://www.inao.gouv.fr/produit/morbier-21936 ; PDF sha256 1e8f25aa98d7e1530a796b74470e5725dd0c2359a7c51c3be0515ed5f60b6616",
+  "date_publication": "2026-01-08",
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "cdc-mothais-sur-feuille",
+  "nature": "source",
+  "titre": "Avis relatif à l'enregistrement en AOP, par la commission européenne, de la dénomination Mothais sur feuille - BO n°26 du 25 juin 2026",
+  "editeur": "Ministère de l'Agriculture — Bulletin officiel (lien de la fiche produit INAO)",
+  "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-f03561cd-cc53-4c44-b94b-838e6a29ccfb/telechargement",
+  "reference": "BO n°26 du 25 juin 2026 ; fiche INAO https://www.inao.gouv.fr/produit/mothais-sur-feuille-23085 ; PDF sha256 0379fae8a61b93ff79fb59fbed5983ec023ecd67907e21f17132b920beabdc10",
+  "date_publication": "2026-06-25",
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "cdc-munster",
+  "nature": "source",
+  "titre": "Cahier des charges de l'appellation d'origine protégée Munster ou Munster-Géromé et périodes transitoires accordées - BO n°31 du 1er août 2019",
+  "editeur": "Ministère de l'Agriculture — Bulletin officiel (lien de la fiche produit INAO)",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-4e2c987c-80c8-4071-a5c9-dda91955e185/telechargement",
+  "reference": "BO n°31 du 1er août 2019 ; fiche INAO https://www.inao.gouv.fr/produit/munster-16348 ; PDF sha256 104a6380b0e4dee9883b1e6ab8e2e39aae9101985313974b3cd53bb114859100",
+  "date_publication": "2019-08-01",
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "cdc-neufchatel",
+  "nature": "source",
+  "titre": "Cahier des charges associé à l'avis relatif à l'approbation par la Commission européenne de la modification du cahier des charges de l'appellation d'origine protégée Neufchâtel - BO n°27 du 03 juillet 2014",
+  "editeur": "Ministère de l'Agriculture — Bulletin officiel (lien de la fiche produit INAO)",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-2d7535ad-1db9-40ae-938b-1ca1a86b34e7/telechargement",
+  "reference": "BO n°27 du 03 juillet 2014 ; fiche INAO https://www.inao.gouv.fr/produit/neufchatel-13169 ; PDF sha256 7c10429d198c0f83a9904757505b8f98697c2f74138de63dc2d375a9b5a82072",
+  "date_publication": "2014-07-03",
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "cdc-ossau-iraty",
+  "nature": "source",
+  "titre": "Cahier des charges de l'AOP Ossau-Iraty - BO n°10 du 05 mars 2015",
+  "editeur": "Ministère de l'Agriculture — Bulletin officiel (lien de la fiche produit INAO)",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-0fd35bf1-0c5a-4c41-9c9e-dc679224a7ba/telechargement",
+  "reference": "BO n°10 du 05 mars 2015 ; fiche INAO https://www.inao.gouv.fr/produit/ossau-iraty-13705 ; PDF sha256 1286f84bc99c195a15f4b2ac56eb3354bdddac18c1baa001865ff187f16e8b0b",
+  "date_publication": "2015-03-05",
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "cdc-picodon",
+  "nature": "source",
+  "titre": "Cahier des charges de l'appellation d'origine protégée Picodon - B.O. n°10 du 03 mars 2016",
+  "editeur": "Ministère de l'Agriculture — Bulletin officiel (lien de la fiche produit INAO)",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-5a38782c-cfc7-4c37-a3ee-0aee048b1664/telechargement",
+  "reference": "B.O. n°10 du 03 mars 2016 ; fiche INAO https://www.inao.gouv.fr/produit/picodon-4229 ; PDF sha256 594ba110d6923abd28e4512532d44dda464853f30377aeae52ec73faa1fb98dd",
+  "date_publication": "2016-03-03",
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "cdc-pont-l-eveque",
+  "nature": "source",
+  "titre": "Avis relatif à l'approbation par la Commission européenne de la modification du cahier des charges de l'appellation d'origine protégée Pont-l'Evêque - BO n°24 du 11 juin 2015",
+  "editeur": "Ministère de l'Agriculture — Bulletin officiel (lien de la fiche produit INAO)",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-ac804943-a1ef-4e58-aec3-f5508ee8f1f8/telechargement",
+  "reference": "BO n°24 du 11 juin 2015 ; fiche INAO https://www.inao.gouv.fr/produit/pont-leveque-13477 ; PDF sha256 9fa4336b5f349d8a66426a632204f5b5a04ef9c80e1754ee56dddd36396f5926",
+  "date_publication": "2015-06-11",
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "cdc-pouligny-saint-pierre",
+  "nature": "source",
+  "titre": "Cahier des charges de l'appellation d'origine protégée Pouligny Saint-Pierre - BO n°50 du 13 décembre 2018",
+  "editeur": "Ministère de l'Agriculture — Bulletin officiel (lien de la fiche produit INAO)",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-bfd80968-c68a-4f01-9412-dcc3868d03ec/telechargement",
+  "reference": "BO n°50 du 13 décembre 2018 ; fiche INAO https://www.inao.gouv.fr/produit/pouligny-saint-pierre-4583 ; PDF sha256 5ba3449264baa7607d8c711b6bf80c66f25e5bd2ac2b90f99e2e9704e0deb9c7",
+  "date_publication": "2018-12-13",
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "cdc-reblochon",
+  "nature": "source",
+  "titre": "Cahier des charges de l'appellation d'origine protégée Reblochon ou Reblochon de Savoie - BO n°33 du 13 août 2020",
+  "editeur": "Ministère de l'Agriculture — Bulletin officiel (lien de la fiche produit INAO)",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-8edfe34a-d472-4f74-9c4a-8f06b6b3dee2/telechargement",
+  "reference": "BO n°33 du 13 août 2020 ; fiche INAO https://www.inao.gouv.fr/produit/reblochon-ou-reblochon-de-savoie-16291 ; PDF sha256 b5a86dcdfb3edd8b61eafe1494a1bbc571e564f8c1afae2db50465ba3b6fd28d",
+  "date_publication": "2020-08-13",
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "cdc-rigotte-de-condrieu",
+  "nature": "source",
+  "titre": "Cahier des charges de l'appellation d'origine protégée Rigotte de Condrieu homologué par l'arrêté du 21 mars 2022 publié au JORF du 29 mars 2022 - B.O. n°16 du 14 avril 2022",
+  "editeur": "Ministère de l'Agriculture — Bulletin officiel (lien de la fiche produit INAO)",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-423d5444-b239-4166-96ee-327fe057d3a2/telechargement",
+  "reference": "B.O. n°16 du 14 avril 2022 ; fiche INAO https://www.inao.gouv.fr/produit/rigotte-de-condrieu-16969 ; PDF sha256 f71c3f166358be782768c5826ca714ac7d4e2a90a528a85047f2c9b834e00c3e",
+  "date_publication": "2022-04-14",
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "cdc-rocamadour",
+  "nature": "source",
+  "titre": "Cahier des charges relatif à l'appellation d'origine protégée Rocamadour - BO n°42 du 16 octobre 2014",
+  "editeur": "Ministère de l'Agriculture — Bulletin officiel (lien de la fiche produit INAO)",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-ab406329-e35e-4155-adb7-c276fbba1221/telechargement",
+  "reference": "BO n°42 du 16 octobre 2014 ; fiche INAO https://www.inao.gouv.fr/produit/rocamadour-13352 ; PDF sha256 0a2a3f6effd121323c9fce282c7d7b2f81d7d5941556fb5b0dc496d1a7b161d1",
+  "date_publication": "2014-10-16",
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "cdc-roquefort",
+  "nature": "source",
+  "titre": "Cahier des charges modifié de l'AOP Roquefort - BO n°07 du 12 février 2026",
+  "editeur": "Ministère de l'Agriculture — Bulletin officiel (lien de la fiche produit INAO)",
+  "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-56d1c189-14dd-4062-9c4e-805d92aa1bc5/telechargement",
+  "reference": "BO n°07 du 12 février 2026 ; fiche INAO https://www.inao.gouv.fr/produit/roquefort-24302 ; PDF sha256 6db23242daae5ed5411028089b779c3067486a3ac8e177d7b5fc0534a7eba198",
+  "date_publication": "2026-02-12",
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "cdc-saint-nectaire",
+  "nature": "source",
+  "titre": "Cahier des charges modifié de l'AOP Saint-Nectaire, homologué par l’arrêté du 6 novembre 2025 relatif à la modification du cahier des charges de l'appellation d'origine protégée Saint-Nectaire - BO n°47 du 20 novembre 2025",
+  "editeur": "Ministère de l'Agriculture — Bulletin officiel (lien de la fiche produit INAO)",
+  "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-77cf54d6-a0da-46f7-9e10-76f1e8d7f30c/telechargement",
+  "reference": "BO n°47 du 20 novembre 2025 ; fiche INAO https://www.inao.gouv.fr/produit/saint-nectaire-24296 ; PDF sha256 9296e13b83ee26427ac217fbc9bae8213684ee7b8e44d3d047632e1664ed5697",
+  "date_publication": "2025-11-20",
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "cdc-sainte-maure-de-touraine",
+  "nature": "source",
+  "titre": "Cahier des charges de l'appellation d'origine protégée Sainte-Maure de Touraine, homologué par l'arrêté du 17 novembre 2021 publié au JORF du 27 novembre 2021 - BO n°49 du 2 décembre 2021",
+  "editeur": "Ministère de l'Agriculture — Bulletin officiel (lien de la fiche produit INAO)",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-0044ace0-9759-4aae-a3cf-fe706eac1395/telechargement",
+  "reference": "BO n°49 du 2 décembre 2021 ; fiche INAO https://www.inao.gouv.fr/produit/sainte-maure-de-touraine-16988 ; PDF sha256 589db077cc78c86e5b2a9b6b3bd373ec53b85d7b09ff55e64b147aceb0271a94",
+  "date_publication": "2021-12-02",
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "cdc-salers",
+  "nature": "source",
+  "titre": "Avis relatif à l’approbation par la Commission européenne d’une modification non mineure du cahier des charges de l’appellation d’origine protégée Salers - BO n°8 du 23 février 2023",
+  "editeur": "Ministère de l'Agriculture — Bulletin officiel (lien de la fiche produit INAO)",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-4d8c1931-0682-4d15-8aa2-1ff06e7c6494/telechargement",
+  "reference": "BO n°8 du 23 février 2023 ; fiche INAO https://www.inao.gouv.fr/produit/salers-16449 ; PDF sha256 25209d40782891af7045aafab16ae5f56891a7f283f6cdb262517ceeae7b3e33",
+  "date_publication": "2023-02-23",
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "cdc-selles-sur-cher",
+  "nature": "source",
+  "titre": "Cahier des charges à l'avis relatif à l'approbation par la Commission européenne de la modification du cahier des charges de l'appellation d'origine protégée Selles-sur-Cher - BO n°27 du 03 juillet 2014",
+  "editeur": "Ministère de l'Agriculture — Bulletin officiel (lien de la fiche produit INAO)",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-16585dce-91c1-45de-95eb-d935bbe00e3b/telechargement",
+  "reference": "BO n°27 du 03 juillet 2014 ; fiche INAO https://www.inao.gouv.fr/produit/selles-sur-cher-13168 ; PDF sha256 c215bbaa6a46a30f8f2133e21b200731e23249d8f563857d744ff3fd789ceb30",
+  "date_publication": "2014-07-03",
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "cdc-tome-des-bauges",
+  "nature": "source",
+  "titre": "Cahier des charges Tome des Bauges - BO n°14 du 02 avril 2015",
+  "editeur": "Ministère de l'Agriculture — Bulletin officiel (lien de la fiche produit INAO)",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-e0ce815f-32cb-4e80-8710-d48016527e19/telechargement",
+  "reference": "BO n°14 du 02 avril 2015 ; fiche INAO https://www.inao.gouv.fr/produit/tome-des-bauges-7886 ; PDF sha256 fe8a9ac638b8797dfb80963ca522fa61d58e7acb155fe60e81a4827d99985d5c",
+  "date_publication": "2015-04-02",
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "cdc-valencay",
+  "nature": "source",
+  "titre": "Cahier des charges associé à l'avis relatif à l'approbation par la Commission européenne de la modification du cahier des charges de l'appellation d'origine protégée Valençay - BO n°27 du 03 juillet 2014",
+  "editeur": "Ministère de l'Agriculture — Bulletin officiel (lien de la fiche produit INAO)",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-a6948b01-108c-494f-8ba7-f9e3f0930356/telechargement",
+  "reference": "BO n°27 du 03 juillet 2014 ; fiche INAO https://www.inao.gouv.fr/produit/valencay-13170 ; PDF sha256 4ee15c2dc544c7633fd6e1d2b676b88995c66616f44c56d18a2e7c602d678272",
+  "date_publication": "2014-07-03",
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "cog-geo-api",
+  "nature": "source",
+  "titre": "API Découpage administratif — départements et régions (Code officiel géographique)",
+  "editeur": "geo.api.gouv.fr (DINUM, données INSEE)",
+  "url": "https://geo.api.gouv.fr/departements?fields=nom,code,codeRegion",
+  "reference": "régions administratives en vigueur (découpage 2016)",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "fiche-inao-abondance",
+  "nature": "source",
+  "titre": "Fiche produit INAO « Abondance » (Le produit, Arômes et saveurs)",
+  "editeur": "INAO",
+  "url": "https://www.inao.gouv.fr/produit/abondance-17637",
+  "reference": "texte de présentation de la fiche (donnees/sources-copiees/fiches-inao/abondance.txt)",
+  "date_publication": null,
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "fiche-inao-banon",
+  "nature": "source",
+  "titre": "Fiche produit INAO « Banon » (Le produit, Arômes et saveurs)",
+  "editeur": "INAO",
+  "url": "https://www.inao.gouv.fr/produit/banon-15965",
+  "reference": "texte de présentation de la fiche (donnees/sources-copiees/fiches-inao/banon.txt)",
+  "date_publication": null,
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "fiche-inao-beaufort",
+  "nature": "source",
+  "titre": "Fiche produit INAO « Beaufort » (Le produit, Arômes et saveurs)",
+  "editeur": "INAO",
+  "url": "https://www.inao.gouv.fr/produit/beaufort-22661",
+  "reference": "texte de présentation de la fiche (donnees/sources-copiees/fiches-inao/beaufort.txt)",
+  "date_publication": null,
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "fiche-inao-bleu-d-auvergne",
+  "nature": "source",
+  "titre": "Fiche produit INAO « Bleu d'Auvergne » (Le produit, Arômes et saveurs)",
+  "editeur": "INAO",
+  "url": "https://www.inao.gouv.fr/produit/bleu-dauvergne-4562",
+  "reference": "texte de présentation de la fiche (donnees/sources-copiees/fiches-inao/bleu-d-auvergne.txt)",
+  "date_publication": null,
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "fiche-inao-bleu-de-gex-haut-jura",
+  "nature": "source",
+  "titre": "Fiche produit INAO « Bleu de Gex haut Jura » (Le produit, Arômes et saveurs)",
+  "editeur": "INAO",
+  "url": "https://www.inao.gouv.fr/produit/bleu-de-gex-haut-jura-ou-bleu-de-septmoncel-13171",
+  "reference": "texte de présentation de la fiche (donnees/sources-copiees/fiches-inao/bleu-de-gex-haut-jura.txt)",
+  "date_publication": null,
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "fiche-inao-bleu-des-causses",
+  "nature": "source",
+  "titre": "Fiche produit INAO « Bleu des Causses » (Le produit, Arômes et saveurs)",
+  "editeur": "INAO",
+  "url": "https://www.inao.gouv.fr/produit/bleu-des-causses-14230",
+  "reference": "texte de présentation de la fiche (donnees/sources-copiees/fiches-inao/bleu-des-causses.txt)",
+  "date_publication": null,
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "fiche-inao-bleu-du-vercors-sassenage",
+  "nature": "source",
+  "titre": "Fiche produit INAO « Bleu du Vercors-Sassenage » (Le produit, Arômes et saveurs)",
+  "editeur": "INAO",
+  "url": "https://www.inao.gouv.fr/produit/bleu-du-vercors-sassenage-24380",
+  "reference": "texte de présentation de la fiche (donnees/sources-copiees/fiches-inao/bleu-du-vercors-sassenage.txt)",
+  "date_publication": null,
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "fiche-inao-brie-de-meaux",
+  "nature": "source",
+  "titre": "Fiche produit INAO « Brie de Meaux » (Le produit, Arômes et saveurs)",
+  "editeur": "INAO",
+  "url": "https://www.inao.gouv.fr/produit/brie-de-meaux-16167",
+  "reference": "texte de présentation de la fiche (donnees/sources-copiees/fiches-inao/brie-de-meaux.txt)",
+  "date_publication": null,
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "fiche-inao-brie-de-melun",
+  "nature": "source",
+  "titre": "Fiche produit INAO « Brie de Melun » (Le produit, Arômes et saveurs)",
+  "editeur": "INAO",
+  "url": "https://www.inao.gouv.fr/produit/brie-de-melun-16351",
+  "reference": "texte de présentation de la fiche (donnees/sources-copiees/fiches-inao/brie-de-melun.txt)",
+  "date_publication": null,
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "fiche-inao-brocciu",
+  "nature": "source",
+  "titre": "Fiche produit INAO « Brocciu » (Le produit, Arômes et saveurs)",
+  "editeur": "INAO",
+  "url": "https://www.inao.gouv.fr/produit/brocciu-16325",
+  "reference": "texte de présentation de la fiche (donnees/sources-copiees/fiches-inao/brocciu.txt)",
+  "date_publication": null,
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "fiche-inao-camembert-de-normandie",
+  "nature": "source",
+  "titre": "Fiche produit INAO « Camembert de Normandie » (Le produit, Arômes et saveurs)",
+  "editeur": "INAO",
+  "url": "https://www.inao.gouv.fr/produit/camembert-de-normandie-21884",
+  "reference": "texte de présentation de la fiche (donnees/sources-copiees/fiches-inao/camembert-de-normandie.txt)",
+  "date_publication": null,
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "fiche-inao-cantal",
+  "nature": "source",
+  "titre": "Fiche produit INAO « Cantal » (Le produit, Arômes et saveurs)",
+  "editeur": "INAO",
+  "url": "https://www.inao.gouv.fr/produit/cantal-ou-fourme-de-cantal-15010",
+  "reference": "texte de présentation de la fiche (donnees/sources-copiees/fiches-inao/cantal.txt)",
+  "date_publication": null,
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "fiche-inao-chabichou-du-poitou",
+  "nature": "source",
+  "titre": "Fiche produit INAO « Chabichou du Poitou » (Le produit, Arômes et saveurs)",
+  "editeur": "INAO",
+  "url": "https://www.inao.gouv.fr/produit/chabichou-du-poitou-16081",
+  "reference": "texte de présentation de la fiche (donnees/sources-copiees/fiches-inao/chabichou-du-poitou.txt)",
+  "date_publication": null,
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "fiche-inao-chaource",
+  "nature": "source",
+  "titre": "Fiche produit INAO « Chaource » (Le produit, Arômes et saveurs)",
+  "editeur": "INAO",
+  "url": "https://www.inao.gouv.fr/produit/chaource-22317",
+  "reference": "texte de présentation de la fiche (donnees/sources-copiees/fiches-inao/chaource.txt)",
+  "date_publication": null,
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "fiche-inao-charolais",
+  "nature": "source",
+  "titre": "Fiche produit INAO « Charolais » (Le produit, Arômes et saveurs)",
+  "editeur": "INAO",
+  "url": "https://www.inao.gouv.fr/produit/charolais-13191",
+  "reference": "texte de présentation de la fiche (donnees/sources-copiees/fiches-inao/charolais.txt)",
+  "date_publication": null,
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "fiche-inao-chevrotin",
+  "nature": "source",
+  "titre": "Fiche produit INAO « Chevrotin » (Le produit, Arômes et saveurs)",
+  "editeur": "INAO",
+  "url": "https://www.inao.gouv.fr/produit/chevrotin-13476",
+  "reference": "texte de présentation de la fiche (donnees/sources-copiees/fiches-inao/chevrotin.txt)",
+  "date_publication": null,
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "fiche-inao-comte",
+  "nature": "source",
+  "titre": "Fiche produit INAO « Comté » (Le produit, Arômes et saveurs)",
+  "editeur": "INAO",
+  "url": "https://www.inao.gouv.fr/produit/comte-21935",
+  "reference": "texte de présentation de la fiche (donnees/sources-copiees/fiches-inao/comte.txt)",
+  "date_publication": null,
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "fiche-inao-crottin-de-chavignol",
+  "nature": "source",
+  "titre": "Fiche produit INAO « Crottin de Chavignol » (Le produit, Arômes et saveurs)",
+  "editeur": "INAO",
+  "url": "https://www.inao.gouv.fr/produit/chavignol-16448",
+  "reference": "texte de présentation de la fiche (donnees/sources-copiees/fiches-inao/crottin-de-chavignol.txt)",
+  "date_publication": null,
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "fiche-inao-epoisses",
+  "nature": "source",
+  "titre": "Fiche produit INAO « Epoisses » (Le produit, Arômes et saveurs)",
+  "editeur": "INAO",
+  "url": "https://www.inao.gouv.fr/produit/epoisses-7148",
+  "reference": "texte de présentation de la fiche (donnees/sources-copiees/fiches-inao/epoisses.txt)",
+  "date_publication": null,
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "fiche-inao-fourme-d-ambert",
+  "nature": "source",
+  "titre": "Fiche produit INAO « Fourme d'Ambert » (Le produit, Arômes et saveurs)",
+  "editeur": "INAO",
+  "url": "https://www.inao.gouv.fr/produit/fourme-dambert-13163",
+  "reference": "texte de présentation de la fiche (donnees/sources-copiees/fiches-inao/fourme-d-ambert.txt)",
+  "date_publication": null,
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "fiche-inao-fourme-de-montbrison",
+  "nature": "source",
+  "titre": "Fiche produit INAO « Fourme de Montbrison » (Le produit, Arômes et saveurs)",
+  "editeur": "INAO",
+  "url": "https://www.inao.gouv.fr/produit/fourme-de-montbrison-22287",
+  "reference": "texte de présentation de la fiche (donnees/sources-copiees/fiches-inao/fourme-de-montbrison.txt)",
+  "date_publication": null,
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "fiche-inao-laguiole",
+  "nature": "source",
+  "titre": "Fiche produit INAO « Laguiole » (Le produit, Arômes et saveurs)",
+  "editeur": "INAO",
+  "url": "https://www.inao.gouv.fr/produit/laguiole-16326",
+  "reference": "texte de présentation de la fiche (donnees/sources-copiees/fiches-inao/laguiole.txt)",
+  "date_publication": null,
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "fiche-inao-langres",
+  "nature": "source",
+  "titre": "Fiche produit INAO « Langres » (Le produit, Arômes et saveurs)",
+  "editeur": "INAO",
+  "url": "https://www.inao.gouv.fr/produit/langres-4202",
+  "reference": "texte de présentation de la fiche (donnees/sources-copiees/fiches-inao/langres.txt)",
+  "date_publication": null,
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "fiche-inao-livarot",
+  "nature": "source",
+  "titre": "Fiche produit INAO « Livarot » (Le produit, Arômes et saveurs)",
+  "editeur": "INAO",
+  "url": "https://www.inao.gouv.fr/produit/livarot-4593",
+  "reference": "texte de présentation de la fiche (donnees/sources-copiees/fiches-inao/livarot.txt)",
+  "date_publication": null,
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "fiche-inao-maconnais",
+  "nature": "source",
+  "titre": "Fiche produit INAO « Mâconnais » (Le produit, Arômes et saveurs)",
+  "editeur": "INAO",
+  "url": "https://www.inao.gouv.fr/produit/maconnais-7110",
+  "reference": "texte de présentation de la fiche (donnees/sources-copiees/fiches-inao/maconnais.txt)",
+  "date_publication": null,
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "fiche-inao-maroilles",
+  "nature": "source",
+  "titre": "Fiche produit INAO « Maroilles » (Le produit, Arômes et saveurs)",
+  "editeur": "INAO",
+  "url": "https://www.inao.gouv.fr/produit/maroilles-ou-marolles-13200",
+  "reference": "texte de présentation de la fiche (donnees/sources-copiees/fiches-inao/maroilles.txt)",
+  "date_publication": null,
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "fiche-inao-mont-d-or",
+  "nature": "source",
+  "titre": "Fiche produit INAO « Mont d'Or » (Le produit, Arômes et saveurs)",
+  "editeur": "INAO",
+  "url": "https://www.inao.gouv.fr/produit/mont-dor-ou-vacherin-du-haut-doubs-21970",
+  "reference": "texte de présentation de la fiche (donnees/sources-copiees/fiches-inao/mont-d-or.txt)",
+  "date_publication": null,
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "fiche-inao-morbier",
+  "nature": "source",
+  "titre": "Fiche produit INAO « Morbier » (Le produit, Arômes et saveurs)",
+  "editeur": "INAO",
+  "url": "https://www.inao.gouv.fr/produit/morbier-21936",
+  "reference": "texte de présentation de la fiche (donnees/sources-copiees/fiches-inao/morbier.txt)",
+  "date_publication": null,
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "fiche-inao-munster",
+  "nature": "source",
+  "titre": "Fiche produit INAO « Munster » (Le produit, Arômes et saveurs)",
+  "editeur": "INAO",
+  "url": "https://www.inao.gouv.fr/produit/munster-16348",
+  "reference": "texte de présentation de la fiche (donnees/sources-copiees/fiches-inao/munster.txt)",
+  "date_publication": null,
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "fiche-inao-neufchatel",
+  "nature": "source",
+  "titre": "Fiche produit INAO « Neufchâtel » (Le produit, Arômes et saveurs)",
+  "editeur": "INAO",
+  "url": "https://www.inao.gouv.fr/produit/neufchatel-13169",
+  "reference": "texte de présentation de la fiche (donnees/sources-copiees/fiches-inao/neufchatel.txt)",
+  "date_publication": null,
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "fiche-inao-ossau-iraty",
+  "nature": "source",
+  "titre": "Fiche produit INAO « Ossau-Iraty » (Le produit, Arômes et saveurs)",
+  "editeur": "INAO",
+  "url": "https://www.inao.gouv.fr/produit/ossau-iraty-13705",
+  "reference": "texte de présentation de la fiche (donnees/sources-copiees/fiches-inao/ossau-iraty.txt)",
+  "date_publication": null,
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "fiche-inao-pelardon",
+  "nature": "source",
+  "titre": "Fiche produit INAO « Pélardon » (Le produit, Arômes et saveurs)",
+  "editeur": "INAO",
+  "url": "https://www.inao.gouv.fr/produit/pelardon-4532",
+  "reference": "texte de présentation de la fiche (donnees/sources-copiees/fiches-inao/pelardon.txt)",
+  "date_publication": null,
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "fiche-inao-picodon",
+  "nature": "source",
+  "titre": "Fiche produit INAO « Picodon » (Le produit, Arômes et saveurs)",
+  "editeur": "INAO",
+  "url": "https://www.inao.gouv.fr/produit/picodon-4229",
+  "reference": "texte de présentation de la fiche (donnees/sources-copiees/fiches-inao/picodon.txt)",
+  "date_publication": null,
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "fiche-inao-pont-l-eveque",
+  "nature": "source",
+  "titre": "Fiche produit INAO « Pont-l'Évêque » (Le produit, Arômes et saveurs)",
+  "editeur": "INAO",
+  "url": "https://www.inao.gouv.fr/produit/pont-leveque-13477",
+  "reference": "texte de présentation de la fiche (donnees/sources-copiees/fiches-inao/pont-l-eveque.txt)",
+  "date_publication": null,
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "fiche-inao-pouligny-saint-pierre",
+  "nature": "source",
+  "titre": "Fiche produit INAO « Pouligny-Saint-Pierre » (Le produit, Arômes et saveurs)",
+  "editeur": "INAO",
+  "url": "https://www.inao.gouv.fr/produit/pouligny-saint-pierre-4583",
+  "reference": "texte de présentation de la fiche (donnees/sources-copiees/fiches-inao/pouligny-saint-pierre.txt)",
+  "date_publication": null,
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "fiche-inao-reblochon",
+  "nature": "source",
+  "titre": "Fiche produit INAO « Reblochon » (Le produit, Arômes et saveurs)",
+  "editeur": "INAO",
+  "url": "https://www.inao.gouv.fr/produit/reblochon-ou-reblochon-de-savoie-16291",
+  "reference": "texte de présentation de la fiche (donnees/sources-copiees/fiches-inao/reblochon.txt)",
+  "date_publication": null,
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "fiche-inao-rigotte-de-condrieu",
+  "nature": "source",
+  "titre": "Fiche produit INAO « Rigotte de Condrieu » (Le produit, Arômes et saveurs)",
+  "editeur": "INAO",
+  "url": "https://www.inao.gouv.fr/produit/rigotte-de-condrieu-16969",
+  "reference": "texte de présentation de la fiche (donnees/sources-copiees/fiches-inao/rigotte-de-condrieu.txt)",
+  "date_publication": null,
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "fiche-inao-rocamadour",
+  "nature": "source",
+  "titre": "Fiche produit INAO « Rocamadour » (Le produit, Arômes et saveurs)",
+  "editeur": "INAO",
+  "url": "https://www.inao.gouv.fr/produit/rocamadour-13352",
+  "reference": "texte de présentation de la fiche (donnees/sources-copiees/fiches-inao/rocamadour.txt)",
+  "date_publication": null,
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "fiche-inao-roquefort",
+  "nature": "source",
+  "titre": "Fiche produit INAO « Roquefort » (Le produit, Arômes et saveurs)",
+  "editeur": "INAO",
+  "url": "https://www.inao.gouv.fr/produit/roquefort-24302",
+  "reference": "texte de présentation de la fiche (donnees/sources-copiees/fiches-inao/roquefort.txt)",
+  "date_publication": null,
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "fiche-inao-saint-nectaire",
+  "nature": "source",
+  "titre": "Fiche produit INAO « Saint-Nectaire » (Le produit, Arômes et saveurs)",
+  "editeur": "INAO",
+  "url": "https://www.inao.gouv.fr/produit/saint-nectaire-24296",
+  "reference": "texte de présentation de la fiche (donnees/sources-copiees/fiches-inao/saint-nectaire.txt)",
+  "date_publication": null,
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "fiche-inao-sainte-maure-de-touraine",
+  "nature": "source",
+  "titre": "Fiche produit INAO « Sainte-Maure de Touraine » (Le produit, Arômes et saveurs)",
+  "editeur": "INAO",
+  "url": "https://www.inao.gouv.fr/produit/sainte-maure-de-touraine-16988",
+  "reference": "texte de présentation de la fiche (donnees/sources-copiees/fiches-inao/sainte-maure-de-touraine.txt)",
+  "date_publication": null,
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "fiche-inao-salers",
+  "nature": "source",
+  "titre": "Fiche produit INAO « Salers » (Le produit, Arômes et saveurs)",
+  "editeur": "INAO",
+  "url": "https://www.inao.gouv.fr/produit/salers-16449",
+  "reference": "texte de présentation de la fiche (donnees/sources-copiees/fiches-inao/salers.txt)",
+  "date_publication": null,
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "fiche-inao-selles-sur-cher",
+  "nature": "source",
+  "titre": "Fiche produit INAO « Selles-sur-Cher » (Le produit, Arômes et saveurs)",
+  "editeur": "INAO",
+  "url": "https://www.inao.gouv.fr/produit/selles-sur-cher-13168",
+  "reference": "texte de présentation de la fiche (donnees/sources-copiees/fiches-inao/selles-sur-cher.txt)",
+  "date_publication": null,
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "fiche-inao-tome-des-bauges",
+  "nature": "source",
+  "titre": "Fiche produit INAO « Tome des Bauges » (Le produit, Arômes et saveurs)",
+  "editeur": "INAO",
+  "url": "https://www.inao.gouv.fr/produit/tome-des-bauges-7886",
+  "reference": "texte de présentation de la fiche (donnees/sources-copiees/fiches-inao/tome-des-bauges.txt)",
+  "date_publication": null,
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "fiche-inao-valencay",
+  "nature": "source",
+  "titre": "Fiche produit INAO « Valençay » (Le produit, Arômes et saveurs)",
+  "editeur": "INAO",
+  "url": "https://www.inao.gouv.fr/produit/valencay-13170",
+  "reference": "texte de présentation de la fiche (donnees/sources-copiees/fiches-inao/valencay.txt)",
+  "date_publication": null,
+  "date_consultation": "2026-10-27"
+ },
+ {
+  "id": "inao-communes-aires",
+  "nature": "source",
+  "titre": "Aires géographiques des AOC/AOP — liste des communes par aire",
+  "editeur": "INAO (data.gouv.fr)",
+  "url": "https://static.data.gouv.fr/resources/aires-geographiques-des-aoc-aop/20251009-122320/2025-10-09-comagri-communes-aires-ao.csv",
+  "reference": "fichier du 2025-10-09 (communes-aires-ao.csv)",
+  "date_publication": "2025-10-09",
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "inao-delimitation-aires",
+  "nature": "source",
+  "titre": "Délimitation des aires géographiques des SIQO (contours)",
+  "editeur": "INAO (data.gouv.fr)",
+  "url": "https://static.data.gouv.fr/resources/delimitation-des-aires-geographiques-des-siqo/20261019-213522/2026-10-19-delim-aire-geographique-shp.zip",
+  "reference": "fichier du 2026-10-19, dissous par id_denom et simplifié par carte-aop-fromages (zones-aop.geojson)",
+  "date_publication": "2026-10-19",
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "inao-referentiel-siqo",
+  "nature": "source",
+  "titre": "Référentiel des produits sous signe officiel d'identification de la qualité et de l'origine (SIQO)",
+  "editeur": "INAO (data.gouv.fr)",
+  "url": "https://static.data.gouv.fr/resources/referentiel-des-produits-sous-signe-officiel-didentification-de-la-qualite-et-de-lorigine-siqo/20251231-153733/2025-12-31-inao-ref-produit-siqo.csv",
+  "reference": "extraction du 2025-12-31 ; lignes AOP de la classe UE « Fromages » (47)",
+  "date_publication": "2025-12-31",
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "producteurs-abondance",
+  "nature": "source",
+  "titre": "fromageabondance.fr — Trouver un producteur",
+  "editeur": "site de la source (syndicat, interprofession ou organisme), collecté par carte-aop-fromages",
+  "url": "https://www.fromageabondance.fr/producteurs/",
+  "reference": "liste copiée de ~/Sites/carte-aop-fromages/data/producteurs-abondance.json",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "producteurs-banon",
+  "nature": "source",
+  "titre": "Archive web (2013) de banon-aoc.com — Syndicat du Banon",
+  "editeur": "site de la source (syndicat, interprofession ou organisme), collecté par carte-aop-fromages",
+  "url": "https://web.archive.org/web/2013id_/http://www.banon-aoc.com/fermiers.html",
+  "reference": "liste copiée de ~/Sites/carte-aop-fromages/data/producteurs-banon.json",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "producteurs-beaufort",
+  "nature": "source",
+  "titre": "fromage-beaufort.com — Où nous trouver ?",
+  "editeur": "site de la source (syndicat, interprofession ou organisme), collecté par carte-aop-fromages",
+  "url": "https://www.fromage-beaufort.com/fr/products/ou-nous-trouver?category_id=3",
+  "reference": "liste copiée de ~/Sites/carte-aop-fromages/data/producteurs-beaufort.json",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "producteurs-bleu-d-auvergne",
+  "nature": "source",
+  "titre": "fromage-aop-bleu-auvergne.com — Les producteurs",
+  "editeur": "site de la source (syndicat, interprofession ou organisme), collecté par carte-aop-fromages",
+  "url": "https://www.fromage-aop-bleu-auvergne.com/auvergne/producteurs/",
+  "reference": "liste copiée de ~/Sites/carte-aop-fromages/data/producteurs-bleu-d-auvergne.json",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "producteurs-bleu-de-gex-haut-jura",
+  "nature": "source",
+  "titre": "bleu-de-gex.com — Nos fromageries",
+  "editeur": "site de la source (syndicat, interprofession ou organisme), collecté par carte-aop-fromages",
+  "url": "https://www.bleu-de-gex.com/fromageries-bleu-de-gex/nos-fromageries/",
+  "reference": "liste copiée de ~/Sites/carte-aop-fromages/data/producteurs-bleu-de-gex-haut-jura.json",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "producteurs-bleu-des-causses",
+  "nature": "source",
+  "titre": "bleu-des-causses.com — Nous rencontrer",
+  "editeur": "site de la source (syndicat, interprofession ou organisme), collecté par carte-aop-fromages",
+  "url": "https://www.bleu-des-causses.com/retrouver/nous-rencontrer/",
+  "reference": "liste copiée de ~/Sites/carte-aop-fromages/data/producteurs-bleu-des-causses.json",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "producteurs-bleu-du-vercors-sassenage",
+  "nature": "source",
+  "titre": "vercorslait.com — Les points de vente",
+  "editeur": "site de la source (syndicat, interprofession ou organisme), collecté par carte-aop-fromages",
+  "url": "https://www.vercorslait.com/les-points-de-vente",
+  "reference": "liste copiée de ~/Sites/carte-aop-fromages/data/producteurs-bleu-du-vercors-sassenage.json",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "producteurs-brie-de-meaux",
+  "nature": "source",
+  "titre": "briedemeauxetdemelun.fr — Fabricants / Affineurs",
+  "editeur": "site de la source (syndicat, interprofession ou organisme), collecté par carte-aop-fromages",
+  "url": "https://www.briedemeauxetdemelun.fr/",
+  "reference": "liste copiée de ~/Sites/carte-aop-fromages/data/producteurs-brie-de-meaux.json",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "producteurs-brie-de-melun",
+  "nature": "source",
+  "titre": "briedemeauxetdemelun.fr — Fabricants / Affineurs",
+  "editeur": "site de la source (syndicat, interprofession ou organisme), collecté par carte-aop-fromages",
+  "url": "https://www.briedemeauxetdemelun.fr/",
+  "reference": "liste copiée de ~/Sites/carte-aop-fromages/data/producteurs-brie-de-melun.json",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "producteurs-brocciu",
+  "nature": "source",
+  "titre": "odarc.corsica — A Strada di i Sensi (brochure 2024)",
+  "editeur": "site de la source (syndicat, interprofession ou organisme), collecté par carte-aop-fromages",
+  "url": "https://www.odarc.corsica/Les-brochures_a405.html",
+  "reference": "liste copiée de ~/Sites/carte-aop-fromages/data/producteurs-brocciu.json",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "producteurs-camembert-de-normandie",
+  "nature": "source",
+  "titre": "routedesfromagesdenormandie.fr — La carte de la route des fromages",
+  "editeur": "site de la source (syndicat, interprofession ou organisme), collecté par carte-aop-fromages",
+  "url": "https://www.routedesfromagesdenormandie.fr/creez-votre-route-des-fromages/",
+  "reference": "liste copiée de ~/Sites/carte-aop-fromages/data/producteurs-camembert-de-normandie.json",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "producteurs-cantal",
+  "nature": "source",
+  "titre": "jaimelecantal.fr — Opérateurs Cantal AOP (PDF)",
+  "editeur": "site de la source (syndicat, interprofession ou organisme), collecté par carte-aop-fromages",
+  "url": "https://www.jaimelecantal.fr/wp-content/uploads/2023/02/Producteurs-Fermiers-AOP-Cantal.pdf",
+  "reference": "liste copiée de ~/Sites/carte-aop-fromages/data/producteurs-cantal.json",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "producteurs-chabichou-du-poitou",
+  "nature": "source",
+  "titre": "chabichou-du-poitou.eu — Les producteurs",
+  "editeur": "site de la source (syndicat, interprofession ou organisme), collecté par carte-aop-fromages",
+  "url": "https://www.chabichou-du-poitou.eu/les-producteurs-de-chabichou-du-poitou",
+  "reference": "liste copiée de ~/Sites/carte-aop-fromages/data/producteurs-chabichou-du-poitou.json",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "producteurs-chaource",
+  "nature": "source",
+  "titre": "fromage-chaource.fr — La filière",
+  "editeur": "site de la source (syndicat, interprofession ou organisme), collecté par carte-aop-fromages",
+  "url": "https://fromage-chaource.fr/filiere-chaource-fromage-aop/",
+  "reference": "liste copiée de ~/Sites/carte-aop-fromages/data/producteurs-chaource.json",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "producteurs-chevrotin",
+  "nature": "source",
+  "titre": "chevrotin-aop.fr — Les producteurs",
+  "editeur": "site de la source (syndicat, interprofession ou organisme), collecté par carte-aop-fromages",
+  "url": "https://www.chevrotin-aop.fr/producteurs-chevrotin-aop/",
+  "reference": "liste copiée de ~/Sites/carte-aop-fromages/data/producteurs-chevrotin.json",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "producteurs-comte",
+  "nature": "source",
+  "titre": "comte.com — Les Routes du Comté",
+  "editeur": "site de la source (syndicat, interprofession ou organisme), collecté par carte-aop-fromages",
+  "url": "https://www.comte.com/sur-les-routes-du-comte/",
+  "reference": "liste copiée de ~/Sites/carte-aop-fromages/data/producteurs-comte.json",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "producteurs-crottin-de-chavignol",
+  "nature": "source",
+  "titre": "crottindechavignol.fr — Fromageries en AOP Chavignol",
+  "editeur": "site de la source (syndicat, interprofession ou organisme), collecté par carte-aop-fromages",
+  "url": "https://crottindechavignol.fr/professionnels/producteurs",
+  "reference": "liste copiée de ~/Sites/carte-aop-fromages/data/producteurs-crottin-de-chavignol.json",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "producteurs-epoisses",
+  "nature": "source",
+  "titre": "fromage-epoisses.com + Wikipédia (opérateurs habilités)",
+  "editeur": "site de la source (syndicat, interprofession ou organisme), collecté par carte-aop-fromages",
+  "url": "https://fromage-epoisses.com/",
+  "reference": "liste copiée de ~/Sites/carte-aop-fromages/data/producteurs-epoisses.json",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "producteurs-fourme-d-ambert",
+  "nature": "source",
+  "titre": "fourme-ambert.com — Les producteurs",
+  "editeur": "site de la source (syndicat, interprofession ou organisme), collecté par carte-aop-fromages",
+  "url": "https://www.fourme-ambert.com/fromage-aop/producteurs/",
+  "reference": "liste copiée de ~/Sites/carte-aop-fromages/data/producteurs-fourme-d-ambert.json",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "producteurs-fourme-de-montbrison",
+  "nature": "source",
+  "titre": "fourme-de-montbrison.fr — Fromageries et producteurs fermiers",
+  "editeur": "site de la source (syndicat, interprofession ou organisme), collecté par carte-aop-fromages",
+  "url": "https://fourme-de-montbrison.fr/fromageries/",
+  "reference": "liste copiée de ~/Sites/carte-aop-fromages/data/producteurs-fourme-de-montbrison.json",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "producteurs-laguiole",
+  "nature": "source",
+  "titre": "fromage-laguiole.fr — Fabricants affineurs",
+  "editeur": "site de la source (syndicat, interprofession ou organisme), collecté par carte-aop-fromages",
+  "url": "https://www.fromage-laguiole.fr/fr/savourez-le-laguiole/achetez-votre-laguiole.php",
+  "reference": "liste copiée de ~/Sites/carte-aop-fromages/data/producteurs-laguiole.json",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "producteurs-langres",
+  "nature": "source",
+  "titre": "fromagedelangres.com — Fromageries",
+  "editeur": "site de la source (syndicat, interprofession ou organisme), collecté par carte-aop-fromages",
+  "url": "https://fromagedelangres.com/",
+  "reference": "liste copiée de ~/Sites/carte-aop-fromages/data/producteurs-langres.json",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "producteurs-livarot",
+  "nature": "source",
+  "titre": "routedesfromagesdenormandie.fr — La carte de la route des fromages",
+  "editeur": "site de la source (syndicat, interprofession ou organisme), collecté par carte-aop-fromages",
+  "url": "https://www.routedesfromagesdenormandie.fr/creez-votre-route-des-fromages/",
+  "reference": "liste copiée de ~/Sites/carte-aop-fromages/data/producteurs-livarot.json",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "producteurs-maroilles",
+  "nature": "source",
+  "titre": "maroilles-aop.fr — ODG Maroilles",
+  "editeur": "site de la source (syndicat, interprofession ou organisme), collecté par carte-aop-fromages",
+  "url": "https://www.maroilles-aop.fr/odg-maroilles/",
+  "reference": "liste copiée de ~/Sites/carte-aop-fromages/data/producteurs-maroilles.json",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "producteurs-mont-d-or",
+  "nature": "source",
+  "titre": "mont-dor.com — Liste des fromageries",
+  "editeur": "site de la source (syndicat, interprofession ou organisme), collecté par carte-aop-fromages",
+  "url": "https://www.mont-dor.com/la-filiere/",
+  "reference": "liste copiée de ~/Sites/carte-aop-fromages/data/producteurs-mont-d-or.json",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "producteurs-morbier",
+  "nature": "source",
+  "titre": "fromage-morbier.com — Fromageries & affineurs",
+  "editeur": "site de la source (syndicat, interprofession ou organisme), collecté par carte-aop-fromages",
+  "url": "https://www.fromage-morbier.com/filiere/",
+  "reference": "liste copiée de ~/Sites/carte-aop-fromages/data/producteurs-morbier.json",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "producteurs-mothais-sur-feuille",
+  "nature": "source",
+  "titre": "mothaissurfeuille.eu — Nos producteurs (PDF)",
+  "editeur": "site de la source (syndicat, interprofession ou organisme), collecté par carte-aop-fromages",
+  "url": "https://mothaissurfeuille.eu/wp-content/uploads/2026/09/Producteurs_MSF-11092026.pdf",
+  "reference": "liste copiée de ~/Sites/carte-aop-fromages/data/producteurs-mothais-sur-feuille.json",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "producteurs-munster",
+  "nature": "source",
+  "titre": "munster-aop.com — Retrouvez les producteurs",
+  "editeur": "site de la source (syndicat, interprofession ou organisme), collecté par carte-aop-fromages",
+  "url": "https://munster-aop.com/retrouvez-les-producteurs/",
+  "reference": "liste copiée de ~/Sites/carte-aop-fromages/data/producteurs-munster.json",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "producteurs-neufchatel",
+  "nature": "source",
+  "titre": "routedesfromagesdenormandie.fr — La carte de la route des fromages",
+  "editeur": "site de la source (syndicat, interprofession ou organisme), collecté par carte-aop-fromages",
+  "url": "https://www.routedesfromagesdenormandie.fr/creez-votre-route-des-fromages/",
+  "reference": "liste copiée de ~/Sites/carte-aop-fromages/data/producteurs-neufchatel.json",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "producteurs-ossau-iraty",
+  "nature": "source",
+  "titre": "ossau-iraty.fr — Route du fromage AOP",
+  "editeur": "site de la source (syndicat, interprofession ou organisme), collecté par carte-aop-fromages",
+  "url": "https://www.ossau-iraty.fr/route-du-fromage-aop/rechercher-une-etape",
+  "reference": "liste copiée de ~/Sites/carte-aop-fromages/data/producteurs-ossau-iraty.json",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "producteurs-pelardon",
+  "nature": "source",
+  "titre": "pelardon-aop.fr — Les acteurs de la filière",
+  "editeur": "site de la source (syndicat, interprofession ou organisme), collecté par carte-aop-fromages",
+  "url": "http://pelardon-aop.fr/les-acteurs-de-la-filiere-aop-pelardon/",
+  "reference": "liste copiée de ~/Sites/carte-aop-fromages/data/producteurs-pelardon.json",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "producteurs-picodon",
+  "nature": "source",
+  "titre": "picodon-aop.fr — Les producteurs",
+  "editeur": "site de la source (syndicat, interprofession ou organisme), collecté par carte-aop-fromages",
+  "url": "https://www.picodon-aop.fr/producteurs-picodon-aop/",
+  "reference": "liste copiée de ~/Sites/carte-aop-fromages/data/producteurs-picodon.json",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "producteurs-pont-l-eveque",
+  "nature": "source",
+  "titre": "routedesfromagesdenormandie.fr — La carte de la route des fromages",
+  "editeur": "site de la source (syndicat, interprofession ou organisme), collecté par carte-aop-fromages",
+  "url": "https://www.routedesfromagesdenormandie.fr/creez-votre-route-des-fromages/",
+  "reference": "liste copiée de ~/Sites/carte-aop-fromages/data/producteurs-pont-l-eveque.json",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "producteurs-pouligny-saint-pierre",
+  "nature": "source",
+  "titre": "pouligny-saint-pierre-aop.fr — Les producteurs",
+  "editeur": "site de la source (syndicat, interprofession ou organisme), collecté par carte-aop-fromages",
+  "url": "https://pouligny-saint-pierre-aop.fr/les-producteurs",
+  "reference": "liste copiée de ~/Sites/carte-aop-fromages/data/producteurs-pouligny-saint-pierre.json",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "producteurs-reblochon",
+  "nature": "source",
+  "titre": "reblochon.fr — La visite",
+  "editeur": "site de la source (syndicat, interprofession ou organisme), collecté par carte-aop-fromages",
+  "url": "https://www.reblochon.fr/nous-rencontrer/la-visite/",
+  "reference": "liste copiée de ~/Sites/carte-aop-fromages/data/producteurs-reblochon.json",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "producteurs-rigotte-de-condrieu",
+  "nature": "source",
+  "titre": "rigottedecondrieu.fr — Les producteurs",
+  "editeur": "site de la source (syndicat, interprofession ou organisme), collecté par carte-aop-fromages",
+  "url": "https://www.rigottedecondrieu.fr/producteurs-rigotte-condrieu-aop/",
+  "reference": "liste copiée de ~/Sites/carte-aop-fromages/data/producteurs-rigotte-de-condrieu.json",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "producteurs-rocamadour",
+  "nature": "source",
+  "titre": "aop-rocamadour.com — Les producteurs",
+  "editeur": "site de la source (syndicat, interprofession ou organisme), collecté par carte-aop-fromages",
+  "url": "https://www.aop-rocamadour.com/le-rocamadour-aop/les-producteurs/",
+  "reference": "liste copiée de ~/Sites/carte-aop-fromages/data/producteurs-rocamadour.json",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "producteurs-roquefort",
+  "nature": "source",
+  "titre": "roquefort.fr — Visiter les caves",
+  "editeur": "site de la source (syndicat, interprofession ou organisme), collecté par carte-aop-fromages",
+  "url": "https://www.roquefort.fr/visiter-les-caves/",
+  "reference": "liste copiée de ~/Sites/carte-aop-fromages/data/producteurs-roquefort.json",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "producteurs-saint-nectaire",
+  "nature": "source",
+  "titre": "aop-saintnectaire.com — Visites et ventes sur la zone AOP",
+  "editeur": "site de la source (syndicat, interprofession ou organisme), collecté par carte-aop-fromages",
+  "url": "https://www.aop-saintnectaire.com/fromage/visites-et-ventes-sur-la-zone-aop/",
+  "reference": "liste copiée de ~/Sites/carte-aop-fromages/data/producteurs-saint-nectaire.json",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "producteurs-sainte-maure-de-touraine",
+  "nature": "source",
+  "titre": "stemauredetouraine.fr — Visitez les producteurs",
+  "editeur": "site de la source (syndicat, interprofession ou organisme), collecté par carte-aop-fromages",
+  "url": "http://www.stemauredetouraine.fr/visitez-les-producteurs/",
+  "reference": "liste copiée de ~/Sites/carte-aop-fromages/data/producteurs-sainte-maure-de-touraine.json",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "producteurs-salers",
+  "nature": "source",
+  "titre": "aop-salers.com — Listes des producteurs et affineurs (PDF)",
+  "editeur": "site de la source (syndicat, interprofession ou organisme), collecté par carte-aop-fromages",
+  "url": "https://www.aop-salers.com/wp-content/uploads/2022/03/Liste-producteurs-Salers-29-03-2022.pdf",
+  "reference": "liste copiée de ~/Sites/carte-aop-fromages/data/producteurs-salers.json",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "producteurs-selles-sur-cher",
+  "nature": "source",
+  "titre": "aop-sellessurcher.com — Producteurs et affineurs",
+  "editeur": "site de la source (syndicat, interprofession ou organisme), collecté par carte-aop-fromages",
+  "url": "https://www.aop-sellessurcher.com/producteurs-fermiers/",
+  "reference": "liste copiée de ~/Sites/carte-aop-fromages/data/producteurs-selles-sur-cher.json",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "producteurs-tome-des-bauges",
+  "nature": "source",
+  "titre": "tome-des-bauges.com — Nos producteurs",
+  "editeur": "site de la source (syndicat, interprofession ou organisme), collecté par carte-aop-fromages",
+  "url": "https://www.tome-des-bauges.com/tous-les-producteurs.html",
+  "reference": "liste copiée de ~/Sites/carte-aop-fromages/data/producteurs-tome-des-bauges.json",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "producteurs-valencay",
+  "nature": "source",
+  "titre": "fromage-aop-valencay.com — Producteurs et affineurs",
+  "editeur": "site de la source (syndicat, interprofession ou organisme), collecté par carte-aop-fromages",
+  "url": "https://www.fromage-aop-valencay.com/producteurs-fermiers/",
+  "reference": "liste copiée de ~/Sites/carte-aop-fromages/data/producteurs-valencay.json",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-001",
+  "nature": "page consultée",
+  "titre": "robots.txt",
+  "editeur": "agriculture.gouv.fr",
+  "url": "http://agriculture.gouv.fr/robots.txt",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-002",
+  "nature": "page consultée",
+  "titre": "cahier des charges pelardon",
+  "editeur": "agriculture.gouv.fr",
+  "url": "http://agriculture.gouv.fr/telecharger/69879?token=7370d20f0d0b10172bcb63f1d863df6c",
+  "reference": "HTTP 404 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-003",
+  "nature": "page consultée",
+  "titre": "Code officiel géographique (departements.json)",
+  "editeur": "geo.api.gouv.fr",
+  "url": "https://geo.api.gouv.fr/departements?fields=nom,code,codeRegion",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-004",
+  "nature": "page consultée",
+  "titre": "Code officiel géographique (regions.json)",
+  "editeur": "geo.api.gouv.fr",
+  "url": "https://geo.api.gouv.fr/regions?fields=nom,code",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-005",
+  "nature": "page consultée",
+  "titre": "robots.txt",
+  "editeur": "geo.api.gouv.fr",
+  "url": "https://geo.api.gouv.fr/robots.txt",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-006",
+  "nature": "page consultée",
+  "titre": "cahier des charges bleu-du-vercors-sassenage",
+  "editeur": "info.agriculture.gouv.fr",
+  "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-06255107-9f99-4fce-8a66-b76a1b2657be/telechargement",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-007",
+  "nature": "page consultée",
+  "titre": "cahier des charges roquefort",
+  "editeur": "info.agriculture.gouv.fr",
+  "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-56d1c189-14dd-4062-9c4e-805d92aa1bc5/telechargement",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-008",
+  "nature": "page consultée",
+  "titre": "cahier des charges morbier",
+  "editeur": "info.agriculture.gouv.fr",
+  "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-5759f38d-2678-4639-9b82-7d7541359a02/telechargement",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-009",
+  "nature": "page consultée",
+  "titre": "cahier des charges saint-nectaire",
+  "editeur": "info.agriculture.gouv.fr",
+  "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-77cf54d6-a0da-46f7-9e10-76f1e8d7f30c/telechargement",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-010",
+  "nature": "page consultée",
+  "titre": "cahier des charges comte",
+  "editeur": "info.agriculture.gouv.fr",
+  "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-a5dc2d3a-eff7-49bd-a9c7-387919793b41/telechargement",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-011",
+  "nature": "page consultée",
+  "titre": "cahier des charges chaource",
+  "editeur": "info.agriculture.gouv.fr",
+  "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-c145bd00-ae19-412b-8b9f-9303fc69583d/telechargement",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-012",
+  "nature": "page consultée",
+  "titre": "cahier des charges mont-d-or",
+  "editeur": "info.agriculture.gouv.fr",
+  "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-df170b14-acad-47fe-9d18-f6aa0f4538bf/telechargement",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-013",
+  "nature": "page consultée",
+  "titre": "cahier des charges fourme-de-montbrison",
+  "editeur": "info.agriculture.gouv.fr",
+  "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-ed0a24fa-0dbd-44b8-8154-591b0b5d271b/telechargement",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-014",
+  "nature": "page consultée",
+  "titre": "cahier des charges mothais-sur-feuille",
+  "editeur": "info.agriculture.gouv.fr",
+  "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-f03561cd-cc53-4c44-b94b-838e6a29ccfb/telechargement",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-015",
+  "nature": "page consultée",
+  "titre": "cahier des charges beaufort",
+  "editeur": "info.agriculture.gouv.fr",
+  "url": "https://info.agriculture.gouv.fr/boagri/document_administratif-f7903f6f-258b-447a-b978-cfa35c7a0112/telechargement",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-016",
+  "nature": "page consultée",
+  "titre": "cahier des charges sainte-maure-de-touraine",
+  "editeur": "info.agriculture.gouv.fr",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-0044ace0-9759-4aae-a3cf-fe706eac1395/telechargement",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-017",
+  "nature": "page consultée",
+  "titre": "cahier des charges ossau-iraty",
+  "editeur": "info.agriculture.gouv.fr",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-0fd35bf1-0c5a-4c41-9c9e-dc679224a7ba/telechargement",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-018",
+  "nature": "page consultée",
+  "titre": "cahier des charges crottin-de-chavignol",
+  "editeur": "info.agriculture.gouv.fr",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-10f7d543-ce73-49ef-b0ce-8eaa6576e2dc/telechargement",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-019",
+  "nature": "page consultée",
+  "titre": "cahier des charges selles-sur-cher",
+  "editeur": "info.agriculture.gouv.fr",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-16585dce-91c1-45de-95eb-d935bbe00e3b/telechargement",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-020",
+  "nature": "page consultée",
+  "titre": "cahier des charges brocciu",
+  "editeur": "info.agriculture.gouv.fr",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-19c0f164-2a4c-4ca3-b316-c5c57e18f7db/telechargement",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-021",
+  "nature": "page consultée",
+  "titre": "cahier des charges bleu-de-gex-haut-jura",
+  "editeur": "info.agriculture.gouv.fr",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-284cbb3d-8503-4801-acc2-dcd2bdb9ff8f/telechargement",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-022",
+  "nature": "page consultée",
+  "titre": "cahier des charges neufchatel",
+  "editeur": "info.agriculture.gouv.fr",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-2d7535ad-1db9-40ae-938b-1ca1a86b34e7/telechargement",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-023",
+  "nature": "page consultée",
+  "titre": "cahier des charges brousse-du-rove",
+  "editeur": "info.agriculture.gouv.fr",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-2f44ed9d-5a36-43e1-8d03-50914bed5f04/telechargement",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-024",
+  "nature": "page consultée",
+  "titre": "cahier des charges rigotte-de-condrieu",
+  "editeur": "info.agriculture.gouv.fr",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-423d5444-b239-4166-96ee-327fe057d3a2/telechargement",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-025",
+  "nature": "page consultée",
+  "titre": "cahier des charges bleu-des-causses",
+  "editeur": "info.agriculture.gouv.fr",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-4a26bad1-2827-4edb-b58e-b06c876f6781/telechargement",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-026",
+  "nature": "page consultée",
+  "titre": "cahier des charges salers",
+  "editeur": "info.agriculture.gouv.fr",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-4d8c1931-0682-4d15-8aa2-1ff06e7c6494/telechargement",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-027",
+  "nature": "page consultée",
+  "titre": "cahier des charges munster",
+  "editeur": "info.agriculture.gouv.fr",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-4e2c987c-80c8-4071-a5c9-dda91955e185/telechargement",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-028",
+  "nature": "page consultée",
+  "titre": "cahier des charges picodon",
+  "editeur": "info.agriculture.gouv.fr",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-5a38782c-cfc7-4c37-a3ee-0aee048b1664/telechargement",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-029",
+  "nature": "page consultée",
+  "titre": "cahier des charges chabichou-du-poitou",
+  "editeur": "info.agriculture.gouv.fr",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-5e3ac3fc-de33-401d-a82c-b4528803ebef/telechargement",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-030",
+  "nature": "page consultée",
+  "titre": "cahier des charges banon",
+  "editeur": "info.agriculture.gouv.fr",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-61842710-fdab-4bd0-98ed-79dc950b4a3d/telechargement",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-031",
+  "nature": "page consultée",
+  "titre": "cahier des charges brie-de-melun",
+  "editeur": "info.agriculture.gouv.fr",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-6210b11a-c4f3-464c-adb6-84c7cf424e35/telechargement",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-032",
+  "nature": "page consultée",
+  "titre": "cahier des charges abondance",
+  "editeur": "info.agriculture.gouv.fr",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-63b62c15-490c-417a-bde8-c73f4f4c4711/telechargement",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-033",
+  "nature": "page consultée",
+  "titre": "cahier des charges bleu-d-auvergne",
+  "editeur": "info.agriculture.gouv.fr",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-710d3e0c-449b-40f1-a1ee-bada81ef7a31/telechargement",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-034",
+  "nature": "page consultée",
+  "titre": "cahier des charges charolais",
+  "editeur": "info.agriculture.gouv.fr",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-756e665a-2838-4cef-8e28-04906a1b374d/telechargement",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-035",
+  "nature": "page consultée",
+  "titre": "cahier des charges camembert-de-normandie",
+  "editeur": "info.agriculture.gouv.fr",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-7e7900a5-cc0a-4a58-b5bc-c0a6204c3f20/telechargement",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-036",
+  "nature": "page consultée",
+  "titre": "cahier des charges cantal",
+  "editeur": "info.agriculture.gouv.fr",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-820ee4d1-d6a5-49ac-ad77-26b4bcee90a0/telechargement",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-037",
+  "nature": "page consultée",
+  "titre": "cahier des charges reblochon",
+  "editeur": "info.agriculture.gouv.fr",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-8edfe34a-d472-4f74-9c4a-8f06b6b3dee2/telechargement",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-038",
+  "nature": "page consultée",
+  "titre": "cahier des charges langres",
+  "editeur": "info.agriculture.gouv.fr",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-90ae0fef-68ec-4330-9088-b3629b078c4a/telechargement",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-039",
+  "nature": "page consultée",
+  "titre": "cahier des charges laguiole",
+  "editeur": "info.agriculture.gouv.fr",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-90d6b8cf-7708-4493-8879-136160fd5256/telechargement",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-040",
+  "nature": "page consultée",
+  "titre": "cahier des charges valencay",
+  "editeur": "info.agriculture.gouv.fr",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-a6948b01-108c-494f-8ba7-f9e3f0930356/telechargement",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-041",
+  "nature": "page consultée",
+  "titre": "cahier des charges rocamadour",
+  "editeur": "info.agriculture.gouv.fr",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-ab406329-e35e-4155-adb7-c276fbba1221/telechargement",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-042",
+  "nature": "page consultée",
+  "titre": "cahier des charges pont-l-eveque",
+  "editeur": "info.agriculture.gouv.fr",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-ac804943-a1ef-4e58-aec3-f5508ee8f1f8/telechargement",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-043",
+  "nature": "page consultée",
+  "titre": "cahier des charges brie-de-meaux",
+  "editeur": "info.agriculture.gouv.fr",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-ae0b0910-e850-4bfa-8073-c982f410d0c0/telechargement",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-044",
+  "nature": "page consultée",
+  "titre": "cahier des charges pouligny-saint-pierre",
+  "editeur": "info.agriculture.gouv.fr",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-bfd80968-c68a-4f01-9412-dcc3868d03ec/telechargement",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-045",
+  "nature": "page consultée",
+  "titre": "cahier des charges chevrotin",
+  "editeur": "info.agriculture.gouv.fr",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-c3b143d1-4c22-49f2-9ff9-1def3bcba296/telechargement",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-046",
+  "nature": "page consultée",
+  "titre": "cahier des charges livarot",
+  "editeur": "info.agriculture.gouv.fr",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-d2b230b8-b562-4a36-b87d-77ac5428287f/telechargement",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-047",
+  "nature": "page consultée",
+  "titre": "cahier des charges maroilles",
+  "editeur": "info.agriculture.gouv.fr",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-d2d8b040-611d-4631-94ed-6dc1141858c6/telechargement",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-048",
+  "nature": "page consultée",
+  "titre": "cahier des charges tome-des-bauges",
+  "editeur": "info.agriculture.gouv.fr",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-e0ce815f-32cb-4e80-8710-d48016527e19/telechargement",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-049",
+  "nature": "page consultée",
+  "titre": "cahier des charges fourme-d-ambert",
+  "editeur": "info.agriculture.gouv.fr",
+  "url": "https://info.agriculture.gouv.fr/gedei/site/bo-agri/document_administratif-f539a44c-6486-49b1-a26e-65af495ee3ff/telechargement",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-050",
+  "nature": "page consultée",
+  "titre": "robots.txt absent (aucune restriction)",
+  "editeur": "info.agriculture.gouv.fr",
+  "url": "https://info.agriculture.gouv.fr/robots.txt",
+  "reference": "HTTP 404 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-051",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO abondance",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/abondance-17637",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-052",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO banon",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/banon-15965",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-053",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO beaufort",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/beaufort-22661",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-054",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO bleu-d-auvergne",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/bleu-d-auvergne-4562",
+  "reference": "HTTP 404 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-055",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO bleu-d-auvergne",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/bleu-dauvergne-4562",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-056",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO bleu-de-gex-haut-jura",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/bleu-de-gex-haut-jura-ou-bleu-de-septmoncel-13171",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-057",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO bleu-des-causses",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/bleu-des-causses-14230",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-058",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO bleu-du-vercors-sassenage",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/bleu-du-vercors-sassenage-16082",
+  "reference": "HTTP 403 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-059",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO bleu-du-vercors-sassenage",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/bleu-du-vercors-sassenage-24380",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-060",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO brie-de-meaux",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/brie-de-meaux-16167",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-061",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO brie-de-melun",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/brie-de-melun-16351",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-062",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO brocciu",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/brocciu-16325",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-063",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO brousse-du-rove",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/brousse-du-rove-16353",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-064",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO camembert-de-normandie",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/camembert-de-normandie-21884",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-065",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO cantal",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/cantal-ou-fourme-de-cantal-15010",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-066",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO chabichou-du-poitou",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/chabichou-du-poitou-16081",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-067",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO chaource",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/chaource-22317",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-068",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO charolais",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/charolais-13191",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-069",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO crottin-de-chavignol",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/chavignol-16448",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-070",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO chevrotin",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/chevrotin-13476",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-071",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO comte",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/comte-14400",
+  "reference": "HTTP 403 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-072",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO comte",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/comte-21935",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-073",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO epoisses",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/epoisses-7148",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-074",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO fourme-d-ambert",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/fourme-d-ambert-13163",
+  "reference": "HTTP 404 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-075",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO fourme-d-ambert",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/fourme-dambert-13163",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-076",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO fourme-de-montbrison",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/fourme-de-montbrison-22287",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-077",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO laguiole",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/laguiole-16326",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-078",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO langres",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/langres-4202",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-079",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO livarot",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/livarot-4593",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-080",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO maconnais",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/maconnais-7110",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-081",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO maroilles",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/maroilles-ou-marolles-13200",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-082",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO mont-d-or",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/mont-d-or-ou-vacherin-du-haut-doubs-10687",
+  "reference": "HTTP 404 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-083",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO mont-d-or",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/mont-dor-ou-vacherin-du-haut-doubs-21970",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-084",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO morbier",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/morbier-13160",
+  "reference": "HTTP 403 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-085",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO morbier",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/morbier-21936",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-086",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO mothais-sur-feuille",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/mothais-sur-feuille-23085",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-087",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO mothais-sur-feuille",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/mothais-sur-feuille-4192",
+  "reference": "HTTP 403 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-088",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO munster",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/munster-16348",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-089",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO neufchatel",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/neufchatel-13169",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-090",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO ossau-iraty",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/ossau-iraty-13705",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-091",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO pelardon",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/pelardon-4532",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-092",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO picodon",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/picodon-4229",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-093",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO pont-l-eveque",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/pont-l-eveque-13477",
+  "reference": "HTTP 404 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-094",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO pont-l-eveque",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/pont-leveque-13477",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-095",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO pouligny-saint-pierre",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/pouligny-saint-pierre-4583",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-096",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO reblochon",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/reblochon-ou-reblochon-de-savoie-16291",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-097",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO rigotte-de-condrieu",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/rigotte-de-condrieu-16969",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-098",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO rocamadour",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/rocamadour-13352",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-099",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO roquefort",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/roquefort-17002",
+  "reference": "HTTP 403 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-100",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO roquefort",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/roquefort-24302",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-101",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO saint-nectaire",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/saint-nectaire-24296",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-102",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO sainte-maure-de-touraine",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/sainte-maure-de-touraine-16988",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-103",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO salers",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/salers-16449",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-104",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO selles-sur-cher",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/selles-sur-cher-13168",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-105",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO tome-des-bauges",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/tome-des-bauges-7886",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-106",
+  "nature": "page consultée",
+  "titre": "fiche produit INAO valencay",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/produit/valencay-13170",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-107",
+  "nature": "page consultée",
+  "titre": "recherche INAO bleu-d-auvergne",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/rechercher-un-produit?search_api_fulltext=Bleu+d%27Auvergne",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-108",
+  "nature": "page consultée",
+  "titre": "recherche INAO bleu-du-vercors-sassenage",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/rechercher-un-produit?search_api_fulltext=Bleu+du+Vercors-Sassenage",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-109",
+  "nature": "page consultée",
+  "titre": "recherche INAO comte",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/rechercher-un-produit?search_api_fulltext=Comt%C3%A9",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-110",
+  "nature": "page consultée",
+  "titre": "recherche INAO fourme-d-ambert",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/rechercher-un-produit?search_api_fulltext=Fourme+d%27Ambert",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-111",
+  "nature": "page consultée",
+  "titre": "recherche INAO mont-d-or",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/rechercher-un-produit?search_api_fulltext=Mont+d%27Or",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-112",
+  "nature": "page consultée",
+  "titre": "recherche INAO morbier",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/rechercher-un-produit?search_api_fulltext=Morbier",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-113",
+  "nature": "page consultée",
+  "titre": "recherche INAO mothais-sur-feuille",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/rechercher-un-produit?search_api_fulltext=Mothais+sur+feuille",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-114",
+  "nature": "page consultée",
+  "titre": "recherche INAO pont-l-eveque",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/rechercher-un-produit?search_api_fulltext=Pont-l%27%C3%89v%C3%AAque",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-115",
+  "nature": "page consultée",
+  "titre": "recherche INAO roquefort",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/rechercher-un-produit?search_api_fulltext=Roquefort",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ },
+ {
+  "id": "page-116",
+  "nature": "page consultée",
+  "titre": "robots.txt",
+  "editeur": "www.inao.gouv.fr",
+  "url": "https://www.inao.gouv.fr/robots.txt",
+  "reference": "HTTP 200 ; robots.txt respecté",
+  "date_publication": null,
+  "date_consultation": "2026-10-26"
+ }
+]

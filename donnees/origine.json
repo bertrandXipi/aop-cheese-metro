@@ -1,0 +1,443 @@
+[
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/aop.json",
+  "chemin_copie": "donnees/sources-copiees/aop-inao.json",
+  "date_copie": "2026-10-26",
+  "sha256": "24c3cceb8ec7811e3c1dfb8e649b94df8f4e36019190068940eb81459c8fe15c",
+  "sha256_copie": "24c3cceb8ec7811e3c1dfb8e649b94df8f4e36019190068940eb81459c8fe15c",
+  "nature": "copie intégrale",
+  "filtre": null
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/sources/inao/communes-aires-ao.csv",
+  "chemin_copie": "donnees/sources-copiees/communes-aires-fromages-aop.csv",
+  "date_copie": "2026-10-26",
+  "sha256": "7e2472ab7550d8cc3426816040310952365148b5483d0b6cb9a7e70c33fa9cbe",
+  "sha256_copie": "9fb3e9cdc59c681140d4551507e73d6f444e9a56e452866eee8e2de3eef37139",
+  "nature": "extrait",
+  "filtre": "lignes dont l'« Aire géographique » est l'une des 47 appellations fromagères (ou l'une de ses formes « X ou Y »), colonnes CI, Département, Commune, Art, Aire, IDA ; converti en UTF-8"
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/producteurs-abondance.json",
+  "chemin_copie": "donnees/sources-copiees/producteurs-extrait.json",
+  "date_copie": "2026-10-27",
+  "sha256": "bea25272baaea2649a48f179d6cf003d3b6f3df524ad59d485396e6b29ff08c6",
+  "sha256_copie": "c142092460b021b14de8cdee781aff64ab1b2d8371d0255cd108df5aecee127b",
+  "nature": "extrait",
+  "filtre": "champs utiles seulement, sans données personnelles (voir note de producteurs-extrait.json)"
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/producteurs-banon.json",
+  "chemin_copie": "donnees/sources-copiees/producteurs-extrait.json",
+  "date_copie": "2026-10-27",
+  "sha256": "a4a7d430b21cd35a31a58994372d174ec63f53879b98641cbcbdcd16c510d9df",
+  "sha256_copie": "c142092460b021b14de8cdee781aff64ab1b2d8371d0255cd108df5aecee127b",
+  "nature": "extrait",
+  "filtre": "champs utiles seulement, sans données personnelles (voir note de producteurs-extrait.json)"
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/producteurs-beaufort.json",
+  "chemin_copie": "donnees/sources-copiees/producteurs-extrait.json",
+  "date_copie": "2026-10-27",
+  "sha256": "f2adb8cebb25ae9542956d87f8689915f64a539feb08e6b67a696320a86486f1",
+  "sha256_copie": "c142092460b021b14de8cdee781aff64ab1b2d8371d0255cd108df5aecee127b",
+  "nature": "extrait",
+  "filtre": "champs utiles seulement, sans données personnelles (voir note de producteurs-extrait.json)"
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/producteurs-bleu-d-auvergne.json",
+  "chemin_copie": "donnees/sources-copiees/producteurs-extrait.json",
+  "date_copie": "2026-10-27",
+  "sha256": "18dae58bb70277a36710b1a76fbcf8b6a5f6a16ac518ae4fb1b5064d5a17e3a5",
+  "sha256_copie": "c142092460b021b14de8cdee781aff64ab1b2d8371d0255cd108df5aecee127b",
+  "nature": "extrait",
+  "filtre": "champs utiles seulement, sans données personnelles (voir note de producteurs-extrait.json)"
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/producteurs-bleu-de-gex-haut-jura.json",
+  "chemin_copie": "donnees/sources-copiees/producteurs-extrait.json",
+  "date_copie": "2026-10-27",
+  "sha256": "c3f5e9ed3ed4a96043a854ba999ff48fef7af5ba81472a78b3c72f91908a153b",
+  "sha256_copie": "c142092460b021b14de8cdee781aff64ab1b2d8371d0255cd108df5aecee127b",
+  "nature": "extrait",
+  "filtre": "champs utiles seulement, sans données personnelles (voir note de producteurs-extrait.json)"
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/producteurs-bleu-des-causses.json",
+  "chemin_copie": "donnees/sources-copiees/producteurs-extrait.json",
+  "date_copie": "2026-10-27",
+  "sha256": "91e4ba6ef0254218d5bc1c19e3e60cc71316c3ba022263ed05443a77db9dec94",
+  "sha256_copie": "c142092460b021b14de8cdee781aff64ab1b2d8371d0255cd108df5aecee127b",
+  "nature": "extrait",
+  "filtre": "champs utiles seulement, sans données personnelles (voir note de producteurs-extrait.json)"
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/producteurs-bleu-du-vercors-sassenage.json",
+  "chemin_copie": "donnees/sources-copiees/producteurs-extrait.json",
+  "date_copie": "2026-10-27",
+  "sha256": "d1b518245196c8aaaf01809a45a11f5268aa7f3532148fbe1daf838f55c50bb9",
+  "sha256_copie": "c142092460b021b14de8cdee781aff64ab1b2d8371d0255cd108df5aecee127b",
+  "nature": "extrait",
+  "filtre": "champs utiles seulement, sans données personnelles (voir note de producteurs-extrait.json)"
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/producteurs-brie-de-meaux.json",
+  "chemin_copie": "donnees/sources-copiees/producteurs-extrait.json",
+  "date_copie": "2026-10-27",
+  "sha256": "b2016504cdf06d25ce7577bc637c587775923a9010707ea632d4b9a84286f7a1",
+  "sha256_copie": "c142092460b021b14de8cdee781aff64ab1b2d8371d0255cd108df5aecee127b",
+  "nature": "extrait",
+  "filtre": "champs utiles seulement, sans données personnelles (voir note de producteurs-extrait.json)"
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/producteurs-brie-de-melun.json",
+  "chemin_copie": "donnees/sources-copiees/producteurs-extrait.json",
+  "date_copie": "2026-10-27",
+  "sha256": "d661aa7b562c354dae59fdca8072ba19c1d0a168b35e6ed4377ab529e466abd5",
+  "sha256_copie": "c142092460b021b14de8cdee781aff64ab1b2d8371d0255cd108df5aecee127b",
+  "nature": "extrait",
+  "filtre": "champs utiles seulement, sans données personnelles (voir note de producteurs-extrait.json)"
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/producteurs-brocciu.json",
+  "chemin_copie": "donnees/sources-copiees/producteurs-extrait.json",
+  "date_copie": "2026-10-27",
+  "sha256": "8b4f40517138260f6286af3fe9908fdf2e8c193e56eda1774751c20a3978b2b7",
+  "sha256_copie": "c142092460b021b14de8cdee781aff64ab1b2d8371d0255cd108df5aecee127b",
+  "nature": "extrait",
+  "filtre": "champs utiles seulement, sans données personnelles (voir note de producteurs-extrait.json)"
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/producteurs-camembert-de-normandie.json",
+  "chemin_copie": "donnees/sources-copiees/producteurs-extrait.json",
+  "date_copie": "2026-10-27",
+  "sha256": "499f0d867540c50fd1cc637898f4948c3646152e77c6556594881d738bac20ab",
+  "sha256_copie": "c142092460b021b14de8cdee781aff64ab1b2d8371d0255cd108df5aecee127b",
+  "nature": "extrait",
+  "filtre": "champs utiles seulement, sans données personnelles (voir note de producteurs-extrait.json)"
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/producteurs-cantal.json",
+  "chemin_copie": "donnees/sources-copiees/producteurs-extrait.json",
+  "date_copie": "2026-10-27",
+  "sha256": "fe1f533899408800b7ba326ec1fb044641c2bdb91fa51e37ce62a33148c3cac2",
+  "sha256_copie": "c142092460b021b14de8cdee781aff64ab1b2d8371d0255cd108df5aecee127b",
+  "nature": "extrait",
+  "filtre": "champs utiles seulement, sans données personnelles (voir note de producteurs-extrait.json)"
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/producteurs-chabichou-du-poitou.json",
+  "chemin_copie": "donnees/sources-copiees/producteurs-extrait.json",
+  "date_copie": "2026-10-27",
+  "sha256": "52939e9ac76dafb411a4ce1153418e0fa3bed069946d9a1cd712f419369bc885",
+  "sha256_copie": "c142092460b021b14de8cdee781aff64ab1b2d8371d0255cd108df5aecee127b",
+  "nature": "extrait",
+  "filtre": "champs utiles seulement, sans données personnelles (voir note de producteurs-extrait.json)"
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/producteurs-chaource.json",
+  "chemin_copie": "donnees/sources-copiees/producteurs-extrait.json",
+  "date_copie": "2026-10-27",
+  "sha256": "eb005459e0c06c3e8dae38fcf03d745988eeb2a291ad0c18febdab0a5901fddf",
+  "sha256_copie": "c142092460b021b14de8cdee781aff64ab1b2d8371d0255cd108df5aecee127b",
+  "nature": "extrait",
+  "filtre": "champs utiles seulement, sans données personnelles (voir note de producteurs-extrait.json)"
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/producteurs-chevrotin.json",
+  "chemin_copie": "donnees/sources-copiees/producteurs-extrait.json",
+  "date_copie": "2026-10-27",
+  "sha256": "2c81e2dd6d87302090c38b5097d86bb6e69874b3cf80a586519cba901d55e8c5",
+  "sha256_copie": "c142092460b021b14de8cdee781aff64ab1b2d8371d0255cd108df5aecee127b",
+  "nature": "extrait",
+  "filtre": "champs utiles seulement, sans données personnelles (voir note de producteurs-extrait.json)"
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/producteurs-comte.json",
+  "chemin_copie": "donnees/sources-copiees/producteurs-extrait.json",
+  "date_copie": "2026-10-27",
+  "sha256": "87d9eb5e6cd0480e68224578628827e60baff9fb09f1e4a7e83d0b9357df6772",
+  "sha256_copie": "c142092460b021b14de8cdee781aff64ab1b2d8371d0255cd108df5aecee127b",
+  "nature": "extrait",
+  "filtre": "champs utiles seulement, sans données personnelles (voir note de producteurs-extrait.json)"
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/producteurs-crottin-de-chavignol.json",
+  "chemin_copie": "donnees/sources-copiees/producteurs-extrait.json",
+  "date_copie": "2026-10-27",
+  "sha256": "d0542f7007dac1f9b857d243340b199c52f2932b02fde88288451c5eee40666a",
+  "sha256_copie": "c142092460b021b14de8cdee781aff64ab1b2d8371d0255cd108df5aecee127b",
+  "nature": "extrait",
+  "filtre": "champs utiles seulement, sans données personnelles (voir note de producteurs-extrait.json)"
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/producteurs-epoisses.json",
+  "chemin_copie": "donnees/sources-copiees/producteurs-extrait.json",
+  "date_copie": "2026-10-27",
+  "sha256": "3c06ae55374e3538f3019a668efde371cc540c309e272279aad4524101a15cf6",
+  "sha256_copie": "c142092460b021b14de8cdee781aff64ab1b2d8371d0255cd108df5aecee127b",
+  "nature": "extrait",
+  "filtre": "champs utiles seulement, sans données personnelles (voir note de producteurs-extrait.json)"
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/producteurs-fourme-d-ambert.json",
+  "chemin_copie": "donnees/sources-copiees/producteurs-extrait.json",
+  "date_copie": "2026-10-27",
+  "sha256": "4561c396f1d38728107801bd13241a03a098c4444a43dafb875f90eb4d29718e",
+  "sha256_copie": "c142092460b021b14de8cdee781aff64ab1b2d8371d0255cd108df5aecee127b",
+  "nature": "extrait",
+  "filtre": "champs utiles seulement, sans données personnelles (voir note de producteurs-extrait.json)"
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/producteurs-fourme-de-montbrison.json",
+  "chemin_copie": "donnees/sources-copiees/producteurs-extrait.json",
+  "date_copie": "2026-10-27",
+  "sha256": "265aacd9da172411c2b45cae1b1fdc003fca312bc5b3632cc5e091bb7cb44ce9",
+  "sha256_copie": "c142092460b021b14de8cdee781aff64ab1b2d8371d0255cd108df5aecee127b",
+  "nature": "extrait",
+  "filtre": "champs utiles seulement, sans données personnelles (voir note de producteurs-extrait.json)"
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/producteurs-laguiole.json",
+  "chemin_copie": "donnees/sources-copiees/producteurs-extrait.json",
+  "date_copie": "2026-10-27",
+  "sha256": "85d8dfe4dcce9c28f3e35a0c49fe383fa2b090ecfe62bdd09ea388f55cd42062",
+  "sha256_copie": "c142092460b021b14de8cdee781aff64ab1b2d8371d0255cd108df5aecee127b",
+  "nature": "extrait",
+  "filtre": "champs utiles seulement, sans données personnelles (voir note de producteurs-extrait.json)"
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/producteurs-langres.json",
+  "chemin_copie": "donnees/sources-copiees/producteurs-extrait.json",
+  "date_copie": "2026-10-27",
+  "sha256": "ac61c2680ce22f17c4de194667bfb02eb00856d6513aa17a9582ac5cc2037225",
+  "sha256_copie": "c142092460b021b14de8cdee781aff64ab1b2d8371d0255cd108df5aecee127b",
+  "nature": "extrait",
+  "filtre": "champs utiles seulement, sans données personnelles (voir note de producteurs-extrait.json)"
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/producteurs-livarot.json",
+  "chemin_copie": "donnees/sources-copiees/producteurs-extrait.json",
+  "date_copie": "2026-10-27",
+  "sha256": "7699ffc726dea1c96c6fd033d2d20116d070792e328ef5ff65016794fc0e6856",
+  "sha256_copie": "c142092460b021b14de8cdee781aff64ab1b2d8371d0255cd108df5aecee127b",
+  "nature": "extrait",
+  "filtre": "champs utiles seulement, sans données personnelles (voir note de producteurs-extrait.json)"
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/producteurs-maroilles.json",
+  "chemin_copie": "donnees/sources-copiees/producteurs-extrait.json",
+  "date_copie": "2026-10-27",
+  "sha256": "f2d0a5843068d1722958da07dea50f71c61cc01a55e7f2a5b63e0db2b8b77d92",
+  "sha256_copie": "c142092460b021b14de8cdee781aff64ab1b2d8371d0255cd108df5aecee127b",
+  "nature": "extrait",
+  "filtre": "champs utiles seulement, sans données personnelles (voir note de producteurs-extrait.json)"
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/producteurs-mont-d-or.json",
+  "chemin_copie": "donnees/sources-copiees/producteurs-extrait.json",
+  "date_copie": "2026-10-27",
+  "sha256": "18f395ea7d07be87cad34cf9646e555e65fa9e94d863f0f85cb1e6df66847f5d",
+  "sha256_copie": "c142092460b021b14de8cdee781aff64ab1b2d8371d0255cd108df5aecee127b",
+  "nature": "extrait",
+  "filtre": "champs utiles seulement, sans données personnelles (voir note de producteurs-extrait.json)"
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/producteurs-morbier.json",
+  "chemin_copie": "donnees/sources-copiees/producteurs-extrait.json",
+  "date_copie": "2026-10-27",
+  "sha256": "41e06be744f25e4e27d94651f254b299d1df4128913445e7008a2288ae2166e9",
+  "sha256_copie": "c142092460b021b14de8cdee781aff64ab1b2d8371d0255cd108df5aecee127b",
+  "nature": "extrait",
+  "filtre": "champs utiles seulement, sans données personnelles (voir note de producteurs-extrait.json)"
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/producteurs-mothais-sur-feuille.json",
+  "chemin_copie": "donnees/sources-copiees/producteurs-extrait.json",
+  "date_copie": "2026-10-27",
+  "sha256": "29375b7b1b4497e8b91648bd3fb463fd97fbadb0a22075192539fc38c40dd53a",
+  "sha256_copie": "c142092460b021b14de8cdee781aff64ab1b2d8371d0255cd108df5aecee127b",
+  "nature": "extrait",
+  "filtre": "champs utiles seulement, sans données personnelles (voir note de producteurs-extrait.json)"
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/producteurs-munster.json",
+  "chemin_copie": "donnees/sources-copiees/producteurs-extrait.json",
+  "date_copie": "2026-10-27",
+  "sha256": "c428d633b8bc81b0da7255d315d23c3332dbed163db1c5b92eb3bdb31956283f",
+  "sha256_copie": "c142092460b021b14de8cdee781aff64ab1b2d8371d0255cd108df5aecee127b",
+  "nature": "extrait",
+  "filtre": "champs utiles seulement, sans données personnelles (voir note de producteurs-extrait.json)"
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/producteurs-neufchatel.json",
+  "chemin_copie": "donnees/sources-copiees/producteurs-extrait.json",
+  "date_copie": "2026-10-27",
+  "sha256": "bae72544b18f7e591b17ac6faabd068558688f183948f0c9b59906afdcab31ec",
+  "sha256_copie": "c142092460b021b14de8cdee781aff64ab1b2d8371d0255cd108df5aecee127b",
+  "nature": "extrait",
+  "filtre": "champs utiles seulement, sans données personnelles (voir note de producteurs-extrait.json)"
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/producteurs-ossau-iraty.json",
+  "chemin_copie": "donnees/sources-copiees/producteurs-extrait.json",
+  "date_copie": "2026-10-27",
+  "sha256": "929511a22f2d741d7b36357ed907851a6037231f7494603e7a078b89049d0456",
+  "sha256_copie": "c142092460b021b14de8cdee781aff64ab1b2d8371d0255cd108df5aecee127b",
+  "nature": "extrait",
+  "filtre": "champs utiles seulement, sans données personnelles (voir note de producteurs-extrait.json)"
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/producteurs-pelardon.json",
+  "chemin_copie": "donnees/sources-copiees/producteurs-extrait.json",
+  "date_copie": "2026-10-27",
+  "sha256": "04c687a7baa5fc7cfa25dc6a42e93f423961318f24cbfb18133127f0ef24cb87",
+  "sha256_copie": "c142092460b021b14de8cdee781aff64ab1b2d8371d0255cd108df5aecee127b",
+  "nature": "extrait",
+  "filtre": "champs utiles seulement, sans données personnelles (voir note de producteurs-extrait.json)"
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/producteurs-picodon.json",
+  "chemin_copie": "donnees/sources-copiees/producteurs-extrait.json",
+  "date_copie": "2026-10-27",
+  "sha256": "8d06941410b489aaaf33cc82ada7010c7f15fc003a6f36ff3a1497de9c7dc473",
+  "sha256_copie": "c142092460b021b14de8cdee781aff64ab1b2d8371d0255cd108df5aecee127b",
+  "nature": "extrait",
+  "filtre": "champs utiles seulement, sans données personnelles (voir note de producteurs-extrait.json)"
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/producteurs-pont-l-eveque.json",
+  "chemin_copie": "donnees/sources-copiees/producteurs-extrait.json",
+  "date_copie": "2026-10-27",
+  "sha256": "4082af3260a773af6dc0da58ed3abd743ab927409d1c4b7f6364671e211be53f",
+  "sha256_copie": "c142092460b021b14de8cdee781aff64ab1b2d8371d0255cd108df5aecee127b",
+  "nature": "extrait",
+  "filtre": "champs utiles seulement, sans données personnelles (voir note de producteurs-extrait.json)"
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/producteurs-pouligny-saint-pierre.json",
+  "chemin_copie": "donnees/sources-copiees/producteurs-extrait.json",
+  "date_copie": "2026-10-27",
+  "sha256": "ec1063365430656342d3bfe9ca78bce6d879ed86e10ca3b72a883fc87220d1b5",
+  "sha256_copie": "c142092460b021b14de8cdee781aff64ab1b2d8371d0255cd108df5aecee127b",
+  "nature": "extrait",
+  "filtre": "champs utiles seulement, sans données personnelles (voir note de producteurs-extrait.json)"
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/producteurs-reblochon.json",
+  "chemin_copie": "donnees/sources-copiees/producteurs-extrait.json",
+  "date_copie": "2026-10-27",
+  "sha256": "59939a81725ee0d785ea5b88049fa6d534a0430b604febdc2f4e9c74f1d1bf38",
+  "sha256_copie": "c142092460b021b14de8cdee781aff64ab1b2d8371d0255cd108df5aecee127b",
+  "nature": "extrait",
+  "filtre": "champs utiles seulement, sans données personnelles (voir note de producteurs-extrait.json)"
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/producteurs-rigotte-de-condrieu.json",
+  "chemin_copie": "donnees/sources-copiees/producteurs-extrait.json",
+  "date_copie": "2026-10-27",
+  "sha256": "a05be4796393e690d6ae2feadf9f530e163eee648def8918f903dab4b4c67733",
+  "sha256_copie": "c142092460b021b14de8cdee781aff64ab1b2d8371d0255cd108df5aecee127b",
+  "nature": "extrait",
+  "filtre": "champs utiles seulement, sans données personnelles (voir note de producteurs-extrait.json)"
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/producteurs-rocamadour.json",
+  "chemin_copie": "donnees/sources-copiees/producteurs-extrait.json",
+  "date_copie": "2026-10-27",
+  "sha256": "580c98f7638668746273ac4eadba17b9b6d700c3bf00b3d61ebd3d510da9b3cc",
+  "sha256_copie": "c142092460b021b14de8cdee781aff64ab1b2d8371d0255cd108df5aecee127b",
+  "nature": "extrait",
+  "filtre": "champs utiles seulement, sans données personnelles (voir note de producteurs-extrait.json)"
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/producteurs-roquefort.json",
+  "chemin_copie": "donnees/sources-copiees/producteurs-extrait.json",
+  "date_copie": "2026-10-27",
+  "sha256": "362a61c0cb0d5a5047b6ddb627feebadcfe58711ca124ca3600ac9c4f9dcf1aa",
+  "sha256_copie": "c142092460b021b14de8cdee781aff64ab1b2d8371d0255cd108df5aecee127b",
+  "nature": "extrait",
+  "filtre": "champs utiles seulement, sans données personnelles (voir note de producteurs-extrait.json)"
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/producteurs-saint-nectaire.json",
+  "chemin_copie": "donnees/sources-copiees/producteurs-extrait.json",
+  "date_copie": "2026-10-27",
+  "sha256": "bdda4207792318580b770bc23fa4170cda51378549a03a0bfa37ebc1a53f002a",
+  "sha256_copie": "c142092460b021b14de8cdee781aff64ab1b2d8371d0255cd108df5aecee127b",
+  "nature": "extrait",
+  "filtre": "champs utiles seulement, sans données personnelles (voir note de producteurs-extrait.json)"
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/producteurs-sainte-maure-de-touraine.json",
+  "chemin_copie": "donnees/sources-copiees/producteurs-extrait.json",
+  "date_copie": "2026-10-27",
+  "sha256": "4779c49723b57b29dbcfc56880e7d12132d869328e04e032b5d45ab9389788fd",
+  "sha256_copie": "c142092460b021b14de8cdee781aff64ab1b2d8371d0255cd108df5aecee127b",
+  "nature": "extrait",
+  "filtre": "champs utiles seulement, sans données personnelles (voir note de producteurs-extrait.json)"
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/producteurs-salers.json",
+  "chemin_copie": "donnees/sources-copiees/producteurs-extrait.json",
+  "date_copie": "2026-10-27",
+  "sha256": "56fa19a78bf890d63271dea6e93529662ee371b0eac5dc16c2637879b9c73fad",
+  "sha256_copie": "c142092460b021b14de8cdee781aff64ab1b2d8371d0255cd108df5aecee127b",
+  "nature": "extrait",
+  "filtre": "champs utiles seulement, sans données personnelles (voir note de producteurs-extrait.json)"
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/producteurs-selles-sur-cher.json",
+  "chemin_copie": "donnees/sources-copiees/producteurs-extrait.json",
+  "date_copie": "2026-10-27",
+  "sha256": "d224acde916e775dae18b43539bdb00c8a30f881ac45e9db2bfaa7af0bc04e1f",
+  "sha256_copie": "c142092460b021b14de8cdee781aff64ab1b2d8371d0255cd108df5aecee127b",
+  "nature": "extrait",
+  "filtre": "champs utiles seulement, sans données personnelles (voir note de producteurs-extrait.json)"
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/producteurs-tome-des-bauges.json",
+  "chemin_copie": "donnees/sources-copiees/producteurs-extrait.json",
+  "date_copie": "2026-10-27",
+  "sha256": "9f2e5ba76c37eede9fc518ae0027cfa8a00d87ca2e023abfcc6e5d89332e3e26",
+  "sha256_copie": "c142092460b021b14de8cdee781aff64ab1b2d8371d0255cd108df5aecee127b",
+  "nature": "extrait",
+  "filtre": "champs utiles seulement, sans données personnelles (voir note de producteurs-extrait.json)"
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/producteurs-valencay.json",
+  "chemin_copie": "donnees/sources-copiees/producteurs-extrait.json",
+  "date_copie": "2026-10-27",
+  "sha256": "d6408a76ae26cbf97589286ddfc2641b12fe76667e5e01f4374ee225bac54f26",
+  "sha256_copie": "c142092460b021b14de8cdee781aff64ab1b2d8371d0255cd108df5aecee127b",
+  "nature": "extrait",
+  "filtre": "champs utiles seulement, sans données personnelles (voir note de producteurs-extrait.json)"
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/sources/inao/ref-produits-siqo.csv",
+  "chemin_copie": "donnees/sources-copiees/ref-siqo-fromages-aop.csv",
+  "date_copie": "2026-10-26",
+  "sha256": "f095783bbb64a06efd299b622bb6cb797a78c5e166ab5f7e74bb6aa9f5fb2078",
+  "sha256_copie": "eb2f666359dec55cc4216bddcd9ea544998a52ab79719d7b58b423a5fa3494a7",
+  "nature": "extrait",
+  "filtre": "lignes signe_ue = AOP et classe_ue = Fromages (47), toutes colonnes, triées par id_denomination_geo"
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/sans-source.json",
+  "chemin_copie": "donnees/sources-copiees/sans-source.json",
+  "date_copie": "2026-10-26",
+  "sha256": "445754e44febc2e5e0879f109f42e09cd66a031cd1e601a6c96b1909662e1586",
+  "sha256_copie": "445754e44febc2e5e0879f109f42e09cd66a031cd1e601a6c96b1909662e1586",
+  "nature": "copie intégrale",
+  "filtre": null
+ },
+ {
+  "chemin_source": "/Users/bertrand/Sites/carte-aop-fromages/data/zones-aop.geojson",
+  "chemin_copie": "donnees/sources-copiees/zones-aop.geojson",
+  "date_copie": "2026-10-26",
+  "sha256": "29935f2f9d525008bbc32ad5596752f8b1d4b4e07e065d220d69264ba8083a8d",
+  "sha256_copie": "29935f2f9d525008bbc32ad5596752f8b1d4b4e07e065d220d69264ba8083a8d",
+  "nature": "copie intégrale",
+  "filtre": null
+ }
+]

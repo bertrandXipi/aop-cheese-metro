@@ -1,0 +1,1683 @@
+{
+ "note": "schema = position sur le plan (écartée, calée sur la grille) ; reel = centroïde de l'aire INAO ; place = position du nom sur le plan",
+ "lignes": [
+  {
+   "id": "chevre",
+   "couleur": "#5c8c2e",
+   "stations": [
+    "rocamadour",
+    "pelardon",
+    "banon",
+    "picodon",
+    "rigotte-de-condrieu",
+    "chevrotin",
+    "maconnais",
+    "charolais",
+    "crottin-de-chavignol",
+    "selles-sur-cher",
+    "valencay",
+    "pouligny-saint-pierre",
+    "sainte-maure-de-touraine",
+    "chabichou-du-poitou",
+    "mothais-sur-feuille"
+   ],
+   "coudes": [
+    [
+     2.75148,
+     43.85556
+    ],
+    [
+     3.88139,
+     44.07778
+    ],
+    [
+     4.93059,
+     44.68889
+    ],
+    [
+     4.60776,
+     44.85556
+    ],
+    [
+     5.09201,
+     45.74444
+    ],
+    [
+     5.49555,
+     46.46667
+    ],
+    [
+     4.76918,
+     46.46667
+    ],
+    [
+     3.07431,
+     47.24444
+    ],
+    [
+     2.59007,
+     47.24444
+    ],
+    [
+     1.62158,
+     47.24444
+    ],
+    [
+     1.29874,
+     46.68889
+    ],
+    [
+     0.8145,
+     46.85556
+    ],
+    [
+     0.16884,
+     46.74444
+    ],
+    [
+     -0.154,
+     46.3
+    ]
+   ]
+  },
+  {
+   "id": "croute-fleurie",
+   "couleur": "#8e6bb8",
+   "stations": [
+    "chaource",
+    "brie-de-meaux",
+    "brie-de-melun",
+    "neufchatel",
+    "camembert-de-normandie"
+   ],
+   "coudes": [
+    [
+     3.71998,
+     48.24444
+    ],
+    [
+     3.63927,
+     48.57778
+    ],
+    [
+     1.54087,
+     49.57778
+    ],
+    [
+     0.41096,
+     48.91111
+    ]
+   ]
+  },
+  {
+   "id": "croute-lavee",
+   "couleur": "#c4462c",
+   "stations": [
+    "munster",
+    "mont-d-or",
+    "epoisses",
+    "langres",
+    "maroilles",
+    "livarot",
+    "pont-l-eveque"
+   ],
+   "coudes": [
+    [
+     6.38333,
+     47.91111
+    ],
+    [
+     5.57626,
+     47.52222
+    ],
+    [
+     5.33413,
+     48.02222
+    ],
+    [
+     3.9621,
+     48.96667
+    ],
+    [
+     2.59007,
+     49.07778
+    ],
+    [
+     0.08813,
+     49.02222
+    ]
+   ]
+  },
+  {
+   "id": "frais",
+   "couleur": "#2b8a8c",
+   "stations": [
+    "brocciu",
+    "brousse-du-rove"
+   ],
+   "coudes": [
+    [
+     7.1097,
+     43.52222
+    ]
+   ]
+  },
+  {
+   "id": "persillee",
+   "couleur": "#2f6db5",
+   "stations": [
+    "roquefort",
+    "bleu-des-causses",
+    "bleu-d-auvergne",
+    "fourme-d-ambert",
+    "fourme-de-montbrison",
+    "bleu-du-vercors-sassenage",
+    "bleu-de-gex-haut-jura"
+   ],
+   "coudes": [
+    [
+     2.50936,
+     44.18889
+    ],
+    [
+     2.9129,
+     44.63333
+    ],
+    [
+     3.15502,
+     45.41111
+    ],
+    [
+     3.23573,
+     45.68889
+    ],
+    [
+     4.84989,
+     45.02222
+    ],
+    [
+     5.89909,
+     45.35556
+    ]
+   ]
+  },
+  {
+   "id": "pressee-cuite",
+   "couleur": "#8f6214",
+   "stations": [
+    "beaufort",
+    "abondance",
+    "comte"
+   ],
+   "coudes": [
+    [
+     6.46404,
+     45.52222
+    ],
+    [
+     5.89909,
+     46.63333
+    ]
+   ]
+  },
+  {
+   "id": "pressee-non-cuite",
+   "couleur": "#c77a0a",
+   "stations": [
+    "morbier",
+    "reblochon",
+    "tome-des-bauges",
+    "saint-nectaire",
+    "salers",
+    "cantal",
+    "laguiole",
+    "ossau-iraty"
+   ],
+   "coudes": [
+    [
+     6.54475,
+     46.63333
+    ],
+    [
+     6.14121,
+     45.74444
+    ],
+    [
+     5.81838,
+     45.46667
+    ],
+    [
+     2.59007,
+     45.24444
+    ],
+    [
+     2.67078,
+     45.18889
+    ],
+    [
+     2.9129,
+     44.85556
+    ],
+    [
+     0.73379,
+     43.18889
+    ]
+   ]
+  }
+ ],
+ "stations": {
+  "abondance": {
+   "nom": "Abondance",
+   "ligne": "pressee-cuite",
+   "schema": [
+    6.46404,
+    46.24444
+   ],
+   "reel": [
+    6.5211,
+    46.0232
+   ],
+   "place": "E"
+  },
+  "banon": {
+   "nom": "Banon",
+   "ligne": "chevre",
+   "schema": [
+    5.81838,
+    44.07778
+   ],
+   "reel": [
+    5.8243,
+    44.0713
+   ],
+   "place": "E"
+  },
+  "beaufort": {
+   "nom": "Beaufort",
+   "ligne": "pressee-cuite",
+   "schema": [
+    6.62546,
+    45.41111
+   ],
+   "reel": [
+    6.6414,
+    45.4146
+   ],
+   "place": "E"
+  },
+  "bleu-d-auvergne": {
+   "nom": "Bleu d'Auvergne",
+   "ligne": "persillee",
+   "schema": [
+    2.9129,
+    45.24444
+   ],
+   "reel": [
+    2.8546,
+    45.2403
+   ],
+   "place": "E"
+  },
+  "bleu-de-gex-haut-jura": {
+   "nom": "Bleu de Gex haut Jura",
+   "ligne": "persillee",
+   "schema": [
+    5.89909,
+    46.3
+   ],
+   "reel": [
+    5.8729,
+    46.3151
+   ],
+   "place": "SW"
+  },
+  "bleu-des-causses": {
+   "nom": "Bleu des Causses",
+   "ligne": "persillee",
+   "schema": [
+    2.50936,
+    44.35556
+   ],
+   "reel": [
+    2.5388,
+    44.3486
+   ],
+   "place": "E"
+  },
+  "bleu-du-vercors-sassenage": {
+   "nom": "Bleu du Vercors-Sassenage",
+   "ligne": "persillee",
+   "schema": [
+    5.41484,
+    45.02222
+   ],
+   "reel": [
+    5.4251,
+    45.0098
+   ],
+   "place": "E"
+  },
+  "brie-de-meaux": {
+   "nom": "Brie de Meaux",
+   "ligne": "croute-fleurie",
+   "schema": [
+    3.71998,
+    48.63333
+   ],
+   "reel": [
+    3.7343,
+    48.6279
+   ],
+   "place": "E"
+  },
+  "brie-de-melun": {
+   "nom": "Brie de Melun",
+   "ligne": "croute-fleurie",
+   "schema": [
+    2.99361,
+    48.57778
+   ],
+   "reel": [
+    3.0152,
+    48.5744
+   ],
+   "place": "W"
+  },
+  "brocciu": {
+   "nom": "Brocciu",
+   "ligne": "frais",
+   "schema": [
+    9.1274,
+    42.13333
+   ],
+   "reel": [
+    9.1066,
+    42.1515
+   ],
+   "place": "E"
+  },
+  "brousse-du-rove": {
+   "nom": "Brousse du Rove",
+   "ligne": "frais",
+   "schema": [
+    5.41484,
+    43.52222
+   ],
+   "reel": [
+    5.3974,
+    43.5186
+   ],
+   "place": "W"
+  },
+  "camembert-de-normandie": {
+   "nom": "Camembert de Normandie",
+   "ligne": "croute-fleurie",
+   "schema": [
+    -0.39612,
+    48.91111
+   ],
+   "reel": [
+    -0.5562,
+    48.9818
+   ],
+   "place": "SE"
+  },
+  "cantal": {
+   "nom": "Cantal",
+   "ligne": "pressee-non-cuite",
+   "schema": [
+    2.67078,
+    45.02222
+   ],
+   "reel": [
+    2.6659,
+    45.1183
+   ],
+   "place": "W"
+  },
+  "chabichou-du-poitou": {
+   "nom": "Chabichou du Poitou",
+   "ligne": "chevre",
+   "schema": [
+    0.16884,
+    46.52222
+   ],
+   "reel": [
+    0.137,
+    46.4952
+   ],
+   "place": "E"
+  },
+  "chaource": {
+   "nom": "Chaource",
+   "ligne": "croute-fleurie",
+   "schema": [
+    3.9621,
+    48.07778
+   ],
+   "reel": [
+    3.984,
+    48.0632
+   ],
+   "place": "E"
+  },
+  "charolais": {
+   "nom": "Charolais",
+   "ligne": "chevre",
+   "schema": [
+    4.20422,
+    46.46667
+   ],
+   "reel": [
+    4.215,
+    46.4682
+   ],
+   "place": "W"
+  },
+  "chevrotin": {
+   "nom": "Chevrotin",
+   "ligne": "chevre",
+   "schema": [
+    6.54475,
+    45.74444
+   ],
+   "reel": [
+    6.5247,
+    45.9585
+   ],
+   "place": "E"
+  },
+  "comte": {
+   "nom": "Comté",
+   "ligne": "pressee-cuite",
+   "schema": [
+    5.89909,
+    46.74444
+   ],
+   "reel": [
+    5.9109,
+    46.7401
+   ],
+   "place": "W"
+  },
+  "crottin-de-chavignol": {
+   "nom": "Crottin de Chavignol",
+   "ligne": "chevre",
+   "schema": [
+    2.59007,
+    47.24444
+   ],
+   "reel": [
+    2.6074,
+    47.2514
+   ],
+   "place": "NE"
+  },
+  "epoisses": {
+   "nom": "Epoisses",
+   "ligne": "croute-lavee",
+   "schema": [
+    4.60776,
+    47.52222
+   ],
+   "reel": [
+    4.6182,
+    47.5151
+   ],
+   "place": "SE"
+  },
+  "fourme-d-ambert": {
+   "nom": "Fourme d'Ambert",
+   "ligne": "persillee",
+   "schema": [
+    3.15502,
+    45.63333
+   ],
+   "reel": [
+    3.0953,
+    45.6033
+   ],
+   "place": "W"
+  },
+  "fourme-de-montbrison": {
+   "nom": "Fourme de Montbrison",
+   "ligne": "persillee",
+   "schema": [
+    3.88139,
+    45.68889
+   ],
+   "reel": [
+    3.8551,
+    45.6935
+   ],
+   "place": "NE"
+  },
+  "laguiole": {
+   "nom": "Laguiole",
+   "ligne": "pressee-non-cuite",
+   "schema": [
+    2.9129,
+    44.68889
+   ],
+   "reel": [
+    2.9525,
+    44.6692
+   ],
+   "place": "E"
+  },
+  "langres": {
+   "nom": "Langres",
+   "ligne": "croute-lavee",
+   "schema": [
+    5.33413,
+    48.02222
+   ],
+   "reel": [
+    5.313,
+    48.0097
+   ],
+   "place": "E"
+  },
+  "livarot": {
+   "nom": "Livarot",
+   "ligne": "croute-lavee",
+   "schema": [
+    0.16884,
+    49.07778
+   ],
+   "reel": [
+    0.1644,
+    49.0996
+   ],
+   "place": "NW"
+  },
+  "maconnais": {
+   "nom": "Mâconnais",
+   "ligne": "chevre",
+   "schema": [
+    4.76918,
+    46.46667
+   ],
+   "reel": [
+    4.7503,
+    46.4498
+   ],
+   "place": "SW"
+  },
+  "maroilles": {
+   "nom": "Maroilles",
+   "ligne": "croute-lavee",
+   "schema": [
+    3.9621,
+    50.02222
+   ],
+   "reel": [
+    3.9324,
+    50.0035
+   ],
+   "place": "E"
+  },
+  "mont-d-or": {
+   "nom": "Mont d'Or",
+   "ligne": "croute-lavee",
+   "schema": [
+    6.38333,
+    46.96667
+   ],
+   "reel": [
+    6.4218,
+    46.9735
+   ],
+   "place": "E"
+  },
+  "morbier": {
+   "nom": "Morbier",
+   "ligne": "pressee-non-cuite",
+   "schema": [
+    6.0605,
+    46.96667
+   ],
+   "reel": [
+    6.028,
+    46.9272
+   ],
+   "place": "W"
+  },
+  "mothais-sur-feuille": {
+   "nom": "Mothais sur feuille",
+   "ligne": "chevre",
+   "schema": [
+    -0.154,
+    46.24444
+   ],
+   "reel": [
+    -0.1409,
+    46.2503
+   ],
+   "place": "E"
+  },
+  "munster": {
+   "nom": "Munster",
+   "ligne": "croute-lavee",
+   "schema": [
+    6.86758,
+    48.24444
+   ],
+   "reel": [
+    6.8317,
+    48.2524
+   ],
+   "place": "E"
+  },
+  "neufchatel": {
+   "nom": "Neufchâtel",
+   "ligne": "croute-fleurie",
+   "schema": [
+    1.54087,
+    49.68889
+   ],
+   "reel": [
+    1.5072,
+    49.6869
+   ],
+   "place": "E"
+  },
+  "ossau-iraty": {
+   "nom": "Ossau-Iraty",
+   "ligne": "pressee-non-cuite",
+   "schema": [
+    -0.88037,
+    43.18889
+   ],
+   "reel": [
+    -0.8479,
+    43.206
+   ],
+   "place": "W"
+  },
+  "pelardon": {
+   "nom": "Pélardon",
+   "ligne": "chevre",
+   "schema": [
+    3.55856,
+    43.85556
+   ],
+   "reel": [
+    3.5951,
+    43.8649
+   ],
+   "place": "E"
+  },
+  "picodon": {
+   "nom": "Picodon",
+   "ligne": "chevre",
+   "schema": [
+    4.84989,
+    44.68889
+   ],
+   "reel": [
+    4.8223,
+    44.7075
+   ],
+   "place": "W"
+  },
+  "pont-l-eveque": {
+   "nom": "Pont-l'Évêque",
+   "ligne": "croute-lavee",
+   "schema": [
+    -0.71895,
+    49.02222
+   ],
+   "reel": [
+    -0.5736,
+    48.9877
+   ],
+   "place": "W"
+  },
+  "pouligny-saint-pierre": {
+   "nom": "Pouligny-Saint-Pierre",
+   "ligne": "chevre",
+   "schema": [
+    1.05662,
+    46.68889
+   ],
+   "reel": [
+    1.0875,
+    46.686
+   ],
+   "place": "E"
+  },
+  "reblochon": {
+   "nom": "Reblochon",
+   "ligne": "pressee-non-cuite",
+   "schema": [
+    6.54475,
+    46.02222
+   ],
+   "reel": [
+    6.527,
+    46.0227
+   ],
+   "place": "E"
+  },
+  "rigotte-de-condrieu": {
+   "nom": "Rigotte de Condrieu",
+   "ligne": "chevre",
+   "schema": [
+    4.60776,
+    45.41111
+   ],
+   "reel": [
+    4.6277,
+    45.4176
+   ],
+   "place": "SE"
+  },
+  "rocamadour": {
+   "nom": "Rocamadour",
+   "ligne": "chevre",
+   "schema": [
+    1.62158,
+    44.63333
+   ],
+   "reel": [
+    1.5843,
+    44.6237
+   ],
+   "place": "E"
+  },
+  "roquefort": {
+   "nom": "Roquefort",
+   "ligne": "persillee",
+   "schema": [
+    2.75148,
+    44.02222
+   ],
+   "reel": [
+    2.7743,
+    44.0243
+   ],
+   "place": "E"
+  },
+  "saint-nectaire": {
+   "nom": "Saint-Nectaire",
+   "ligne": "pressee-non-cuite",
+   "schema": [
+    2.9129,
+    45.46667
+   ],
+   "reel": [
+    2.9445,
+    45.4456
+   ],
+   "place": "W"
+  },
+  "sainte-maure-de-touraine": {
+   "nom": "Sainte-Maure de Touraine",
+   "ligne": "chevre",
+   "schema": [
+    0.8145,
+    47.18889
+   ],
+   "reel": [
+    0.8438,
+    47.2082
+   ],
+   "place": "NW"
+  },
+  "salers": {
+   "nom": "Salers",
+   "ligne": "pressee-non-cuite",
+   "schema": [
+    2.59007,
+    45.24444
+   ],
+   "reel": [
+    2.6775,
+    45.1765
+   ],
+   "place": "W"
+  },
+  "selles-sur-cher": {
+   "nom": "Selles-sur-Cher",
+   "ligne": "chevre",
+   "schema": [
+    1.62158,
+    47.24444
+   ],
+   "reel": [
+    1.6535,
+    47.2456
+   ],
+   "place": "SE"
+  },
+  "tome-des-bauges": {
+   "nom": "Tome des Bauges",
+   "ligne": "pressee-non-cuite",
+   "schema": [
+    6.14121,
+    45.68889
+   ],
+   "reel": [
+    6.1353,
+    45.6828
+   ],
+   "place": "SW"
+  },
+  "valencay": {
+   "nom": "Valençay",
+   "ligne": "chevre",
+   "schema": [
+    1.62158,
+    46.91111
+   ],
+   "reel": [
+    1.6028,
+    46.8999
+   ],
+   "place": "E"
+  }
+ },
+ "correspondances": [
+  [
+   "camembert-de-normandie",
+   "pont-l-eveque"
+  ],
+  [
+   "chevrotin",
+   "morbier"
+  ],
+  [
+   "bleu-de-gex-haut-jura",
+   "morbier"
+  ],
+  [
+   "brie-de-meaux",
+   "fourme-de-montbrison"
+  ],
+  [
+   "abondance",
+   "morbier"
+  ],
+  [
+   "bleu-d-auvergne",
+   "brie-de-melun"
+  ],
+  [
+   "bleu-du-vercors-sassenage",
+   "tome-des-bauges"
+  ],
+  [
+   "brie-de-meaux",
+   "saint-nectaire"
+  ],
+  [
+   "mont-d-or",
+   "reblochon"
+  ],
+  [
+   "brie-de-melun",
+   "langres"
+  ],
+  [
+   "chaource",
+   "mothais-sur-feuille"
+  ],
+  [
+   "chaource",
+   "rigotte-de-condrieu"
+  ],
+  [
+   "banon",
+   "brousse-du-rove"
+  ]
+ ],
+ "diagramme": {
+  "note": "premier niveau : plan schématique sur grille ; positions en lon/lat (Mercator) pour la carte zoomable",
+  "bornes": [
+   [
+    -7.6,
+    40.4
+   ],
+   [
+    12.6,
+    52
+   ]
+  ],
+  "stations": {
+   "abondance": {
+    "pos": [
+     8.56,
+     45.92531
+    ],
+    "place": "E"
+   },
+   "banon": {
+    "pos": [
+     5.25455,
+     43.53142
+    ],
+    "place": "SE"
+   },
+   "beaufort": {
+    "pos": [
+     8.56,
+     44.13918
+    ],
+    "place": "E"
+   },
+   "bleu-d-auvergne": {
+    "pos": [
+     2.31636,
+     45.33613
+    ],
+    "place": "W"
+   },
+   "bleu-de-gex-haut-jura": {
+    "pos": [
+     7.45818,
+     45.03922
+    ],
+    "place": "E"
+   },
+   "bleu-des-causses": {
+    "pos": [
+     3.05091,
+     43.83607
+    ],
+    "place": "E"
+   },
+   "bleu-du-vercors-sassenage": {
+    "pos": [
+     6.35636,
+     45.33613
+    ],
+    "place": "W"
+   },
+   "brie-de-meaux": {
+    "pos": [
+     4.15273,
+     49.33066
+    ],
+    "place": "NE"
+   },
+   "brie-de-melun": {
+    "pos": [
+     3.05091,
+     50.14742
+    ],
+    "place": "NE"
+   },
+   "brocciu": {
+    "pos": [
+     11.49818,
+     41.35558
+    ],
+    "place": "E"
+   },
+   "brousse-du-rove": {
+    "pos": [
+     6.72364,
+     41.35558
+    ],
+    "place": "W"
+   },
+   "camembert-de-normandie": {
+    "pos": [
+     -0.98909,
+     49.33066
+    ],
+    "place": "W"
+   },
+   "cantal": {
+    "pos": [
+     1.94909,
+     44.44074
+    ],
+    "place": "S"
+   },
+   "chabichou-du-poitou": {
+    "pos": [
+     -1.35636,
+     46.79748
+    ],
+    "place": "SE"
+   },
+   "chaource": {
+    "pos": [
+     4.88727,
+     48.7785
+    ],
+    "place": "SW"
+   },
+   "charolais": {
+    "pos": [
+     3.78545,
+     47.08511
+    ],
+    "place": "NE"
+   },
+   "chevrotin": {
+    "pos": [
+     7.09091,
+     45.92531
+    ],
+    "place": "E"
+   },
+   "comte": {
+    "pos": [
+     8.56,
+     46.50831
+    ],
+    "place": "E"
+   },
+   "crottin-de-chavignol": {
+    "pos": [
+     3.05091,
+     47.65574
+    ],
+    "place": "NE"
+   },
+   "epoisses": {
+    "pos": [
+     5.98909,
+     48.50011
+    ],
+    "place": "W"
+   },
+   "fourme-d-ambert": {
+    "pos": [
+     3.05091,
+     45.92531
+    ],
+    "place": "NE"
+   },
+   "fourme-de-montbrison": {
+    "pos": [
+     5.62182,
+     45.92531
+    ],
+    "place": "SW"
+   },
+   "laguiole": {
+    "pos": [
+     1.21455,
+     44.44074
+    ],
+    "place": "NW"
+   },
+   "langres": {
+    "pos": [
+     5.98909,
+     49.60444
+    ],
+    "place": "E"
+   },
+   "livarot": {
+    "pos": [
+     -0.98909,
+     50.95047
+    ],
+    "place": "NE"
+   },
+   "maconnais": {
+    "pos": [
+     5.62182,
+     47.08511
+    ],
+    "place": "NE"
+   },
+   "maroilles": {
+    "pos": [
+     4.15273,
+     50.95047
+    ],
+    "place": "NE"
+   },
+   "mont-d-or": {
+    "pos": [
+     7.09091,
+     47.65574
+    ],
+    "place": "SE"
+   },
+   "morbier": {
+    "pos": [
+     7.82545,
+     47.08511
+    ],
+    "place": "E"
+   },
+   "mothais-sur-feuille": {
+    "pos": [
+     -2.09091,
+     46.21758
+    ],
+    "place": "W"
+   },
+   "munster": {
+    "pos": [
+     8.56,
+     48.7785
+    ],
+    "place": "E"
+   },
+   "neufchatel": {
+    "pos": [
+     0.11273,
+     50.14742
+    ],
+    "place": "NE"
+   },
+   "ossau-iraty": {
+    "pos": [
+     -1.72364,
+     41.98496
+    ],
+    "place": "W"
+   },
+   "pelardon": {
+    "pos": [
+     4.15273,
+     42.60817
+    ],
+    "place": "SE"
+   },
+   "picodon": {
+    "pos": [
+     5.98909,
+     44.13918
+    ],
+    "place": "SE"
+   },
+   "pont-l-eveque": {
+    "pos": [
+     -2.09091,
+     50.14742
+    ],
+    "place": "W"
+   },
+   "pouligny-saint-pierre": {
+    "pos": [
+     0.48,
+     47.37119
+    ],
+    "place": "SE"
+   },
+   "reblochon": {
+    "pos": [
+     7.82545,
+     46.50831
+    ],
+    "place": "NW"
+   },
+   "rigotte-de-condrieu": {
+    "pos": [
+     6.72364,
+     44.74075
+    ],
+    "place": "W"
+   },
+   "rocamadour": {
+    "pos": [
+     1.21455,
+     42.60817
+    ],
+    "place": "W"
+   },
+   "roquefort": {
+    "pos": [
+     3.05091,
+     43.22521
+    ],
+    "place": "E"
+   },
+   "saint-nectaire": {
+    "pos": [
+     3.78545,
+     45.03922
+    ],
+    "place": "E"
+   },
+   "sainte-maure-de-touraine": {
+    "pos": [
+     -0.62182,
+     47.37119
+    ],
+    "place": "NW"
+   },
+   "salers": {
+    "pos": [
+     3.05091,
+     44.44074
+    ],
+    "place": "SE"
+   },
+   "selles-sur-cher": {
+    "pos": [
+     1.94909,
+     48.50011
+    ],
+    "place": "NE"
+   },
+   "tome-des-bauges": {
+    "pos": [
+     7.82545,
+     45.6315
+    ],
+    "place": "E"
+   },
+   "valencay": {
+    "pos": [
+     1.21455,
+     47.93874
+    ],
+    "place": "SE"
+   }
+  },
+  "coudes": [
+   [
+    [
+     1.21455,
+     42.60817
+    ],
+    [
+     5.25455,
+     43.53142
+    ],
+    [
+     5.98909,
+     44.13918
+    ],
+    [
+     6.72364,
+     44.74075
+    ],
+    [
+     7.09091,
+     45.03922
+    ],
+    [
+     5.62182,
+     47.08511
+    ],
+    [
+     5.62182,
+     47.08511
+    ],
+    [
+     3.05091,
+     47.65574
+    ],
+    [
+     1.94909,
+     48.50011
+    ],
+    [
+     1.21455,
+     47.93874
+    ],
+    [
+     0.48,
+     47.37119
+    ],
+    [
+     0.48,
+     47.37119
+    ],
+    [
+     -1.35636,
+     46.79748
+    ],
+    [
+     -2.09091,
+     46.21758
+    ]
+   ],
+   [
+    [
+     4.15273,
+     49.33066
+    ],
+    [
+     3.05091,
+     50.14742
+    ],
+    [
+     3.05091,
+     50.14742
+    ],
+    [
+     -0.98909,
+     49.33066
+    ]
+   ],
+   [
+    [
+     7.09091,
+     47.65574
+    ],
+    [
+     5.98909,
+     48.50011
+    ],
+    [
+     5.98909,
+     48.50011
+    ],
+    [
+     4.15273,
+     50.95047
+    ],
+    [
+     4.15273,
+     50.95047
+    ],
+    [
+     -2.09091,
+     50.14742
+    ]
+   ],
+   [
+    [
+     11.49818,
+     41.35558
+    ]
+   ],
+   [
+    [
+     3.05091,
+     43.22521
+    ],
+    [
+     2.31636,
+     44.44074
+    ],
+    [
+     3.05091,
+     45.92531
+    ],
+    [
+     3.05091,
+     45.92531
+    ],
+    [
+     6.35636,
+     45.33613
+    ],
+    [
+     6.72364,
+     45.03922
+    ]
+   ],
+   [
+    [
+     8.56,
+     44.13918
+    ],
+    [
+     8.56,
+     45.92531
+    ]
+   ],
+   [
+    [
+     7.82545,
+     47.08511
+    ],
+    [
+     7.82545,
+     46.50831
+    ],
+    [
+     7.09091,
+     45.03922
+    ],
+    [
+     3.05091,
+     44.44074
+    ],
+    [
+     3.05091,
+     44.44074
+    ],
+    [
+     1.94909,
+     44.44074
+    ],
+    [
+     -1.72364,
+     41.98496
+    ]
+   ]
+  ],
+  "hexagone": [
+   [
+    2.31636,
+    52.51574
+   ],
+   [
+    4.52,
+    50.95047
+   ],
+   [
+    4.88727,
+    50.95047
+   ],
+   [
+    6.35636,
+    49.87669
+   ],
+   [
+    10.02909,
+    49.87669
+   ],
+   [
+    9.29455,
+    49.33066
+   ],
+   [
+    9.29455,
+    47.93874
+   ],
+   [
+    8.19273,
+    47.08511
+   ],
+   [
+    8.19273,
+    46.21758
+   ],
+   [
+    8.56,
+    45.92531
+   ],
+   [
+    8.56,
+    44.74075
+   ],
+   [
+    9.29455,
+    44.13918
+   ],
+   [
+    9.29455,
+    42.60817
+   ],
+   [
+    8.19273,
+    41.67104
+   ],
+   [
+    7.45818,
+    41.67104
+   ],
+   [
+    6.72364,
+    42.29733
+   ],
+   [
+    5.25455,
+    42.29733
+   ],
+   [
+    4.52,
+    41.67104
+   ],
+   [
+    3.41818,
+    41.67104
+   ],
+   [
+    3.41818,
+    41.67104
+   ],
+   [
+    3.41818,
+    41.03859
+   ],
+   [
+    3.41818,
+    41.03859
+   ],
+   [
+    1.21455,
+    41.03859
+   ],
+   [
+    -0.25455,
+    42.29733
+   ],
+   [
+    -3.19273,
+    42.29733
+   ],
+   [
+    -2.45818,
+    42.91746
+   ],
+   [
+    -2.45818,
+    43.83607
+   ],
+   [
+    -2.45818,
+    43.83607
+   ],
+   [
+    -2.45818,
+    45.92531
+   ],
+   [
+    -3.92727,
+    47.08511
+   ],
+   [
+    -3.92727,
+    47.37119
+   ],
+   [
+    -5.39636,
+    48.50011
+   ],
+   [
+    -7.23273,
+    48.50011
+   ],
+   [
+    -7.23273,
+    48.50011
+   ],
+   [
+    -7.23273,
+    49.33066
+   ],
+   [
+    -6.86545,
+    49.60444
+   ],
+   [
+    -5.02909,
+    49.60444
+   ],
+   [
+    -4.66182,
+    49.33066
+   ],
+   [
+    -3.19273,
+    49.33066
+   ],
+   [
+    -3.56,
+    49.60444
+   ],
+   [
+    -3.56,
+    50.68431
+   ],
+   [
+    -3.19273,
+    50.41662
+   ],
+   [
+    -0.62182,
+    50.41662
+   ],
+   [
+    0.84727,
+    51.47825
+   ],
+   [
+    1.21455,
+    51.47825
+   ],
+   [
+    2.31636,
+    52.25862
+   ]
+  ],
+  "corse": [
+   [
+    11.86545,
+    41.67104
+   ],
+   [
+    11.86545,
+    41.67104
+   ],
+   [
+    11.86545,
+    40.4
+   ],
+   [
+    11.49818,
+    40.07841
+   ],
+   [
+    11.49818,
+    39.43066
+   ],
+   [
+    10.76364,
+    40.07841
+   ],
+   [
+    10.76364,
+    40.07841
+   ],
+   [
+    10.76364,
+    40.07841
+   ],
+   [
+    10.76364,
+    41.03859
+   ],
+   [
+    11.49818,
+    41.67104
+   ]
+  ]
+ }
+}

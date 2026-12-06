@@ -1,0 +1,466 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Maquette 1 · Ligne directe — Le métro des fromages</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+<link rel="stylesheet" href="commun.css">
+<style>
+/* Piste 1 : la signalétique de transport ; au zoom, le plan de métro se déplie en vraie carte */
+:root { --fond: #f6f4ef; --encre: #15171a; --douce: #5d6066; --trait: #d9d6cf; --carte: #fff; --terre: #f3eee2; --mer: #d9def2; }
+body { background: var(--fond); color: var(--encre); font: 16px/1.5 Overpass, "Helvetica Neue", Arial, sans-serif; }
+.bandeau { display: flex; height: 8px; } .bandeau i { flex: 1; }
+.tete { display: flex; align-items: center; gap: 1.5rem; padding: .9rem max(16px, env(safe-area-inset-left, 0px)); max-width: 1440px; margin: 0 auto; }
+.marque { display: flex; align-items: center; gap: .6rem; font-weight: 800; font-size: 1.15rem; letter-spacing: -.01em; white-space: nowrap; }
+.marque b { width: 34px; height: 34px; border-radius: 50%; background: var(--encre); color: #fff; display: grid; place-items: center; font-size: 1rem; }
+.tete nav { display: flex; gap: 1.2rem; font-weight: 600; font-size: .95rem; }
+.tete nav a { color: var(--encre); text-decoration: none; }
+.tete nav a[aria-current] { box-shadow: inset 0 -3px 0 var(--encre); }
+.recherche { margin-left: auto; display: flex; align-items: center; gap: .5rem; background: var(--carte); border: 1px solid var(--trait); border-radius: 999px; padding: .5rem 1rem; min-width: 260px; color: var(--douce); font-weight: 600; }
+.principal { max-width: 1440px; margin: 0 auto; padding: .4rem max(16px, env(safe-area-inset-left, 0px)) 3rem; display: grid; grid-template-columns: 360px 1fr; gap: 2rem; align-items: start; }
+h1 { font-size: clamp(2.2rem, 4.2vw, 3.4rem); line-height: .98; letter-spacing: -.025em; margin: 1rem 0 .8rem; font-weight: 800; text-wrap: balance; }
+.chapeau { color: var(--douce); font-size: 1.05rem; margin: 0 0 1.2rem; }
+.chiffres { display: flex; gap: 1.4rem; margin: 0 0 1.4rem; }
+.chiffres strong { display: block; font-size: 2rem; font-weight: 800; line-height: 1; }
+.chiffres span { font-size: .85rem; color: var(--douce); }
+.lignes { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--trait); }
+.lignes button { all: unset; box-sizing: border-box; cursor: pointer; width: 100%; display: grid; grid-template-columns: 2.4rem 1fr auto; gap: .7rem; align-items: center; padding: .6rem 0; border-bottom: 1px solid var(--trait); }
+.lignes button:hover b { text-decoration: underline; }
+.lignes button:focus-visible { outline: 3px solid #0b57d0; }
+.lignes .num { width: 2.4rem; height: 2.4rem; border-radius: 50%; display: grid; place-items: center; color: #fff; font-weight: 800; }
+.lignes b { display: block; font-weight: 800; }
+.lignes small { color: var(--douce); font-size: .82rem; }
+.lignes em { font-style: normal; font-weight: 800; font-size: .85rem; color: var(--douce); }
+
+/* la carte */
+.cadre { position: relative; border-radius: 18px; overflow: hidden; border: 1px solid var(--trait); height: min(82vh, 860px); min-height: 520px; background: var(--mer); }
+#carte { position: absolute; inset: 0; }
+.bascule { position: absolute; left: 14px; top: 14px; z-index: 2; display: flex; background: var(--carte); border-radius: 999px; padding: 4px; font-weight: 800; font-size: .85rem; box-shadow: 0 2px 10px rgba(30, 30, 50, .12); }
+.bascule button { all: unset; cursor: pointer; padding: .45rem 1rem; border-radius: 999px; }
+.bascule button[aria-pressed=true] { background: var(--encre); color: #fff; }
+.bascule button:focus-visible { outline: 3px solid #0b57d0; }
+.aide { position: absolute; left: 16px; bottom: 14px; z-index: 2; font: 800 .72rem Overpass, sans-serif; letter-spacing: .14em; text-transform: uppercase; color: var(--douce); pointer-events: none; }
+/* bandeau de ligne, sous la carte : le dessin de chaque fromage au-dessus de sa station */
+.droite { display: grid; gap: 1rem; min-width: 0; }
+.quai { background: var(--carte); border: 1px solid var(--trait); border-radius: 18px; overflow: hidden; }
+.quai-onglets { display: flex; gap: .35rem; padding: .8rem .8rem 0; overflow-x: auto; }
+.quai-onglets button { all: unset; cursor: pointer; display: inline-flex; align-items: center; gap: .4rem; font: 800 .8rem Overpass, sans-serif; padding: .4rem .8rem; border-radius: 999px; border: 1px solid var(--trait); white-space: nowrap; }
+.quai-onglets button i { width: .65rem; height: .65rem; border-radius: 50%; }
+.quai-onglets button[aria-pressed=true] { background: var(--encre); color: #fff; border-color: var(--encre); }
+.quai-onglets button:focus-visible { outline: 3px solid #0b57d0; }
+.quai-corps { display: grid; grid-template-columns: 104px 1fr; margin: .8rem; border-radius: 10px; overflow: hidden; border: 1px solid var(--trait); }
+.quai-ligne { color: #fff; display: grid; place-content: center; text-align: center; gap: .1rem; padding: .6rem; }
+.quai-ligne b { font: 800 1rem/1 Overpass, sans-serif; letter-spacing: .06em; }
+.quai-ligne span { font: 800 .7rem/1.15 Overpass, sans-serif; letter-spacing: .08em; text-transform: uppercase; }
+.quai-ligne small { font: 600 .68rem/1.2 Overpass, sans-serif; opacity: .85; margin-top: .3rem; }
+.quai-bandeau { overflow-x: auto; min-width: 0; padding: .2rem .4rem; }
+.quai-bandeau svg { display: block; min-width: 760px; width: 100%; height: auto; }
+.quai-bandeau [data-slug]:focus-visible { outline: none; }
+/* cartes « région » : nom, nombre d'AOP, dessins des fromages en pastilles, +N */
+.st.groupe { visibility: hidden; }
+.grappe { position: absolute; border: 0; margin: 0; text-align: left; color: inherit; box-sizing: border-box; cursor: pointer; display: grid; gap: .1rem; min-width: 150px; background: #fff; border-radius: 14px; padding: .55rem .7rem .6rem; box-shadow: 0 10px 24px -8px rgba(30, 30, 50, .35), 0 0 0 1px rgba(30, 30, 50, .06), 5px -5px 0 -1px #fff, 5px -5px 0 0 rgba(30, 30, 50, .08); font-family: Overpass, sans-serif; }
+.grappe b { font-weight: 800; font-size: .9rem; line-height: 1.1; color: var(--encre); }
+.grappe small { font: 600 .62rem/1.2 Overpass, sans-serif; letter-spacing: .1em; text-transform: uppercase; color: var(--douce); }
+.grappe .avatars { display: flex; align-items: center; gap: 4px; margin-top: .35rem; }
+.grappe .avatars i { width: 40px; height: 40px; border-radius: 10px; background: #fbf6ea; box-shadow: inset 0 0 0 2.5px var(--c); display: grid; place-items: center; }
+.grappe .avatars img { width: 32px; height: auto; }
+.grappe .avatars em { font-style: normal; width: 40px; height: 40px; border-radius: 10px; background: var(--encre); color: #fff; display: grid; place-items: center; font-weight: 800; font-size: .9rem; }
+.grappe.compacte { min-width: 0; padding: .4rem .55rem .45rem; }
+.grappe.compacte b { font-size: .78rem; } .grappe.compacte small { font-size: .56rem; }
+.grappe.compacte .avatars i, .grappe.compacte .avatars em { width: 30px; height: 30px; border-radius: 8px; font-size: .78rem; }
+.grappe.compacte .avatars img { width: 24px; }
+.grappe:hover, .grappe:focus-visible { z-index: 6; transform: translateY(-2px); }
+.grappe:focus-visible { outline: 3px solid #0b57d0; }
+.maplibregl-ctrl-group { border-radius: 12px !important; box-shadow: 0 2px 10px rgba(30, 30, 50, .14) !important; }
+.maplibregl-ctrl-group button { width: 40px !important; height: 40px !important; }
+
+/* une station : point de métro et nom (plan), pastille dessinée (entre-deux), carte (vraie carte) */
+.st { position: relative; width: 0; height: 0; cursor: pointer; }
+.st .pt { position: absolute; left: -7px; top: -7px; width: 14px; height: 14px; border-radius: 50%; background: #fff; border: 3.5px solid var(--c); box-sizing: border-box; transition: all .25s; }
+.st.corr .pt { border-color: var(--encre); }
+.st .nm { position: absolute; white-space: nowrap; font: 600 calc(12px * var(--k, 1))/1 Overpass, sans-serif; color: var(--encre); text-shadow: 0 0 3px var(--terre), 0 0 3px var(--terre), 0 0 3px var(--terre); transition: opacity .25s; }
+.mode-diagramme .st .nm { text-shadow: 0 0 3px #fbfaf6, 0 0 3px #fbfaf6, 0 0 3px #fbfaf6; }
+/* décalages en em : ils suivent la taille du nom (même géométrie que scripts/plan/diagramme.mjs) */
+.st[data-place=E] .nm { left: .92em; top: -.5em; } .st[data-place=W] .nm { right: .92em; top: -.5em; }
+.st[data-place=NE] .nm { left: .58em; top: -1.67em; } .st[data-place=SE] .nm { left: .58em; top: .67em; }
+.st[data-place=NW] .nm { right: .58em; top: -1.67em; } .st[data-place=SW] .nm { right: .58em; top: .67em; }
+.st[data-place=N] .nm { left: 0; transform: translateX(-50%); top: -2em; } .st[data-place=S] .nm { left: 0; transform: translateX(-50%); top: 1em; }
+.st .rond { position: absolute; left: -24px; top: -24px; width: 48px; height: 48px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 3px var(--c), 0 4px 10px rgba(30, 30, 50, .25); display: grid; place-items: center; opacity: 0; transform: scale(.3); transition: opacity .25s, transform .25s; }
+.st .rond img { width: 40px; height: auto; }
+.st .fiche { position: absolute; left: 32px; top: -22px; display: flex; gap: .55rem; align-items: center; background: #fff; border-radius: 12px; padding: .45rem .7rem .45rem .45rem; box-shadow: 0 6px 18px -4px rgba(30, 30, 50, .3); white-space: nowrap; opacity: 0; pointer-events: none; transform: translateX(-6px); transition: opacity .25s, transform .25s; }
+.st .fiche img { width: 46px; height: auto; }
+.st .fiche b { display: block; font: 800 .92rem/1.1 Overpass, sans-serif; }
+.st .fiche small { display: flex; gap: .35rem; align-items: center; font: 600 .7rem/1.2 Overpass, sans-serif; color: var(--douce); letter-spacing: .04em; text-transform: uppercase; margin-top: .2rem; }
+.st .fiche small i { width: 16px; height: 5px; border-radius: 3px; background: var(--c); }
+/* entre-deux : le dessin du fromage remplace le point */
+.mode-pastille .st .pt, .mode-carte .st .pt { opacity: 0; transform: scale(.4); }
+.mode-pastille .st .nm, .mode-carte .st .nm { opacity: 0; }
+.mode-pastille .st .rond, .mode-carte .st .rond { opacity: 1; transform: scale(1); }
+.mode-pastille .st:hover .fiche, .mode-pastille .st:focus-visible .fiche, .st:hover .fiche { opacity: 1; transform: none; visibility: visible !important; }
+/* vraie carte : la fiche s'affiche à côté de chaque fromage */
+.mode-carte .st .fiche { opacity: 1; transform: none; }
+.st:hover, .st:focus-visible { z-index: 5; }
+.st:focus-visible { outline: none; } .st:focus-visible .rond, .st:focus-visible .pt { outline: 3px solid #0b57d0; outline-offset: 2px; }
+.maplibregl-popup-content { border-radius: 14px; padding: 1rem 1.1rem; font: 16px/1.4 Overpass, sans-serif; box-shadow: 0 10px 30px -8px rgba(30, 30, 50, .35); }
+.pop { display: grid; grid-template-columns: 80px 1fr; gap: .8rem; align-items: center; min-width: 250px; }
+.pop img { width: 80px; height: auto; }
+.pop b { font-size: 1.15rem; display: block; line-height: 1.1; }
+.pop span { display: block; font-size: .85rem; color: var(--douce); }
+
+@media (max-width: 1000px) { .principal { grid-template-columns: 1fr; } .tete nav { display: none; } .recherche { min-width: 0; } .cadre { order: -1; height: 72vh; } }
+@media (max-width: 520px) { .recherche span { display: none; } .aide { display: none; } }
+</style>
+</head>
+<body>
+<div class="bandeau" aria-hidden="true" data-role="bandeau"></div>
+<header class="tete">
+ <div class="marque"><b>M</b>Le métro des fromages</div>
+ <nav><a href="#" aria-current="page">Plan</a><a href="#">Lignes</a><a href="#">Itinéraire</a><a href="#">La méthode</a></nav>
+ <div class="recherche" role="search">⌕ <span>Trouver un fromage, une région…</span></div>
+</header>
+<main class="principal">
+ <div>
+  <h1>La France des fromages, en métro.</h1>
+  <p class="chapeau">Vu de loin, un plan de métro : une ligne par famille, les pointillés relient les fromages proches par le goût. Zoomez : le plan se déplie et chaque fromage rejoint sa vraie place.</p>
+  <div class="chiffres"><div><strong>47</strong><span>stations AOP</span></div><div><strong>7</strong><span>lignes</span></div><div><strong>13</strong><span>liaisons par le goût</span></div></div>
+  <ul class="lignes" data-role="lignes"></ul>
+ </div>
+ <div class="droite">
+ <div class="cadre">
+  <div id="carte" role="region" aria-label="Plan des 47 fromages AOP, zoomable jusqu'à la carte"></div>
+  <div class="bascule" role="group" aria-label="Vue"><button type="button" data-vue="plan" aria-pressed="true">Plan</button><button type="button" data-vue="france" aria-pressed="false">France</button><button type="button" data-vue="carte" aria-pressed="false">Carte</button></div>
+  <span class="aide" data-role="aide">Zoomez pour déplier le plan</span>
+ </div>
+ <section class="quai" aria-label="Bandeau de la ligne">
+  <nav class="quai-onglets" data-role="q-onglets" aria-label="Choisir une ligne"></nav>
+  <div class="quai-corps">
+   <div class="quai-ligne" data-role="q-ligne"></div>
+   <div class="quai-bandeau" data-role="q-bandeau"></div>
+  </div>
+ </section>
+ </div>
+</main>
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script type="module">
+import { reseau, aop as AOP, C, N, nom, lait, affinage, picto, esc, correspondances, bandeau, ruban } from './commun.js';
+ruban(1);
+document.querySelector('[data-role=bandeau]').innerHTML = reseau.lignes.map((l) => `<i style="background:${C[l.id]}"></i>`).join('');
+
+const geo = await fetch('../../app/plan/plan-geo.json').then((r) => r.json());
+const ST = geo.stations;
+const FRANCE = [[-5.3, 41.2], [9.7, 51.2]];
+// passage du plan à la carte entre ces deux niveaux de zoom
+const Z0 = 6.1, Z1 = 8.3;
+const lisse = (t) => t * t * (3 - 2 * t);
+const avance = (z) => lisse(Math.min(1, Math.max(0, (z - Z0) / (Z1 - Z0))));
+const mix = (a, b, t) => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t];
+// trois niveaux : le plan schématique (u = 0), le plan posé sur la France (u = 1), puis la vraie carte (t = 1, au zoom)
+const DIA = geo.diagramme;
+let u = 0;
+// v : passage à la carte sans zoomer (bouton « Carte »), de 0 à 1
+let v = 0;
+const tDe = (z) => (u < 1 ? 0 : Math.max(avance(z), v));
+const pos = (s, t) => mix(mix(DIA.stations[s].pos, ST[s].schema, u), ST[s].reel, t);
+// sur la vraie carte, deux aires voisines peuvent se superposer : on les écarte à l'écran
+let P = {};
+function placer(t) {
+  P = Object.fromEntries(Object.keys(ST).map((s) => [s, pos(s, t)]));
+  if (t <= 0 || !window.carteFromages) return;
+  const zoomage = Math.min(1, Math.max(0, (carte.getZoom() - Z0) / (Z1 - Z0)));
+  const D = 56 * t * zoomage, px = Object.fromEntries(Object.entries(P).map(([s, p]) => [s, carte.project(p)]));
+  const cles = Object.keys(px);
+  for (let it = 0; it < 40; it++) {
+    let bouge = false;
+    for (let i = 0; i < cles.length; i++) for (let j = i + 1; j < cles.length; j++) {
+      const a = px[cles[i]], b = px[cles[j]], dx = b.x - a.x, dy = b.y - a.y, d = Math.hypot(dx, dy) || .01;
+      if (d >= D) continue;
+      const m = (D - d) / 2 / d; a.x -= dx * m; a.y -= dy * m; b.x += dx * m; b.y += dy * m; bouge = true;
+    }
+    if (!bouge) break;
+  }
+  for (const s of cles) { const ll = carte.unproject(px[s]); P[s] = [ll.lng, ll.lat]; }
+}
+
+// fond de carte : style libre OpenFreeMap, recoloré (terre crème, mer lavande, routes jaune pâle)
+const style = await fetch('https://tiles.openfreemap.org/styles/positron').then((r) => r.json());
+const TEINTES = { background: '#f3eee2', park: '#e4e8d2', water: '#d9def2', landcover_wood: '#e2e7cf', landuse_residential: '#efe7d6', building: '#ebe3d2', waterway: '#c6cde9' };
+for (const l of style.layers) {
+  const p = (l.paint ||= {});
+  if (TEINTES[l.id]) p[l.type === 'background' ? 'background-color' : l.type === 'line' ? 'line-color' : 'fill-color'] = TEINTES[l.id];
+  if (/highway_(major|motorway)_inner|highway_motorway_bridge_inner/.test(l.id)) p['line-color'] = '#f7e7b9';
+  if (/highway_(major|motorway)_(casing|subtle)|highway_motorway_bridge_casing/.test(l.id)) p['line-color'] = '#ead9a8';
+  if (l.id === 'highway_minor') p['line-color'] = '#fbf6ea';
+  if (/^label_|water_name|waterway_line_label/.test(l.id)) { l.minzoom = Math.max(l.minzoom || 0, Z0 + .3); if (p['text-color']) p['text-color'] = /water/.test(l.id) ? '#7a85b8' : '#6d6a62'; p['text-halo-color'] = '#f3eee2'; }
+  if (/^boundary/.test(l.id)) p['line-color'] = '#c9bfae';
+  if (['transportation', 'landcover', 'landuse', 'park', 'building', 'waterway', 'transportation_name'].includes(l['source-layer'])) l.minzoom = Math.max(l.minzoom || 0, Z0 - .2);
+}
+style.layers = style.layers.filter((l) => !/shield|aeroway|airport/.test(l.id));
+
+const carte = new maplibregl.Map({ container: 'carte', style, bounds: DIA.bornes, fitBoundsOptions: { padding: 4 }, minZoom: 3, maxZoom: 13, attributionControl: { compact: true }, dragRotate: false, pitchWithRotate: false });
+carte.touchZoomRotate.disableRotation();
+const GESTES = ['scrollZoom', 'dragPan', 'doubleClickZoom', 'touchZoomRotate', 'keyboard', 'boxZoom'];
+const gestes = (on) => GESTES.forEach((g) => carte[g][on ? 'enable' : 'disable']());
+gestes(false);
+window.carteFromages = carte;
+carte.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'bottom-right');
+
+const tracés = (t) => ({ type: 'FeatureCollection', features: geo.lignes.map((l, i) => {
+  const pts = [P[l.stations[0]]];
+  l.stations.slice(1).forEach((s, k) => { const a = l.stations[k]; pts.push(mix(mix(DIA.coudes[i][k], l.coudes[k], u), mix(P[a], P[s], .5), t), P[s]); });
+  return { type: 'Feature', properties: { couleur: l.couleur }, geometry: { type: 'LineString', coordinates: pts } };
+}) });
+const liaisons = (t) => ({ type: 'FeatureCollection', features: geo.correspondances.map(([a, b]) => ({ type: 'Feature', properties: {}, geometry: { type: 'LineString', coordinates: [P[a], P[b]] } })) });
+
+const zones = await fetch('../../app/geo/zones-aop.min.geojson').then((r) => r.json());
+for (const f of zones.features) f.properties.couleur = C[ST[f.properties.slug].ligne];
+const marques = {};
+carte.on('load', () => {
+  const t = avance(carte.getZoom());
+  placer(t);
+  // voile du plan schématique : il cache le fond de carte, avec un Hexagone dessiné à 45°
+  carte.addSource('voile', { type: 'geojson', data: { type: 'Feature', properties: {}, geometry: { type: 'Polygon', coordinates: [[[-60, 20], [60, 20], [60, 70], [-60, 70], [-60, 20]]] } } });
+  carte.addSource('hexagone', { type: 'geojson', data: { type: 'Feature', properties: {}, geometry: { type: 'MultiPolygon', coordinates: [[[...DIA.hexagone, DIA.hexagone[0]]], [[...DIA.corse, DIA.corse[0]]]] } } });
+  carte.addLayer({ id: 'voile', type: 'fill', source: 'voile', paint: { 'fill-color': '#fbfaf6', 'fill-opacity': 1 } });
+  carte.addLayer({ id: 'hexagone', type: 'fill', source: 'hexagone', paint: { 'fill-color': '#f1ece0', 'fill-opacity': 1 } });
+  carte.addLayer({ id: 'hexagone-bord', type: 'line', source: 'hexagone', layout: { 'line-join': 'round' }, paint: { 'line-color': '#e2d9c4', 'line-width': 2, 'line-opacity': 1 } });
+  // aires d'appellation (INAO), à la couleur de leur ligne
+  carte.addSource('zones', { type: 'geojson', data: zones });
+  carte.addLayer({ id: 'zones', type: 'fill', source: 'zones', paint: { 'fill-color': ['get', 'couleur'], 'fill-opacity': 0 } });
+  carte.addLayer({ id: 'zones-bord', type: 'line', source: 'zones', paint: { 'line-color': ['get', 'couleur'], 'line-width': 1.2, 'line-opacity': 0 } });
+  carte.addSource('liaisons', { type: 'geojson', data: liaisons(t) });
+  carte.addSource('lignes', { type: 'geojson', data: tracés(t) });
+  carte.addLayer({ id: 'liaisons', type: 'line', source: 'liaisons', layout: { 'line-cap': 'round' }, paint: { 'line-color': '#15171a', 'line-width': 2, 'line-dasharray': [0.1, 3], 'line-opacity': .7 } });
+  carte.addLayer({ id: 'lignes-liseré', type: 'line', source: 'lignes', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': '#f3eee2', 'line-width': ['interpolate', ['linear'], ['zoom'], 5, 9, Z1, 7, 12, 8] } });
+  carte.addLayer({ id: 'lignes', type: 'line', source: 'lignes', layout: { 'line-cap': 'round', 'line-join': 'round' }, paint: { 'line-color': ['get', 'couleur'], 'line-width': ['interpolate', ['linear'], ['zoom'], 5, 6, Z1, 4, 12, 5], 'line-opacity': 1 } });
+
+  const corr = new Set(geo.correspondances.flat());
+  for (const [s, d] of Object.entries(ST)) {
+    const el = document.createElement('div');
+    el.className = `st${corr.has(s) ? ' corr' : ''}`;
+    el.dataset.place = DIA.stations[s].place;
+    el.tabIndex = 0;
+    el.setAttribute('role', 'button');
+    el.setAttribute('aria-label', `${d.nom}, ligne ${N[d.ligne]}`);
+    el.style.setProperty('--c', C[d.ligne]);
+    el.innerHTML = `<i class="pt"></i><span class="nm">${esc(d.nom)}</span><span class="rond"><img src="${picto(s)}" alt="" width="40" height="33"></span><span class="fiche"><span><b>${esc(d.nom)}</b><small><i></i>${esc(N[d.ligne])} · ${esc(lait(s))}</small></span></span>`;
+    const ouvrir = () => fiche(s);
+    el.addEventListener('click', (e) => { e.stopPropagation(); u < 1 ? deplier() : ouvrir(); });
+    el.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); ouvrir(); } });
+    marques[s] = new maplibregl.Marker({ element: el, anchor: 'center' }).setLngLat(P[s]).addTo(carte);
+    el.setAttribute('aria-label', `${d.nom}, ligne ${N[d.ligne]}`);
+  }
+  maj();
+  requestAnimationFrame(etiquettesLisibles);
+});
+
+// à chaque zoom : tracés et stations glissent du plan vers leur vraie place
+let dernier = -1;
+function maj(force = false) {
+  const z = carte.getZoom(), t = tDe(z);
+  const cadre = carte.getContainer();
+  cadre.classList.toggle('mode-diagramme', u < 1);
+  // sur le plan schématique, les noms suivent l'échelle de la toile (1 100 px de large)
+  const k = u < 1 ? Math.min(1, (carte.project(DIA.bornes[1]).x - carte.project(DIA.bornes[0]).x) / 1100) : 1;
+  cadre.style.setProperty('--k', Math.max(.72, k).toFixed(3));
+  const enCarte = u >= 1 && (z >= Z1 + .4 || v > .9), enPastille = u >= 1 && !enCarte && (z >= Z0 + .5 || v > .3);
+  cadre.classList.toggle('mode-plan', !enCarte && !enPastille);
+  cadre.classList.toggle('mode-pastille', enPastille);
+  cadre.classList.toggle('mode-carte', enCarte);
+  // les aires AOP se colorent à mesure que la carte apparaît ; le métro s'efface un peu
+  if (carte.getLayer('zones')) { carte.setPaintProperty('zones', 'fill-opacity', .3 * t); carte.setPaintProperty('zones-bord', 'line-opacity', .75 * t); carte.setPaintProperty('lignes', 'line-opacity', 1 - .45 * t); carte.setPaintProperty('liaisons', 'line-opacity', .7 - .45 * t); }
+  document.querySelector('[data-role=aide]').textContent = u < 1 ? 'Cliquez ou zoomez : le plan se pose sur la France' : t <= 0 ? 'Zoomez pour déplier le plan' : t >= 1 ? 'Vraie carte · aires INAO' : 'Le plan se déplie…';
+  const vue = u < 1 ? 'plan' : t < .5 ? 'france' : 'carte';
+  for (const b of document.querySelectorAll('.bascule button')) b.setAttribute('aria-pressed', String(b.dataset.vue === vue));
+  for (const [s2, m] of Object.entries(marques)) m.getElement().dataset.place = u < .5 ? DIA.stations[s2].place : ST[s2].place;
+  if (force || (t > 0 && t < 1) || Math.abs(t - dernier) >= .002) {
+  dernier = t;
+  placer(t);
+  carte.getSource('lignes')?.setData(tracés(t));
+  carte.getSource('liaisons')?.setData(liaisons(t));
+  for (const [s, m] of Object.entries(marques)) m.setLngLat(P[s]);
+  }
+}
+carte.on('zoom', maj);
+carte.on('zoomend', () => { if (tDe(carte.getZoom()) >= 1) { dernier = -1; maj(); } });
+
+// sur la carte vue de loin, les fromages voisins se regroupent en cartes « région », façon carte des cafés de San Francisco
+let grappes = [];
+function regrouper() {
+  for (const g of grappes) g.remove();
+  grappes = [];
+  for (const m of Object.values(marques)) m.getElement().classList.remove('groupe');
+  const z = carte.getZoom();
+  if (!(u >= 1 && v > .9 && z < Z1 + .4)) return;
+  // chaque fromage part seul ; deux cartes qui se chevaucheraient fusionnent, jusqu'à ce qu'aucune ne se touche
+  const px = Object.fromEntries(Object.keys(marques).map((s) => [s, carte.project(P[s])]));
+  const regionDe = (o) => AOP[o].regions.valeur[0]?.nom || 'France';
+  let tas;
+  if (z < Z0 + .6) {
+    // vue de la France entière : une carte par région administrative, au centre de ses fromages
+    const par = {};
+    for (const s of Object.keys(px)) (par[regionDe(s)] ||= []).push(s);
+    tas = Object.values(par).map((m) => ({ membres: m, x: m.reduce((a, o) => a + px[o].x, 0) / m.length, y: m.reduce((a, o) => a + px[o].y, 0) / m.length }));
+  } else tas = Object.keys(px).map((s) => ({ membres: [s], x: px[s].x, y: px[s].y }));
+  const boiteDe = (g) => (z < Z0 + .6 ? { l: g.x - 82, r: g.x + 82, t: g.y - 92, b: g.y + 6 } : g.membres.length > 1 ? { l: g.x - 100, r: g.x + 100, t: g.y - 124, b: g.y + 8 } : { l: g.x - 28, r: g.x + 205, t: g.y - 30, b: g.y + 30 });
+  const touche = (a, b) => { const p = boiteDe(a), q = boiteDe(b); return p.l < q.r && p.r > q.l && p.t < q.b && p.b > q.t; };
+  if (z < Z0 + .6) {
+    // pas de fusion : on écarte les cartes qui se chevauchent
+    for (let it = 0; it < 300; it++) {
+      let bouge = false;
+      for (let i = 0; i < tas.length; i++) for (let j = i + 1; j < tas.length; j++) {
+        const p = boiteDe(tas[i]), q = boiteDe(tas[j]);
+        const ox = Math.min(p.r, q.r) - Math.max(p.l, q.l) + 8, oy = Math.min(p.b, q.b) - Math.max(p.t, q.t) + 8;
+        if (ox <= 0 || oy <= 0) continue;
+        bouge = true;
+        if (ox < oy) { const d = (tas[i].x < tas[j].x ? -1 : 1) * ox / 2; tas[i].x += d; tas[j].x -= d; } else { const d = (tas[i].y < tas[j].y ? -1 : 1) * oy / 2; tas[i].y += d; tas[j].y -= d; }
+      }
+      // les cartes restent dans le cadre
+      const W = carte.getContainer().clientWidth, H = carte.getContainer().clientHeight;
+      for (const g of tas) { g.x = Math.min(W - 90, Math.max(90, g.x)); g.y = Math.min(H - 14, Math.max(100, g.y)); }
+      if (!bouge) break;
+    }
+  } else for (let fusion = true; fusion;) {
+    fusion = false;
+    for (let i = 0; i < tas.length && !fusion; i++) for (let j = i + 1; j < tas.length && !fusion; j++) if (touche(tas[i], tas[j])) {
+      const a = tas[i], b = tas[j], n = a.membres.length + b.membres.length;
+      tas[i] = { membres: [...a.membres, ...b.membres], x: (a.x * a.membres.length + b.x * b.membres.length) / n, y: (a.y * a.membres.length + b.y * b.membres.length) / n };
+      tas.splice(j, 1); fusion = true;
+    }
+  }
+  for (const g of tas) {
+    const membres = g.membres.sort((a, b) => rang(b) - rang(a));
+    if (membres.length < 2 && z >= Z0 + .6) continue;
+    membres.forEach((o) => marques[o].getElement().classList.add('groupe'));
+    const regions = membres.map((o) => AOP[o].regions.valeur[0]?.nom).filter(Boolean);
+    const region = regions.sort((a, b) => regions.filter((x) => x === b).length - regions.filter((x) => x === a).length)[0] || 'France';
+    const lignes = new Set(membres.map((o) => ST[o].ligne));
+    const ll = carte.unproject([g.x, g.y]), centre = [ll.lng, ll.lat];
+    const el = document.createElement('button');
+    el.type = 'button'; el.className = `grappe${z < Z0 + .6 ? ' compacte' : ''}`;
+    el.setAttribute('aria-label', `${region} : ${membres.map((o) => ST[o].nom).join(', ')}`);
+    const vus = membres.slice(0, 3);
+    el.innerHTML = `<b>${esc(region)}</b><small>${membres.length === 1 ? `${esc(ST[membres[0]].nom)} · ` : `${membres.length} AOP · `}${lignes.size} ligne${lignes.size > 1 ? 's' : ''}${new Set(regions).size > 1 ? ` · ${new Set(regions).size} régions` : ''}</small><span class="avatars">${vus.map((o) => `<i style="--c:${C[ST[o].ligne]}"><img src="${picto(o)}" alt="" width="34" height="28"></i>`).join('')}${membres.length > 3 ? `<em>+${membres.length - 3}</em>` : ''}</span>`;
+    el.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const pts = membres.map((o) => ST[o].reel), lo = pts.map((p) => p[0]), la = pts.map((p) => p[1]);
+      carte.fitBounds([[Math.min(...lo), Math.min(...la)], [Math.max(...lo), Math.max(...la)]], { padding: 110, maxZoom: Z1 + 1.2, minZoom: Z1 + .5 });
+    });
+    const etiquette = el.getAttribute('aria-label');
+    grappes.push(new maplibregl.Marker({ element: el, anchor: 'bottom', offset: [0, -6] }).setLngLat(centre).addTo(carte));
+    el.setAttribute('aria-label', etiquette);
+  }
+}
+carte.on('moveend', () => { regrouper(); etiquettesLisibles(); });
+
+// bouton « Carte » : la carte apparaît sur place, sans zoomer ; « France » fait le chemin inverse
+let animV = null;
+function versCarte(cible) {
+  if (animV) return animV;
+  const de = v, t0 = performance.now(), duree = DUREE ? 1200 : 0;
+  for (const g of grappes) g.remove(); grappes = [];
+  animV = new Promise((fin) => {
+    const pas = (now) => {
+      const k = duree ? Math.min(1, (now - t0) / duree) : 1;
+      v = de + (cible - de) * lisse(k); maj(true);
+      if (k < 1) requestAnimationFrame(pas); else { animV = null; regrouper(); etiquettesLisibles(); fin(); }
+    };
+    requestAnimationFrame(pas);
+  });
+  return animV;
+}
+// un nom (plan) ou une fiche (carte) qui en chevauche un autre attend un cran de zoom
+// priorité : correspondances et terminus
+const CONNUS = ['roquefort', 'comte', 'camembert-de-normandie', 'crottin-de-chavignol', 'munster', 'reblochon', 'brie-de-meaux', 'saint-nectaire', 'livarot', 'chaource', 'beaufort', 'cantal'];
+const rang = (s) => (CONNUS.includes(s) ? 2 : 0) + (geo.correspondances.flat().includes(s) || geo.lignes.some((l) => l.stations[0] === s || l.stations.at(-1) === s) ? 1 : 0);
+function etiquettesLisibles() {
+  const petit = parseFloat(carte.getContainer().style.getPropertyValue('--k') || 1) < .9;
+  const sel = u < 1 ? (petit ? '.nm' : null) : carte.getZoom() < Z0 + .5 ? '.nm' : carte.getZoom() >= Z1 + .4 ? '.fiche' : null;
+  for (const m of Object.values(marques)) for (const e of m.getElement().querySelectorAll('.nm, .fiche')) e.style.visibility = '';
+  if (!sel) return;
+  const boite = (r, g) => ({ l: r.left - g, r: r.right + g, t: r.top - g, b: r.bottom + g });
+  const pris = Object.values(marques).filter((m) => !m.getElement().classList.contains('groupe')).map((m) => boite(m.getElement().querySelector(sel === '.nm' ? '.pt' : '.rond').getBoundingClientRect(), sel === '.nm' ? -3 : 0));
+  const ordre = Object.keys(marques).filter((s) => !marques[s].getElement().classList.contains('groupe')).sort((a, b) => rang(b) - rang(a));
+  for (const s of ordre) {
+    const e = marques[s].getElement().querySelector(sel), r = boite(e.getBoundingClientRect(), sel === '.nm' ? 0 : 2);
+    if (pris.some((q) => r.l < q.r && r.r > q.l && r.t < q.b && r.b > q.t)) e.style.visibility = 'hidden'; else pris.push(r);
+  }
+}
+carte.on('moveend', etiquettesLisibles);
+
+function fiche(s) {
+  const d = ST[s], j = affinage(s), k = correspondances(s);
+  montrerLigne(d.ligne, s);
+  if (carte.getZoom() < Z1) carte.flyTo({ center: d.reel, zoom: Z1 + 1.2, speed: 1.1 });
+  new maplibregl.Popup({ offset: 30, maxWidth: '320px' }).setLngLat(d.reel).setHTML(`<div class="pop"><img src="${picto(s)}" alt="" width="80" height="67"><div><b>${esc(d.nom)}</b><span>Ligne ${esc(N[d.ligne])} · lait de ${esc(lait(s))}</span>${j ? `<span>Affinage : ${j} jours minimum</span>` : ''}${k.length ? `<span>Correspondance : ${k.map((x) => esc(nom(x))).join(', ')}</span>` : ''}</div></div>`).addTo(carte);
+}
+
+// passage du plan schématique au plan posé sur la France (et retour), en 1,1 s
+const DUREE = matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 1100;
+let anime = null;
+function glisser(vers) {
+  if (anime) return anime;
+  const de = u, t0 = performance.now();
+  if (vers === 1) carte.fitBounds(FRANCE, { padding: 30, duration: DUREE }); else carte.fitBounds(DIA.bornes, { padding: 4, duration: DUREE });
+  gestes(false);
+  anime = new Promise((fin) => {
+    const pas = (now) => {
+      const k = DUREE ? Math.min(1, (now - t0) / DUREE) : 1;
+      u = de + (vers - de) * lisse(k);
+      for (const [id, prop] of [['voile', 'fill-opacity'], ['hexagone', 'fill-opacity'], ['hexagone-bord', 'line-opacity']]) carte.setPaintProperty(id, prop, 1 - u);
+      maj(true);
+      if (k < 1) requestAnimationFrame(pas); else { anime = null; if (vers === 1) gestes(true); etiquettesLisibles(); fin(); }
+    };
+    requestAnimationFrame(pas);
+  });
+  return anime;
+}
+const deplier = () => (u < 1 ? glisser(1) : Promise.resolve());
+// au premier clic, au premier cran de molette ou au bouton +, le plan se pose sur la France
+const cadreCarte = document.querySelector('.cadre');
+cadreCarte.addEventListener('wheel', (e) => { if (u < 1) { e.preventDefault(); if (e.deltaY < 0) deplier(); } }, { passive: false });
+cadreCarte.addEventListener('click', (e) => { if (u < 1 && !e.target.closest('.bascule, .maplibregl-ctrl-attrib, .maplibregl-ctrl-zoom-out')) { e.stopPropagation(); deplier(); } }, true);
+
+// bascule plan / France / carte et liste des lignes
+document.querySelector('.bascule').addEventListener('click', async (e) => {
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.dataset.vue !== 'carte' && v > 0) await versCarte(0);
+  if (b.dataset.vue === 'plan') { carte.once('moveend', () => glisser(0)); if (carte.getZoom() > Z0) carte.fitBounds(FRANCE, { padding: 30, duration: 700 }); else carte.fire('moveend'); return; }
+  await deplier();
+  if (b.dataset.vue === 'france') carte.fitBounds(FRANCE, { padding: 30, speed: 1.2 });
+  else versCarte(1);
+});
+document.querySelector('[data-role=lignes]').innerHTML = reseau.lignes.map((l, i) => `<li><button type="button" data-l="${l.id}"><span class="num" style="background:${C[l.id]}">${i + 1}</span><span><b>${esc(N[l.id])}</b><small>${esc(nom(l.stations[0]))} ↔ ${esc(nom(l.stations.at(-1)))}</small></span><em>${l.stations.length} st.</em></button></li>`).join('');
+document.querySelector('[data-role=lignes]').addEventListener('click', async (e) => {
+  const b = e.target.closest('button'); if (!b) return;
+  await deplier();
+  const pts = reseau.lignes.find((l) => l.id === b.dataset.l).stations.map((s) => ST[s].reel);
+  const lon = pts.map((p) => p[0]), lat = pts.map((p) => p[1]);
+  carte.fitBounds([[Math.min(...lon), Math.min(...lat)], [Math.max(...lon), Math.max(...lat)]], { padding: 90, maxZoom: Z1 + 1.5 });
+  montrerLigne(b.dataset.l);
+});
+
+// bandeau de ligne : onglets, bloc de couleur, puis les stations avec leurs dessins ; un clic mène au fromage sur la carte
+let ligneQuai = 'persillee';
+const onglets = document.querySelector('[data-role=q-onglets]');
+onglets.innerHTML = reseau.lignes.map((l) => `<button type="button" data-l="${l.id}" aria-pressed="false"><i style="background:${C[l.id]}"></i>${esc(N[l.id])}</button>`).join('');
+function montrerLigne(id, actif = null) {
+  ligneQuai = id;
+  const l = reseau.lignes.find((x) => x.id === id), i = reseau.lignes.indexOf(l);
+  const bloc = document.querySelector('[data-role=q-ligne]');
+  bloc.style.background = C[id];
+  bloc.innerHTML = `<b>LIGNE ${i + 1}</b><span>${esc(N[id])}</span><small>${l.stations.length} stations</small>`;
+  document.querySelector('[data-role=q-bandeau]').innerHTML = bandeau(id, { actif });
+  for (const b of onglets.children) b.setAttribute('aria-pressed', String(b.dataset.l === id));
+  for (const g of document.querySelectorAll('[data-role=q-bandeau] [data-slug]')) { g.setAttribute('tabindex', '0'); g.setAttribute('role', 'button'); g.setAttribute('aria-label', ST[g.dataset.slug].nom); }
+}
+onglets.addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) montrerLigne(b.dataset.l); });
+const allerA = async (s) => { await deplier(); fiche(s); };
+const quai = document.querySelector('[data-role=q-bandeau]');
+quai.addEventListener('click', (e) => { const g = e.target.closest('[data-slug]'); if (g) allerA(g.dataset.slug); });
+quai.addEventListener('keydown', (e) => { const g = e.target.closest('[data-slug]'); if (g && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); allerA(g.dataset.slug); } });
+montrerLigne(ligneQuai);
+</script>
+</body>
+</html>

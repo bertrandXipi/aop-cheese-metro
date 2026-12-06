@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Maquette 10 · Plan vivant — Le métro des fromages</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="commun.css">
+<style>
+/* Piste 10 : le plan sur fond nuit, tracé animé, défi du jour */
+:root { --nuit: #121419; --panneau: #1b1e25; --clair: #f2efe8; --gris: #8b919c; --turquoise: #7fd1d2; }
+body { background: var(--nuit); color: var(--clair); font: 16px/1.5 Overpass, "Helvetica Neue", Arial, sans-serif; }
+.page { max-width: 1320px; margin: 0 auto; padding: 1.2rem max(16px, env(safe-area-inset-left, 0px)) 3rem; display: grid; grid-template-columns: 340px 1fr; gap: 2rem; align-items: start; }
+.marque { font-weight: 800; }
+h1 { font-size: clamp(2rem, 3.6vw, 3rem); line-height: .98; letter-spacing: -.025em; margin: 1.6rem 0 .8rem; text-wrap: balance; }
+.sur { color: var(--turquoise); font-weight: 800; letter-spacing: .14em; text-transform: uppercase; font-size: .78rem; }
+.defi { background: var(--panneau); border-radius: 18px; padding: 1.1rem; display: grid; gap: .7rem; }
+.defi label { display: grid; gap: .25rem; font-weight: 800; font-size: .85rem; color: var(--gris); }
+.defi select { font: 800 1rem Overpass, sans-serif; background: var(--nuit); color: var(--clair); border: 1px solid #343944; border-radius: 12px; padding: .6rem .8rem; min-height: 46px; }
+.defi button { font: 800 1rem Overpass, sans-serif; background: var(--turquoise); color: var(--nuit); border: 0; border-radius: 999px; min-height: 48px; cursor: pointer; }
+.resultat { font-size: .92rem; color: var(--gris); }
+.resultat b { color: var(--clair); }
+.resultat ol { margin: .6rem 0 0; padding-left: 1.2rem; color: var(--clair); }
+.plan { background: var(--nuit); border-radius: 18px; cursor: pointer; }
+.plan svg { width: 100%; height: auto; display: block; }
+@media (max-width: 960px) { .page { grid-template-columns: 1fr; } .plan { order: -1; } }
+</style>
+</head>
+<body>
+<div class="page">
+ <div>
+  <div class="marque">Le métro des fromages</div>
+  <h1>Reliez deux fromages en le moins de stations possible.</h1>
+  <div class="defi">
+   <span class="sur">Défi du jour</span>
+   <label>Départ<select data-role="de"></select></label>
+   <label>Arrivée<select data-role="a"></select></label>
+   <button type="button" data-role="go">Voir le meilleur trajet</button>
+   <div class="resultat" aria-live="polite" data-role="resultat"></div>
+  </div>
+ </div>
+ <div class="plan" data-role="plan" title="Cliquer pour rejouer le tracé"></div>
+</div>
+<script type="module">
+import { ordre, nom, esc, plan, trajet, ruban } from './commun.js';
+ruban(10);
+const p = document.querySelector('[data-role=plan]');
+const r = (x) => `[data-role=plan] ${x}`;
+const sv = await plan('plan-autonome.svg', p, [
+  r('rect{fill:#121419!important}'), r('.nom{fill:#f2efe8!important;stroke:#121419!important}'), r('.repere{fill:#121419!important;stroke:#f2efe8!important}'),
+  r('.liaison{stroke:#f2efe8!important}'), r('.liaison-interieur{stroke:#121419!important}'), r('text:not(.nom){fill:#f2efe8!important}'),
+  r('.trace{stroke-dasharray:1;stroke-dashoffset:1}'), '[data-role=plan].anime .trace{animation:trace 1.4s ease-out forwards}', '@keyframes trace{to{stroke-dashoffset:0}}',
+  r('.estompe [data-role=station]:not(.sur-trajet){opacity:.25}'), r('.sur-trajet .repere{fill:#7fd1d2!important}'),
+  '@media (prefers-reduced-motion:reduce){[data-role=plan] .trace{stroke-dasharray:none}}',
+]);
+sv.querySelectorAll('.trace').forEach((t, i) => { t.setAttribute('pathLength', '1'); t.style.animationDelay = `${i * .3}s`; });
+const rejouer = () => { p.classList.remove('anime'); void p.offsetWidth; p.classList.add('anime'); };
+rejouer(); p.addEventListener('click', rejouer);
+const tri = [...ordre].sort((x, y) => nom(x).localeCompare(nom(y), 'fr')), opts = tri.map((s) => `<option value="${s}">${esc(nom(s))}</option>`).join('');
+const de = document.querySelector('[data-role=de]'), a = document.querySelector('[data-role=a]');
+de.innerHTML = opts; a.innerHTML = opts; de.value = 'roquefort'; a.value = 'beaufort';
+const calculer = () => {
+  const { chemin, changements } = trajet(de.value, a.value), sur = new Set(chemin);
+  sv.classList.add('estompe');
+  sv.querySelectorAll('[data-role=station]').forEach((g) => g.classList.toggle('sur-trajet', sur.has(g.dataset.slug)));
+  document.querySelector('[data-role=resultat]').innerHTML = `Le meilleur : <b>${chemin.length} stations, ${changements} correspondance${changements > 1 ? 's' : ''}</b><ol>${chemin.map((s) => `<li>${esc(nom(s))}</li>`).join('')}</ol>`;
+};
+document.querySelector('[data-role=go]').addEventListener('click', calculer);
+setTimeout(calculer, 2600);
+</script>
+</body>
+</html>

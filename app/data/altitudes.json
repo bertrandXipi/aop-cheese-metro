@@ -1,0 +1,336 @@
+{
+ "date": "2026-10-27",
+ "source": "EU-DEM 25 m (Copernicus) via api.opentopodata.org, échantillon d'au plus 100 points dans chaque aire INAO simplifiée",
+ "statut": "calculé par le projet, non officiel",
+ "altitudes": {
+  "abondance": {
+   "moyenne": 1322,
+   "mediane": 1215,
+   "min": 444,
+   "max": 3117,
+   "points": 100
+  },
+  "banon": {
+   "moyenne": 781,
+   "mediane": 752,
+   "min": 297,
+   "max": 1923,
+   "points": 100
+  },
+  "beaufort": {
+   "moyenne": 2024,
+   "mediane": 2078,
+   "min": 418,
+   "max": 3356,
+   "points": 100
+  },
+  "bleu-d-auvergne": {
+   "moyenne": 822,
+   "mediane": 808,
+   "min": 259,
+   "max": 1490,
+   "points": 100
+  },
+  "bleu-de-gex-haut-jura": {
+   "moyenne": 946,
+   "mediane": 937,
+   "min": 338,
+   "max": 1668,
+   "points": 100
+  },
+  "bleu-des-causses": {
+   "moyenne": 592,
+   "mediane": 567,
+   "min": 118,
+   "max": 1396,
+   "points": 100
+  },
+  "bleu-du-vercors-sassenage": {
+   "moyenne": 1132,
+   "mediane": 1148,
+   "min": 347,
+   "max": 2055,
+   "points": 100
+  },
+  "brie-de-meaux": {
+   "moyenne": 155,
+   "mediane": 141,
+   "min": 39,
+   "max": 361,
+   "points": 100
+  },
+  "brie-de-melun": {
+   "moyenne": 118,
+   "mediane": 115,
+   "min": 41,
+   "max": 219,
+   "points": 100
+  },
+  "brocciu": {
+   "moyenne": 562,
+   "mediane": 449,
+   "min": 2,
+   "max": 2163,
+   "points": 98
+  },
+  "brousse-du-rove": {
+   "moyenne": 261,
+   "mediane": 222,
+   "min": 0,
+   "max": 835,
+   "points": 100
+  },
+  "camembert-de-normandie": {
+   "moyenne": 138,
+   "mediane": 144,
+   "min": 0,
+   "max": 345,
+   "points": 100
+  },
+  "cantal": {
+   "moyenne": 854,
+   "mediane": 861,
+   "min": 262,
+   "max": 1430,
+   "points": 100
+  },
+  "chabichou-du-poitou": {
+   "moyenne": 121,
+   "mediane": 127,
+   "min": 35,
+   "max": 215,
+   "points": 100
+  },
+  "chaource": {
+   "moyenne": 192,
+   "mediane": 180,
+   "min": 73,
+   "max": 333,
+   "points": 100
+  },
+  "charolais": {
+   "moyenne": 355,
+   "mediane": 321,
+   "min": 229,
+   "max": 816,
+   "points": 100
+  },
+  "chevrotin": {
+   "moyenne": 1437,
+   "mediane": 1406,
+   "min": 482,
+   "max": 3409,
+   "points": 100
+  },
+  "comte": {
+   "moyenne": 597,
+   "mediane": 546,
+   "min": 193,
+   "max": 1369,
+   "points": 100
+  },
+  "crottin-de-chavignol": {
+   "moyenne": 191,
+   "mediane": 182,
+   "min": 122,
+   "max": 355,
+   "points": 100
+  },
+  "epoisses": {
+   "moyenne": 382,
+   "mediane": 373,
+   "min": 210,
+   "max": 607,
+   "points": 100
+  },
+  "fourme-d-ambert": {
+   "moyenne": 864,
+   "mediane": 841,
+   "min": 336,
+   "max": 1587,
+   "points": 100
+  },
+  "fourme-de-montbrison": {
+   "moyenne": 965,
+   "mediane": 932,
+   "min": 490,
+   "max": 1455,
+   "points": 100
+  },
+  "laguiole": {
+   "moyenne": 932,
+   "mediane": 972,
+   "min": 331,
+   "max": 1454,
+   "points": 100
+  },
+  "langres": {
+   "moyenne": 357,
+   "mediane": 349,
+   "min": 205,
+   "max": 478,
+   "points": 100
+  },
+  "livarot": {
+   "moyenne": 119,
+   "mediane": 121,
+   "min": 2,
+   "max": 318,
+   "points": 99
+  },
+  "maconnais": {
+   "moyenne": 297,
+   "mediane": 257,
+   "min": 165,
+   "max": 686,
+   "points": 100
+  },
+  "maroilles": {
+   "moyenne": 187,
+   "mediane": 191,
+   "min": 97,
+   "max": 274,
+   "points": 100
+  },
+  "mont-d-or": {
+   "moyenne": 921,
+   "mediane": 884,
+   "min": 644,
+   "max": 1282,
+   "points": 100
+  },
+  "morbier": {
+   "moyenne": 592,
+   "mediane": 550,
+   "min": 185,
+   "max": 1229,
+   "points": 100
+  },
+  "mothais-sur-feuille": {
+   "moyenne": 106,
+   "mediane": 124,
+   "min": 3,
+   "max": 207,
+   "points": 100
+  },
+  "munster": {
+   "moyenne": 406,
+   "mediane": 370,
+   "min": 174,
+   "max": 869,
+   "points": 100
+  },
+  "neufchatel": {
+   "moyenne": 165,
+   "mediane": 167,
+   "min": 42,
+   "max": 239,
+   "points": 100
+  },
+  "ossau-iraty": {
+   "moyenne": 487,
+   "mediane": 279,
+   "min": -1,
+   "max": 2084,
+   "points": 100
+  },
+  "pelardon": {
+   "moyenne": 456,
+   "mediane": 356,
+   "min": 82,
+   "max": 1664,
+   "points": 100
+  },
+  "picodon": {
+   "moyenne": 602,
+   "mediane": 500,
+   "min": 67,
+   "max": 1583,
+   "points": 100
+  },
+  "pont-l-eveque": {
+   "moyenne": 127,
+   "mediane": 121,
+   "min": 2,
+   "max": 342,
+   "points": 100
+  },
+  "pouligny-saint-pierre": {
+   "moyenne": 110,
+   "mediane": 111,
+   "min": 73,
+   "max": 149,
+   "points": 100
+  },
+  "reblochon": {
+   "moyenne": 1283,
+   "mediane": 1238,
+   "min": 444,
+   "max": 3556,
+   "points": 100
+  },
+  "rigotte-de-condrieu": {
+   "moyenne": 658,
+   "mediane": 623,
+   "min": 168,
+   "max": 1366,
+   "points": 100
+  },
+  "rocamadour": {
+   "moyenne": 278,
+   "mediane": 285,
+   "min": 100,
+   "max": 400,
+   "points": 100
+  },
+  "roquefort": {
+   "moyenne": 620,
+   "mediane": 633,
+   "min": 122,
+   "max": 1173,
+   "points": 100
+  },
+  "saint-nectaire": {
+   "moyenne": 758,
+   "mediane": 751,
+   "min": 292,
+   "max": 1317,
+   "points": 100
+  },
+  "sainte-maure-de-touraine": {
+   "moyenne": 104,
+   "mediane": 108,
+   "min": 26,
+   "max": 177,
+   "points": 100
+  },
+  "salers": {
+   "moyenne": 950,
+   "mediane": 984,
+   "min": 471,
+   "max": 1426,
+   "points": 100
+  },
+  "selles-sur-cher": {
+   "moyenne": 120,
+   "mediane": 117,
+   "min": 61,
+   "max": 193,
+   "points": 100
+  },
+  "tome-des-bauges": {
+   "moyenne": 1068,
+   "mediane": 1073,
+   "min": 326,
+   "max": 1882,
+   "points": 100
+  },
+  "valencay": {
+   "moyenne": 150,
+   "mediane": 148,
+   "min": 86,
+   "max": 255,
+   "points": 100
+  }
+ }
+}

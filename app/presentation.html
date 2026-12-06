@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Le métro des fromages AOP — présentation</title>
+<meta name="description" content="47 fromages AOP, 7 lignes, 13 correspondances : la France fromagère dessinée comme un plan de métro, où les fromages proches par le goût se croisent.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Le métro des fromages AOP">
+<meta property="og:description" content="47 fromages AOP, 7 lignes, 13 correspondances : la France fromagère en plan de métro.">
+<meta property="og:image" content="../kit-partage/plan-1200x627.png">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="preload" href="polices/overpass-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/app.css">
+<style>
+ .pres { max-width: 1120px; margin: 0 auto; padding: 0 1rem 3rem; }
+ .une { display: grid; grid-template-columns: 1fr 1.15fr; gap: 2.5rem; align-items: center; padding: 3rem 0 2.5rem; }
+ .une h1 { font-family: Overpass, system-ui, sans-serif; font-weight: 800; font-size: clamp(2.2rem, 5vw, 3.6rem); line-height: 1; letter-spacing: -.02em; margin: 0 0 1rem; }
+ .une p { font-size: 1.15rem; color: var(--encre-douce); margin: 0 0 1.5rem; max-width: 34ch; }
+ .chiffres { display: flex; gap: 1.6rem; margin: 0 0 1.8rem; padding: 0; list-style: none; }
+ .chiffres strong { display: block; font-family: Overpass, system-ui, sans-serif; font-weight: 800; font-size: 2.1rem; line-height: 1; }
+ .chiffres span { font-size: .9rem; color: var(--encre-douce); }
+ .cta { display: inline-flex; align-items: center; min-height: 48px; padding: .7rem 1.4rem; border-radius: 999px; background: var(--encre); color: var(--papier); font-weight: 700; text-decoration: none; }
+ .cta + .cta { margin-left: .5rem; background: transparent; color: var(--encre); border: 1px solid var(--trait); }
+ .apercu { display: block; background: var(--surface); border: 1px solid var(--trait); border-radius: 18px; padding: 1rem; }
+ .apercu img { width: 100%; height: auto; display: block; }
+ .lignes-pres { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: .6rem 1.5rem; }
+ .lignes-pres li { display: flex; gap: .7rem; align-items: baseline; }
+ .lignes-pres .pastille { width: 2rem; height: .55rem; border-radius: 999px; transform: translateY(-.1rem); }
+ section.bloc { padding: 2rem 0; border-top: 1px solid var(--trait); }
+ section.bloc h2 { font-family: Overpass, system-ui, sans-serif; font-weight: 800; font-size: 1.6rem; margin: 0 0 1rem; letter-spacing: -.01em; }
+ .trois { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+ .trois h3 { margin: 0 0 .4rem; font-size: 1.05rem; }
+ .trois p { margin: 0; color: var(--encre-douce); }
+ .num { display: inline-grid; place-items: center; width: 1.8rem; height: 1.8rem; border-radius: 50%; background: var(--encre); color: var(--papier); font-weight: 700; font-size: .9rem; margin-bottom: .6rem; }
+ .exemple { background: var(--surface); border: 1px solid var(--trait); border-radius: 14px; padding: 1.1rem 1.2rem; margin-top: 1.2rem; }
+ .exemple p { margin: .3rem 0 0; color: var(--encre-douce); }
+ @media (max-width: 820px) { .une, .trois { grid-template-columns: 1fr; } .une { padding-top: 1.5rem; gap: 1.5rem; } }
+</style>
+</head>
+<body>
+<main class="pres">
+ <section class="une">
+  <div>
+   <h1>Le métro des fromages</h1>
+   <p>La France des 47 fromages AOP dessinée comme un plan de métro. Chaque famille est une ligne ; les fromages qui se ressemblent en bouche se croisent en correspondance.</p>
+   <ul class="chiffres"><li><strong>47</strong><span>stations AOP</span></li><li><strong>7</strong><span>lignes</span></li><li><strong>13</strong><span>correspondances</span></li></ul>
+   <a class="cta" href="index.html?vue=plan">Ouvrir le plan</a><a class="cta" href="index.html?vue=plan&amp;aop=roquefort">Partir du Roquefort</a>
+  </div>
+  <a class="apercu" href="index.html?vue=plan"><img src="plan/plan-autonome.svg" width="1063" height="850" alt="Plan de métro des 47 fromages AOP : sept lignes colorées, chèvre, pressée non cuite, persillée, croûte lavée, croûte fleurie, pressée cuite et frais."></a>
+ </section>
+
+ <section class="bloc">
+  <h2>Sept lignes, une par famille</h2>
+  <ul class="lignes-pres">
+   <li data-ligne="chevre"><span class="pastille"></span><span><strong>Chèvre</strong> — 15 stations, du Crottin de Chavignol au Banon</span></li>
+   <li data-ligne="pressee-non-cuite"><span class="pastille"></span><span><strong>Pressée non cuite</strong> — 8 stations, Cantal, Reblochon, Morbier…</span></li>
+   <li data-ligne="persillee"><span class="pastille"></span><span><strong>Persillée</strong> — 7 stations, du Roquefort aux Fourmes</span></li>
+   <li data-ligne="croute-lavee"><span class="pastille"></span><span><strong>Croûte lavée</strong> — 7 stations, Munster, Maroilles, Époisses…</span></li>
+   <li data-ligne="croute-fleurie"><span class="pastille"></span><span><strong>Croûte fleurie</strong> — 5 stations, Camembert, Bries, Chaource</span></li>
+   <li data-ligne="pressee-cuite"><span class="pastille"></span><span><strong>Pressée cuite</strong> — 3 stations, Comté, Beaufort, Abondance</span></li>
+   <li data-ligne="frais"><span class="pastille"></span><span><strong>Frais</strong> — 2 stations, Brocciu et Brousse du Rove</span></li>
+  </ul>
+ </section>
+
+ <section class="bloc">
+  <h2>Comment le plan est construit</h2>
+  <div class="trois">
+   <div><span class="num">1</span><h3>Des données sourcées</h3><p>Lait, région, affinage et saison viennent des cahiers des charges et des données ouvertes de l'INAO. Le goût et les accords sont des interprétations, et la fiche le dit.</p></div>
+   <div><span class="num">2</span><h3>Une distance de goût</h3><p>Cinq axes (fermeté, lactique, fruité-noisette, affiné-animal, piquant-salé), les accords et le lait donnent une proximité entre chaque paire de fromages : 1 081 paires calculées.</p></div>
+   <div><span class="num">3</span><h3>Un moteur de plan</h3><p>L'ordre des stations suit le chemin le plus doux d'un fromage à l'autre ; les correspondances relient les plus proches voisins de lignes différentes. Le tracé, à 45 et 90 degrés, est calculé, pas dessiné à la main.</p></div>
+  </div>
+  <div class="exemple"><strong>Exemple : du Roquefort au Beaufort</strong><p>Toute la ligne persillée jusqu'au Bleu de Gex, correspondance au Morbier, puis l'Abondance et le Comté : dix stations, deux correspondances, chacune expliquée par ce que les deux fromages partagent.</p></div>
+ </section>
+
+ <section class="bloc">
+  <h2>Dans le plan</h2>
+  <div class="trois">
+   <div><h3>Une fiche par fromage</h3><p>Lait, régions, affinage, profil de goût, meilleure saison, accords, producteurs recensés et sources.</p></div>
+   <div><h3>D'un fromage à l'autre</h3><p>Choisissez un départ et une arrivée : le trajet passe par les familles et les correspondances.</p></div>
+   <div><h3>La vraie carte</h3><p>Un bouton bascule vers la carte de France des aires d'appellation, sans perdre le fromage choisi.</p></div>
+  </div>
+ </section>
+</main>
+<footer class="pied">
+ <p>Données : INAO (Licence Ouverte 2.0), Etalab / © contributeurs OpenStreetMap (ODbL). Police Overpass (SIL OFL 1.1). Profils de goût et accords : interprétations du projet. Pilote, non publié.</p>
+</footer>
+</body>
+</html>

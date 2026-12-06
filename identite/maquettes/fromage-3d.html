@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Le fromage en 3D — Le métro des fromages</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="commun.css">
+<script type="importmap">{ "imports": { "three": "https://unpkg.com/three@0.160.0/build/three.module.js", "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/" } }</script>
+<style>
+/* Quatre pistes pour le premier niveau en 3D de la maquette 1 */
+:root { --fond: #f6f4ef; --encre: #15171a; --douce: #5d6066; --trait: #d9d6cf; }
+body { background: var(--fond); color: var(--encre); font: 16px/1.5 Overpass, "Helvetica Neue", Arial, sans-serif; }
+.page { max-width: 1320px; margin: 0 auto; padding: 1.6rem max(16px, env(safe-area-inset-left, 0px)) 3rem; }
+h1 { font-size: clamp(2rem, 4.5vw, 3.2rem); line-height: 1; letter-spacing: -.025em; margin: .4rem 0 .6rem; }
+.chapeau { color: var(--douce); max-width: 70ch; margin: 0 0 1.4rem; }
+.chapeau a { color: var(--encre); font-weight: 800; }
+.sur { font-weight: 800; font-size: .75rem; letter-spacing: .14em; text-transform: uppercase; color: var(--douce); }
+.grille { display: grid; grid-template-columns: 1fr 1fr; gap: 1.6rem; }
+.prop h2 { font-size: 1.35rem; margin: 0; letter-spacing: -.01em; display: flex; gap: .6rem; align-items: baseline; }
+.prop h2 span { font-size: .8rem; color: var(--douce); }
+.prop p { margin: .2rem 0 .7rem; color: var(--douce); font-size: .93rem; }
+.vue { position: relative; aspect-ratio: 4 / 3; border-radius: 16px; overflow: hidden; border: 1px solid var(--trait); background: radial-gradient(ellipse at 50% 40%, #fffaf0, #ece2cc 80%); }
+.vue canvas { display: block; }
+.noms3d { position: absolute; inset: 0; cursor: grab; }
+.nom3d { background: #fff; border-radius: 7px; padding: .2rem .45rem; box-shadow: 0 3px 10px rgba(40, 30, 10, .18); font: 800 .72rem/1.15 Overpass, sans-serif; color: var(--encre); white-space: nowrap; pointer-events: none; transform: translateY(-12px); }
+.nom3d small { display: block; font-weight: 600; color: var(--douce); font-size: .66rem; }
+.jaime { margin-top: .7rem; font: 600 .88rem Overpass, sans-serif; background: #fff; border: 1px solid var(--trait); border-radius: 999px; padding: .45rem .95rem; cursor: pointer; color: var(--encre); }
+.jaime[aria-pressed=true] { background: var(--encre); color: #fff; border-color: var(--encre); }
+@media (max-width: 900px) { .grille { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="page">
+ <div class="sur">Maquette 1 · premier niveau</div>
+ <h1>Le métro des fromages, en fromage</h1>
+ <p class="chapeau">Quatre façons de faire un vrai fromage en 3D avec les lignes de métro bien visibles. La hauteur vient de l'altitude : moyenne de chaque aire AOP, ou vrai relief de la France (EU-DEM). Chaque vue tourne doucement ; on la fait pivoter à la souris ou au doigt. <a href="01-ligne-directe.html">Retour à la maquette 1</a></p>
+ <div class="grille">
+  <section class="prop"><h2><span>1</span>La meule gravée</h2><p>Une vraie meule, une part coupée. Le plan est imprimé sur la croûte du dessus ; une épingle par fromage monte à l'altitude de son aire.</p><div class="vue" data-vue="meule"></div><button type="button" class="jaime" aria-pressed="false">J'aime</button></section>
+  <section class="prop"><h2><span>2</span>Le bleu</h2><p>Un bloc translucide en forme de France, persillé. Les lignes passent dans la pâte comme des veines, chaque station à l'altitude de son aire.</p><div class="vue" data-vue="bleu"></div><button type="button" class="jaime" aria-pressed="false">J'aime</button></section>
+  <section class="prop"><h2><span>3</span>Le Morbier en strates</h2><p>La France en gradins de pâte, une raie de cendre entre chaque tranche d'altitude. Les lignes montent et descendent de gradin en gradin.</p><div class="vue" data-vue="strates"></div><button type="button" class="jaime" aria-pressed="false">J'aime</button></section>
+  <section class="prop"><h2><span>4</span>La croûte en relief</h2><p>Le dessus du fromage, c'est le vrai relief : Alpes, Massif central, Pyrénées. Les lignes courent sur la croûte, de vallée en sommet.</p><div class="vue" data-vue="croute"></div><button type="button" class="jaime" aria-pressed="false">J'aime</button></section>
+ </div>
+</div>
+<script type="module">
+import { ruban } from './commun.js';
+import * as V from './fromage3d.js';
+ruban(1);
+for (const el of document.querySelectorAll('[data-vue]')) V[el.dataset.vue](el);
+for (const b of document.querySelectorAll('.jaime')) b.addEventListener('click', () => b.setAttribute('aria-pressed', String(b.getAttribute('aria-pressed') !== 'true')));
+</script>
+</body>
+</html>

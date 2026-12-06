@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Maquette 9 · Affiche de voyage — Le métro des fromages</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="commun.css">
+<style>
+/* Piste 9 : le hall de gare, une affiche par ligne en aplats */
+:root { --mur: #ece3d1; --encre: #1d1a16; --douce: #5f564a; }
+body { background: var(--mur); color: var(--encre); font: 16px/1.5 Overpass, "Helvetica Neue", Arial, sans-serif; }
+.page { max-width: 1280px; margin: 0 auto; padding: 1.2rem max(16px, env(safe-area-inset-left, 0px)) 3rem; }
+.tete { display: flex; justify-content: space-between; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; font-size: .8rem; border-bottom: 2px solid var(--encre); padding-bottom: .8rem; }
+.une { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; padding-block: 2rem; }
+.une .grande svg { width: min(440px, 100%); display: block; margin-inline: auto; box-shadow: 0 24px 40px -18px rgba(40, 25, 10, .55); }
+h1 { font-size: clamp(2.6rem, 6vw, 5rem); line-height: .9; letter-spacing: -.035em; margin: 0 0 1rem; font-weight: 800; }
+.une p { color: var(--douce); font-size: 1.08rem; max-width: 40ch; }
+.depart { margin-top: 1.4rem; border-top: 1px solid #cfc3ab; }
+.depart div { display: grid; grid-template-columns: 1fr auto; gap: 1rem; padding: .55rem 0; border-bottom: 1px solid #cfc3ab; font-weight: 600; }
+.depart div b { font-weight: 800; }
+.mur { display: grid; grid-template-columns: repeat(7, 1fr); gap: 1rem; }
+.mur button { all: unset; cursor: pointer; transition: transform .2s; }
+.mur button svg { width: 100%; display: block; box-shadow: 0 8px 16px -8px rgba(40, 25, 10, .5); }
+.mur button[aria-pressed=true] { transform: translateY(-8px); }
+.mur button[aria-pressed=true] svg { outline: 3px solid var(--encre); outline-offset: 4px; }
+.mur button:focus-visible { outline: 3px solid #0b57d0; }
+@media (max-width: 900px) { .une { grid-template-columns: 1fr; } .mur { grid-template-columns: repeat(4, 1fr); } }
+</style>
+</head>
+<body>
+<div class="page">
+ <header class="tete"><span>Le métro des fromages</span><span>7 lignes · 47 stations</span></header>
+ <section class="une">
+  <div class="grande" data-role="grande"></div>
+  <div>
+   <h1 data-role="titre">Prenez la ligne des alpages.</h1>
+   <p data-role="texte"></p>
+   <div class="depart" data-role="depart"></div>
+  </div>
+ </section>
+ <div class="mur" data-role="mur"></div>
+</div>
+<script type="module">
+import { reseau, N, nom, lait, affinage, esc, affiche, titreAffiche, ruban } from './commun.js';
+ruban(9);
+const mur = document.querySelector('[data-role=mur]');
+mur.innerHTML = reseau.lignes.map((l) => `<button type="button" data-l="${l.id}" aria-label="Ligne ${esc(N[l.id])}">${affiche(l.id)}</button>`).join('');
+const montrer = (id) => {
+  const l = reseau.lignes.find((x) => x.id === id);
+  document.querySelector('[data-role=grande]').innerHTML = affiche(id);
+  document.querySelector('[data-role=titre]').textContent = `Prenez la ligne des ${titreAffiche(id).toLowerCase()}.`;
+  document.querySelector('[data-role=texte]').textContent = `Ligne ${N[id]} : ${l.stations.length} station${l.stations.length > 1 ? 's' : ''}, de ${nom(l.stations[0])} à ${nom(l.stations.at(-1))}.`;
+  document.querySelector('[data-role=depart]').innerHTML = l.stations.slice(0, 5).map((s) => `<div><b>${esc(nom(s))}</b><span>${esc(lait(s))}${affinage(s) ? ` · ${affinage(s)} j` : ''}</span></div>`).join('');
+  for (const b of mur.children) b.setAttribute('aria-pressed', String(b.dataset.l === id));
+};
+mur.addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) montrer(b.dataset.l); });
+montrer('pressee-cuite');
+</script>
+</body>
+</html>

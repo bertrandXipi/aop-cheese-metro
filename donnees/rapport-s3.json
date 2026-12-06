@@ -1,0 +1,386 @@
+{
+ "sprint": "S3-donnees",
+ "auteur": "generator S3",
+ "date": "2026-10-27",
+ "statut_propose": "done-pending-eval",
+ "fichiers_produits": [
+  "donnees/aop.json",
+  "donnees/lignes.json",
+  "donnees/sources.json",
+  "donnees/producteurs/<slug>.json (44)",
+  "donnees/taux-sources.json",
+  "donnees/origine.json",
+  "donnees/sources-copiees/ (aop-inao.json, zones-aop.geojson, sans-source.json, ref-siqo-fromages-aop.csv, communes-aires-fromages-aop.csv, producteurs-extrait.json, geo/, cdc/<slug>.txt + index.json, fiches-inao/<slug>.txt, journal-requetes.json)",
+  "donnees/saisie/cdc-extraits.json",
+  "donnees/saisie/interpretations.json",
+  "donnees/.gitignore (.cache/)",
+  "scripts/donnees/{copier_sources.py,collecter.py,construire.py,verifier.py,prenoms.txt,README.md}"
+ ],
+ "commandes": {
+  "regenerer": "python3 scripts/donnees/construire.py",
+  "auto_controle": "python3 scripts/donnees/verifier.py (contrat, données personnelles, empreintes sources, 2 constructions -> mêmes empreintes)",
+  "amont": [
+   "python3 scripts/donnees/copier_sources.py",
+   "python3 scripts/donnees/collecter.py"
+  ]
+ },
+ "comptage": {
+  "aop": 47,
+  "par_ligne": {
+   "chevre": 15,
+   "pressee-non-cuite": 8,
+   "persillee": 7,
+   "croute-lavee": 7,
+   "croute-fleurie": 5,
+   "pressee-cuite": 3,
+   "frais": 2
+  },
+  "frais": [
+   "brocciu",
+   "brousse-du-rove"
+  ],
+  "lait_multiple": [
+   "brocciu"
+  ],
+  "multi_regions": 23
+ },
+ "taux_sources": {
+  "nom": {
+   "sourcé": {
+    "nombre": 47,
+    "pourcentage": 100.0
+   },
+   "interprété": {
+    "nombre": 0,
+    "pourcentage": 0.0
+   },
+   "non_vérifié": {
+    "nombre": 0,
+    "pourcentage": 0.0
+   }
+  },
+  "ligne": {
+   "sourcé": {
+    "nombre": 47,
+    "pourcentage": 100.0
+   },
+   "interprété": {
+    "nombre": 0,
+    "pourcentage": 0.0
+   },
+   "non_vérifié": {
+    "nombre": 0,
+    "pourcentage": 0.0
+   }
+  },
+  "regions": {
+   "sourcé": {
+    "nombre": 47,
+    "pourcentage": 100.0
+   },
+   "interprété": {
+    "nombre": 0,
+    "pourcentage": 0.0
+   },
+   "non_vérifié": {
+    "nombre": 0,
+    "pourcentage": 0.0
+   }
+  },
+  "lait": {
+   "sourcé": {
+    "nombre": 47,
+    "pourcentage": 100.0
+   },
+   "interprété": {
+    "nombre": 0,
+    "pourcentage": 0.0
+   },
+   "non_vérifié": {
+    "nombre": 0,
+    "pourcentage": 0.0
+   }
+  },
+  "affinage": {
+   "sourcé": {
+    "nombre": 44,
+    "pourcentage": 93.6
+   },
+   "interprété": {
+    "nombre": 0,
+    "pourcentage": 0.0
+   },
+   "non_vérifié": {
+    "nombre": 3,
+    "pourcentage": 6.4
+   }
+  },
+  "saison_reglementaire": {
+   "sourcé": {
+    "nombre": 43,
+    "pourcentage": 91.5
+   },
+   "interprété": {
+    "nombre": 0,
+    "pourcentage": 0.0
+   },
+   "non_vérifié": {
+    "nombre": 4,
+    "pourcentage": 8.5
+   }
+  },
+  "saison_conseillee": {
+   "sourcé": {
+    "nombre": 0,
+    "pourcentage": 0.0
+   },
+   "interprété": {
+    "nombre": 47,
+    "pourcentage": 100.0
+   },
+   "non_vérifié": {
+    "nombre": 0,
+    "pourcentage": 0.0
+   }
+  },
+  "profil_gout": {
+   "sourcé": {
+    "nombre": 0,
+    "pourcentage": 0.0
+   },
+   "interprété": {
+    "nombre": 47,
+    "pourcentage": 100.0
+   },
+   "non_vérifié": {
+    "nombre": 0,
+    "pourcentage": 0.0
+   }
+  },
+  "accords": {
+   "sourcé": {
+    "nombre": 0,
+    "pourcentage": 0.0
+   },
+   "interprété": {
+    "nombre": 47,
+    "pourcentage": 100.0
+   },
+   "non_vérifié": {
+    "nombre": 0,
+    "pourcentage": 0.0
+   }
+  },
+  "producteurs": {
+   "sourcé": {
+    "nombre": 44,
+    "pourcentage": 93.6
+   },
+   "interprété": {
+    "nombre": 0,
+    "pourcentage": 0.0
+   },
+   "non_vérifié": {
+    "nombre": 3,
+    "pourcentage": 6.4
+   }
+  },
+  "id_denomination": {
+   "sourcé": {
+    "nombre": 47,
+    "pourcentage": 100.0
+   },
+   "interprété": {
+    "nombre": 0,
+    "pourcentage": 0.0
+   },
+   "non_vérifié": {
+    "nombre": 0,
+    "pourcentage": 0.0
+   }
+  },
+  "coordonnees": {
+   "sourcé": {
+    "nombre": 47,
+    "pourcentage": 100.0
+   },
+   "interprété": {
+    "nombre": 0,
+    "pourcentage": 0.0
+   },
+   "non_vérifié": {
+    "nombre": 0,
+    "pourcentage": 0.0
+   }
+  }
+ },
+ "valeurs_non_verifiees": [
+  {
+   "slug": "brousse-du-rove",
+   "champ": "producteurs",
+   "raison": "Aucun site de syndicat trouvé. Fiche Slow Food (sentinelle) en PDF image, sans texte ; page Slow Food Provence en 503. Pas de liste nominative publique."
+  },
+  {
+   "slug": "charolais",
+   "champ": "producteurs",
+   "raison": "Aucun site de syndicat en ligne (domaines fromage-charolais.com/.fr, aop-charolais.fr… absents ou vides, archive 2011 sans liste). Le CNAOL (fromages-aop.com) ne donne que des chiffres : 14 producteurs fermiers, 2 ateliers de fabrication, 1 affineur (2020), sans les nommer. Wikipédia : « production essentiellement fermière », sans liste."
+  },
+  {
+   "slug": "epoisses",
+   "champ": "affinage",
+   "raison": "durée minimale non relevée : la fiche INAO ne la donne pas et le cahier des charges n'est lié que vers Légifrance (JORFTEXT000022825025), protégé par un défi anti-robot Cloudflare et inaccessible à un script le 2026-10-26"
+  },
+  {
+   "slug": "epoisses",
+   "champ": "saison_reglementaire",
+   "raison": "cahier des charges non lu (lien Légifrance JORFTEXT000022825025 inaccessible à un script le 2026-10-26, défi Cloudflare) : présence ou absence de période réglementaire non établie"
+  },
+  {
+   "slug": "langres",
+   "champ": "affinage",
+   "raison": "durée minimale non relevée : la fiche INAO ne la donne pas ; le seul document BO agri lié est une modification temporaire (2015) et le cahier des charges est lié vers Légifrance (décret n° 2009-48), protégé par un défi anti-robot Cloudflare et inaccessible à un script le 2026-10-26"
+  },
+  {
+   "slug": "langres",
+   "champ": "saison_reglementaire",
+   "raison": "cahier des charges non lu (Légifrance inaccessible à un script le 2026-10-26, défi Cloudflare)"
+  },
+  {
+   "slug": "maconnais",
+   "champ": "affinage",
+   "raison": "durée minimale non relevée : la fiche INAO ne la donne pas et le cahier des charges n'est lié que vers Légifrance, protégé par un défi anti-robot Cloudflare et inaccessible à un script le 2026-10-26"
+  },
+  {
+   "slug": "maconnais",
+   "champ": "saison_reglementaire",
+   "raison": "cahier des charges non lu (Légifrance inaccessible à un script le 2026-10-26, défi Cloudflare)"
+  },
+  {
+   "slug": "maconnais",
+   "champ": "producteurs",
+   "raison": "Aucun site de syndicat trouvé. Le CNAOL ne donne que des chiffres : 2 producteurs fermiers, 2 ateliers de fabrication (2020). Article Wikipédia sans liste."
+  },
+  {
+   "slug": "pelardon",
+   "champ": "saison_reglementaire",
+   "raison": "cahier des charges non lu : lien Légifrance (décret n° 2011-1605) inaccessible à un script (défi Cloudflare) et paquet agriculture.gouv.fr/telecharger/69879 en HTTP 404 le 2026-10-26"
+  }
+ ],
+ "cahiers_des_charges": {
+  "lus": 43,
+  "non_lus": {
+   "epoisses": "aucun téléchargement BO agri dans la section « Cahier des charges » de la fiche INAO ; le lien mène à Légifrance, protégé par un défi anti-robot (Cloudflare) et donc inaccessible à un script",
+   "langres": "aucun téléchargement BO agri dans la section « Cahier des charges » de la fiche INAO ; le lien mène à Légifrance, protégé par un défi anti-robot (Cloudflare) et donc inaccessible à un script",
+   "maconnais": "aucun téléchargement BO agri dans la section « Cahier des charges » de la fiche INAO ; le lien mène à Légifrance, protégé par un défi anti-robot (Cloudflare) et donc inaccessible à un script",
+   "pelardon": "téléchargement du cahier des charges en échec ou fichier non PDF (tous les liens BO agri essayés)"
+  },
+  "lait_source_fiche_inao": [
+   "epoisses",
+   "langres",
+   "maconnais",
+   "pelardon"
+  ]
+ },
+ "producteurs": {
+  "aop_avec_liste": 44,
+  "total": 1461,
+  "noms_masques": 274,
+  "partielles": [
+   "banon",
+   "bleu-des-causses",
+   "bleu-du-vercors-sassenage",
+   "brocciu",
+   "epoisses"
+  ],
+  "aucune_liste_publique": [
+   "brousse-du-rove",
+   "charolais",
+   "maconnais"
+  ],
+  "champs_exposes": [
+   "id",
+   "nom_structure",
+   "nom_masque",
+   "type",
+   "commune",
+   "code_postal",
+   "lat",
+   "lon",
+   "precision",
+   "site"
+  ]
+ },
+ "reseau": {
+  "requetes": 145,
+  "par_hote": {
+   "geo.api.gouv.fr": 3,
+   "www.inao.gouv.fr": 91,
+   "info.agriculture.gouv.fr": 47,
+   "agriculture.gouv.fr": 4
+  },
+  "par_statut_http": {
+   "200": 111,
+   "404": 17,
+   "403": 17
+  },
+  "politesse": "une requête à la fois, 6 s entre deux, robots.txt lu par hôte (www.inao.gouv.fr : chemins /produit/ et /rechercher-un-produit autorisés pour User-agent *), agent identifié, cache local donnees/.cache/ (non versionné)",
+  "liste": "donnees/sources.json (entrées nature = page consultée) et donnees/sources-copiees/journal-requetes.json",
+  "dates": [
+   "2026-10-26",
+   "2026-10-27"
+  ]
+ },
+ "journal": [
+  {
+   "date": "2026-10-26",
+   "evt": "generator S3 : copie lecture seule de carte-aop-fromages (3 copies intégrales, 3 extraits ; producteurs sans téléphone, courriel, adresse ; noms de personnes masqués), empreintes dans donnees/origine.json"
+  },
+  {
+   "date": "2026-10-26",
+   "evt": "collecte réseau : geo.api.gouv.fr (COG), 47 fiches produit INAO, cahiers des charges BO agri (PDF via pdftotext, 1 docx) ; 43 lus, 4 non lus (Légifrance protégé par Cloudflare, paquet agriculture.gouv.fr en 404)"
+  },
+  {
+   "date": "2026-10-26",
+   "evt": "saisie des faits du cahier des charges avec citation exacte (cdc-extraits.json, vérifiée à chaque construction) et des avis de goût/accords/saison (interpretations.json)"
+  },
+  {
+   "date": "2026-10-27",
+   "evt": "reprise après coupure : citations CDC ou fiche INAO, annexes nominatives (périodes transitoires) retirées des textes de CDC, courriels/téléphones masqués, communes polluées nettoyées ; construction et auto-contrôle OK, 2 constructions identiques"
+  }
+ ],
+ "findings": [
+  {
+   "constat": "Légifrance (www.legifrance.gouv.fr) et EUR-Lex répondent par un défi anti-robot (Cloudflare / WAF) : cahiers des charges d'Époisses, Langres, Mâconnais et Pélardon non lisibles par script. Lait sourcé sur la fiche produit INAO ; affinage (Époisses, Langres, Mâconnais) et saison réglementaire (les 4) en « non vérifié ». Pélardon : affinage 11 j sourcé sur la fiche INAO.",
+   "suite": "lecture manuelle par Bertrand ou l'evaluator dans un navigateur, puis saisie dans donnees/saisie/cdc-extraits.json"
+  },
+  {
+   "constat": "Le lait n'est pas un champ du référentiel INAO (seule la catégorie « Chèvre » le dit) : il est sourcé ici par citation du cahier des charges (43) ou de la fiche produit INAO (4), pas par le référentiel.",
+   "suite": "G2 : la source du lait est cdc-<slug> ou fiche-inao-<slug>, pas inao-referentiel-siqo"
+  },
+  {
+   "constat": "Durées d'affinage : quand le CDC distingue des formats, duree_min_jours = plus petit format (texte complet dans affinage.texte) ; mois convertis à 30 j (Beaufort 150, Comté 120 j direct, Laguiole 120, Salers 90) ; Brocciu et Brousse du Rove = null (frais).",
+   "suite": "S4/S8 : lire affinage.texte pour l'affichage"
+  },
+  {
+   "constat": "Saisons réglementaires propres à une mention (Beaufort « Été/Chalet d'alpage », Laguiole « buron ») portées en objet « estive » avec une clé supplémentaire « portee » ; vraies saisons d'appellation : Mont d'Or (fabrication 15/08–15/03, vente 10/09–10/05), Salers (fabrication 15/04–15/11), Ossau-Iraty (pas de fabrication en sept.–oct.), Brousse du Rove (pas de fabrication en décembre).",
+   "suite": "S8 : ne pas traiter « estive/portee » comme une saison de l'AOP"
+  },
+  {
+   "constat": "Masquage des noms de personnes par règle (prénoms de scripts/donnees/prenoms.txt, civilités, initiales, formes NOM Prénom) : 274 noms remplacés par « <type> à <commune> », règle prudente qui masque aussi quelques noms d'entreprise. Le champ site est conservé (décision Bertrand) et peut contenir un nom de personne dans l'URL.",
+   "suite": "question « droits sur les données »"
+  },
+  {
+   "constat": "Les copies brutes de CDC (sources-copiees/cdc/*.txt) sont des documents publics ; les annexes de périodes transitoires (listes nominatives + SIRET : Chabichou, Munster, Mothais) ont été retirées et courriels/téléphones masqués. Des noms de personnes historiques ou de signataires peuvent subsister dans ces textes, jamais chargés par l'app.",
+   "suite": "aucune"
+  },
+  {
+   "constat": "Régions : 23 AOP sur plusieurs régions ; Brie de Meaux touche 5 régions dont l'Île-de-France (communes de 75, 92, 93, 94 dans le fichier INAO des communes).",
+   "suite": "à vérifier par l'evaluator si surprenant (donnée INAO telle quelle)"
+  },
+  {
+   "constat": "Hors périmètre S3 : la commande de régénération doit être recopiée dans le README racine (documentée pour l'instant dans scripts/donnees/README.md) ; taux à recopier dans progress.json par l'orchestrateur ; .gitignore racine non modifié (donnees/.gitignore ignore donnees/.cache/).",
+   "suite": "orchestrateur"
+  }
+ ],
+ "auto_evaluation_dod": "non déclaré done : evaluator. verifier.py passe (47, 15/8/7/7/5/3/2, forme, statuts, données personnelles, empreintes sources inchangées, déterminisme)."
+}

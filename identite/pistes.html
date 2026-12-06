@@ -1,0 +1,638 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pistes d'identité — Le métro des fromages</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="../app/icone.svg" type="image/svg+xml">
+<style>
+@font-face { font-family: Overpass; src: url(../app/polices/overpass-latin-600-normal.woff2) format("woff2"); font-weight: 600; }
+@font-face { font-family: Overpass; src: url(../app/polices/overpass-latin-800-normal.woff2) format("woff2"); font-weight: 800; }
+/* Planche éditoriale : bandeau de ligne en tête, cas en colonnes, une piste par écran */
+:root {
+  --papier: #fbf7ee; --encre: #1d1a16; --douce: #5b544b; --trait: #ddd3c2; --blanc: #ffffff;
+  --mer: #dcebf1; --terre: #f4efe6;
+  --l-chevre: #5c8c2e; --l-pnc: #c77a0a; --l-pers: #2f6db5; --l-lavee: #c4462c; --l-fleurie: #8e6bb8; --l-pc: #8f6214; --l-frais: #2b8a8c;
+  --titre: Overpass, "Helvetica Neue", Arial, sans-serif;
+  --texte: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--papier); color: var(--encre); font: 16px/1.55 var(--texte); }
+.page { max-width: 1180px; margin: 0 auto; padding-inline: max(16px, env(safe-area-inset-left, 0px)) max(16px, env(safe-area-inset-right, 0px)); }
+h1, h2, h3 { font-family: var(--titre); font-weight: 800; letter-spacing: -.015em; text-wrap: balance; }
+h1 { font-size: clamp(2.2rem, 6vw, 4.2rem); line-height: .98; margin: 0 0 1rem; }
+h2 { font-size: clamp(1.6rem, 3.4vw, 2.4rem); line-height: 1.05; margin: 0 0 .8rem; }
+h3 { font-size: 1.15rem; margin: 0 0 .35rem; }
+p { margin: 0 0 .8rem; max-width: 68ch; }
+.chapeau { font-size: 1.15rem; color: var(--douce); }
+.sur { font: 800 .74rem/1 var(--titre); letter-spacing: .12em; text-transform: uppercase; color: var(--douce); margin-bottom: .7rem; display: flex; align-items: center; gap: .6rem; }
+.sur i { width: 1.8rem; height: .45rem; border-radius: 9px; background: var(--encre); }
+section { padding-block: 3rem; border-top: 1px solid var(--trait); }
+.confidentiel { background: var(--encre); color: var(--papier); font-size: .8rem; text-align: center; padding: .45rem 1rem; }
+
+/* bandeau de ligne : signe de la page */
+.bandeau { display: flex; height: 10px; }
+.bandeau i { flex: 1; }
+.une { padding-block: 3rem 2.5rem; display: grid; grid-template-columns: 1.1fr .9fr; gap: 2.5rem; align-items: end; }
+.une .regle { background: var(--blanc); border: 1px solid var(--trait); border-radius: 14px; padding: 1.2rem 1.3rem; }
+.une .regle strong { display: block; font-family: var(--titre); font-weight: 800; font-size: 1.05rem; margin-bottom: .3rem; }
+
+/* mur de cas */
+.mur { display: grid; grid-template-columns: repeat(6, 1fr); gap: 6px; margin: 1.2rem 0 2rem; }
+.mur img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 6px; display: block; background: #eee; }
+.cas { display: grid; grid-template-columns: 1.15fr 1fr; gap: 1.8rem; padding-block: 1.8rem; border-top: 1px dashed var(--trait); }
+.cas:first-of-type { border-top: 0; }
+.cas .photos { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; align-content: start; }
+.cas .photos img { width: 100%; height: auto; border-radius: 8px; display: block; }
+.cas .photos img:only-child { grid-column: 1 / -1; }
+.credit { grid-column: 1 / -1; font-size: .72rem; color: var(--douce); }
+.fig { font-family: var(--titre); font-weight: 800; font-size: 1.6rem; line-height: 1.1; margin: .4rem 0 .2rem; }
+.fig + .src { font-size: .78rem; color: var(--douce); margin-bottom: .8rem; }
+.chez { background: var(--blanc); border: 1px solid var(--trait); border-radius: 12px; padding: .8rem 1rem; font-size: .93rem; }
+.chez b { font-family: var(--titre); }
+.chez a { color: var(--encre); font-weight: 600; }
+.secteur { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: 1.2rem; }
+.fcard { background: var(--blanc); border: 1px solid var(--trait); border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; min-width: 0; }
+.fcard img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+.fcard div { padding: .8rem .9rem 1rem; font-size: .9rem; }
+.fcard .lecon { margin-top: .5rem; font-weight: 600; }
+.libre { margin-top: 1rem; background: var(--encre); color: var(--papier); border-radius: 14px; padding: 1.2rem 1.4rem; }
+.libre h3 { color: var(--papier); }
+
+/* pistes */
+.piste { padding-block: 3.2rem; }
+.piste-tete { display: grid; grid-template-columns: 1fr auto; gap: 1rem; align-items: start; margin-bottom: 1.4rem; }
+.conseil { font: 800 .75rem/1 var(--titre); letter-spacing: .08em; text-transform: uppercase; background: var(--encre); color: var(--papier); padding: .5rem .8rem; border-radius: 999px; white-space: nowrap; }
+.signature { font-family: var(--titre); font-weight: 800; font-size: 1.25rem; margin: .2rem 0 .6rem; }
+.inspire { font-size: .85rem; color: var(--douce); }
+.planches { display: grid; grid-template-columns: 1.35fr 1fr; gap: 1rem; }
+.planche { background: var(--blanc); border: 1px solid var(--trait); border-radius: 14px; overflow: hidden; min-width: 0; }
+.planche > .leg { font-size: .78rem; color: var(--douce); padding: .55rem .9rem; border-top: 1px solid var(--trait); }
+.planche img.plein { width: 100%; height: auto; display: block; }
+.pile { display: grid; gap: 1rem; align-content: start; }
+.coups { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1rem; }
+.coups div { border-top: 3px solid var(--encre); padding-top: .6rem; font-size: .92rem; }
+.coups b { display: block; font-family: var(--titre); }
+.jaime { margin-top: 1rem; display: inline-flex; gap: .5rem; align-items: center; font: 600 .9rem var(--texte); background: var(--blanc); border: 1px solid var(--trait); border-radius: 999px; padding: .5rem 1rem; cursor: pointer; color: var(--encre); }
+.cta-3d { display: inline-block; background: var(--encre); color: var(--papier); font-weight: 700; text-decoration: none; padding: .7rem 1.2rem; border-radius: 999px; }
+.jaime[aria-pressed=true] { background: var(--encre); color: var(--papier); border-color: var(--encre); }
+
+/* P1 */
+.post { aspect-ratio: 1; position: relative; overflow: hidden; background: var(--mer); }
+.post img { position: absolute; width: 230%; left: -62%; top: -38%; }
+.post .bulle { position: absolute; left: 1rem; right: 1rem; bottom: 1rem; background: var(--encre); color: var(--papier); border-radius: 10px; padding: .7rem .9rem; font: 800 1.05rem/1.2 var(--titre); }
+.post .bulle small { display: block; font: 600 .78rem var(--texte); opacity: .8; margin-top: .25rem; }
+
+/* P2 étiquettes */
+.etiquettes { display: grid; grid-template-columns: repeat(4, 1fr); gap: .6rem; padding: 1rem; background: #efe6d2; }
+.etiquettes svg { width: 100%; height: auto; display: block; }
+
+/* P3 carte murale */
+.murale { background: #e9dfc6; padding: 1.4rem 1.2rem 1rem; position: relative; }
+.murale::before, .murale::after { content: ""; position: absolute; left: .6rem; right: .6rem; height: 12px; border-radius: 6px; background: linear-gradient(#8a5a2b, #5e3a19); }
+.murale::before { top: .3rem; } .murale::after { bottom: .3rem; }
+.murale .toile { background: #f3ead2; border: 1px solid #b9a77f; padding: .8rem; }
+.murale .cartouche { font: italic 1rem/1.25 var(--serif); border: 1.5px solid #3b2a1a; outline: 1px solid #3b2a1a; outline-offset: 3px; display: inline-block; padding: .3rem .7rem; margin: 0 0 .6rem; background: #f8f1dc; color: #3b2a1a; }
+.murale svg { width: 100%; height: auto; display: block; }
+.murale svg .trace { stroke-width: 7 !important; }
+.murale-numeros { columns: 2; font: .78rem/1.5 var(--serif); color: #3b2a1a; padding: .4rem .2rem 0; margin: 0; }
+
+/* P4 bandeaux de ligne */
+.bandeau-ligne { padding: 1rem 1rem .6rem; background: #fff; overflow-x: auto; }
+.bandeau-ligne svg { display: block; min-width: 760px; width: 100%; height: auto; }
+
+/* P5 carte à partager */
+.story { aspect-ratio: 9 / 16; max-width: 290px; margin: 1rem auto; border-radius: 22px; overflow: hidden; color: var(--encre); display: flex; flex-direction: column; padding: 1.2rem 1.1rem; gap: .5rem; position: relative; }
+.story .num { font: 800 .75rem var(--titre); letter-spacing: .12em; text-transform: uppercase; opacity: .7; }
+.story .gros { font: 800 2.2rem/0.95 var(--titre); }
+.story img { width: 75%; align-self: center; margin: .3rem 0; }
+.story .axes { display: grid; gap: .3rem; font-size: .72rem; font-weight: 600; }
+.story .axes span { display: grid; grid-template-columns: 6.5rem 1fr; align-items: center; gap: .3rem; }
+.story .axes b { display: block; height: .45rem; border-radius: 9px; background: currentColor; }
+.story .pied { margin-top: auto; font: 800 .8rem var(--titre); display: flex; justify-content: space-between; gap: .6rem; }
+
+.comparatif { width: 100%; border-collapse: collapse; font-size: .9rem; min-width: 760px; }
+.comparatif th, .comparatif td { border-bottom: 1px solid var(--trait); padding: .55rem .6rem; text-align: left; vertical-align: top; }
+.comparatif thead th { font-family: var(--titre); font-weight: 800; }
+.defile { overflow-x: auto; }
+.points { font-variant-numeric: tabular-nums; letter-spacing: .1em; }
+.suite { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.suite div { background: var(--blanc); border: 1px solid var(--trait); border-radius: 12px; padding: 1rem; }
+.questions label { display: flex; gap: .6rem; align-items: start; padding: .45rem 0; border-bottom: 1px dashed var(--trait); }
+.questions input { width: 1.1rem; height: 1.1rem; margin-top: .2rem; accent-color: var(--encre); }
+footer { padding-block: 2rem 3rem; font-size: .78rem; color: var(--douce); border-top: 1px solid var(--trait); }
+footer p { max-width: none; }
+:focus-visible { outline: 3px solid #0b57d0; outline-offset: 2px; }
+
+/* P6 meule */
+.meule { padding: 1rem; background: #f4e2b8; }
+.meule svg, [data-role=meule-post] svg { width: 100%; height: auto; display: block; }
+
+/* P7 passeport */
+.passeport { padding: 1.2rem; background: #e7dcc6 repeating-linear-gradient(135deg, transparent 0 9px, rgba(120, 90, 40, .07) 9px 10px); display: grid; grid-template-columns: repeat(3, 1fr); gap: .4rem; }
+.passeport svg, [data-role=tampon-post] svg { width: 100%; height: auto; display: block; mix-blend-mode: multiply; }
+
+/* P8 cartes */
+.jeu { padding: 1.4rem 1rem; background: #2b2f3a; display: grid; grid-template-columns: repeat(4, 1fr); gap: .7rem; }
+.jeu svg, .duel svg { width: 100%; height: auto; display: block; filter: drop-shadow(0 4px 8px rgba(0, 0, 0, .35)); }
+.jeu svg:nth-child(odd) { transform: rotate(-2deg); } .jeu svg:nth-child(even) { transform: rotate(2deg) translateY(6px); }
+.duel { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; width: 78%; margin-top: -3rem; }
+
+/* P9 affiches */
+.affiches { padding: 1rem; background: #ece4d4; display: grid; grid-template-columns: 1fr 1fr; gap: .8rem; }
+.affiches svg { width: 100%; height: auto; display: block; box-shadow: 0 3px 10px rgba(0, 0, 0, .18); }
+
+/* P10 plan vivant */
+.vivant { background: #14161b; padding: 1rem; cursor: pointer; }
+.vivant svg { width: 100%; height: auto; display: block; }
+.defi { background: #14161b; color: #f4f1ea; padding: 1.4rem 1.3rem; display: grid; gap: .45rem; font-size: .95rem; }
+.defi b { font: 800 1.7rem/1.05 var(--titre); }
+.defi-sur { font: 800 .72rem var(--titre); letter-spacing: .14em; text-transform: uppercase; color: #8fd3d4; }
+.defi-pied { margin-top: .8rem; font: 800 .8rem var(--titre); opacity: .7; }
+
+@media (max-width: 860px) {
+  .jeu { grid-template-columns: 1fr 1fr; }
+  .passeport { grid-template-columns: repeat(2, 1fr); }
+  .une, .cas, .planches { grid-template-columns: 1fr; }
+  .mur { grid-template-columns: repeat(3, 1fr); }
+  .secteur, .coups, .suite { grid-template-columns: 1fr 1fr; }
+  .etiquettes { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 520px) { .secteur, .coups, .suite { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+<div class="confidentiel">Document de travail privé · non indexé · pistes pour en discuter</div>
+<div class="bandeau" aria-hidden="true"><i style="background:var(--l-chevre)"></i><i style="background:var(--l-pnc)"></i><i style="background:var(--l-pers)"></i><i style="background:var(--l-lavee)"></i><i style="background:var(--l-fleurie)"></i><i style="background:var(--l-pc)"></i><i style="background:var(--l-frais)"></i></div>
+<div class="page">
+
+<header class="une">
+ <div>
+  <div class="sur"><i></i>Pistes d'identité</div>
+  <h1>Le métro des fromages, version qui se partage</h1>
+  <p class="chapeau">Le plan fonctionne, mais il a encore une allure d'outil. Voici ce que d'autres ont fait de cartes et de plans détournés, et dix façons d'en tirer une identité pour le plan, l'app, la page de présentation et les posts LinkedIn.</p>
+  <p><a class="cta-3d" href="maquettes/index.html">Voir les 10 maquettes d'accueil, une par piste →</a></p>
+ </div>
+ <div class="regle">
+  <strong>La règle d'or</strong>
+  Le métro porte la culture, le fromage apporte la preuve. Le code du plan de transport attire l'œil et se comprend en une seconde ; ce qui fait rester, c'est la vraie information fromagère : formes des cahiers des charges, laits, aires INAO. L'un ne va jamais sans l'autre.
+ </div>
+</header>
+
+<section id="benchmark">
+ <div class="sur"><i></i>Ce qui a marché ailleurs</div>
+ <h2>Des plans et des cartes qui ont fait parler</h2>
+ <p>Quatre familles d'exemples : le plan de métro détourné, les objets graphiques du terroir et du voyage, les cartes et graphiques qu'on affiche ou qu'on partage, les jeux et les collections. Puis le secteur du fromage lui-même.</p>
+ <div class="mur" aria-hidden="true">
+  <img src="img/gissenvin-1.webp" alt="" loading="lazy"><img src="img/greatbear-1.webp" alt="" loading="lazy"><img src="img/dorothy-1.webp" alt="" loading="lazy"><img src="img/etiquettes-1.webp" alt="" loading="lazy"><img src="img/vidal-2.webp" alt="" loading="lazy"><img src="img/flavor-1.webp" alt="" loading="lazy"><img src="img/roberts.webp" alt="" loading="lazy"><img src="img/roue.webp" alt="" loading="lazy"><img src="img/passeport.webp" alt="" loading="lazy"><img src="img/toptrumps.webp" alt="" loading="lazy"><img src="img/broders.webp" alt="" loading="lazy"><img src="img/winefolly-1.webp" alt="" loading="lazy">
+ </div>
+
+ <article class="cas">
+  <div class="photos"><img src="img/gissenvin-1.webp" alt="Metro Wine Map of France : les régions viticoles en lignes de métro sur la carte de France" loading="lazy"><img src="img/gissenvin2-1.webp" alt="Détail : la ligne du Beaujolais avec ses crus" loading="lazy"><p class="credit">Photos : De Long Company · via Vinography et Slate.fr</p></div>
+  <div><h3>Metro Wine Map of France, David Gissen (2011)</h3>
+   <p>Un historien de l'architecture range les appellations de chaque région viticole comme les stations d'une ligne, sur une France schématisée. Mer bleu pâle, terre grise, villes repères, noms le long des lignes.</p>
+   <p class="fig">24,95 $, toujours vendue</p><p class="src">Affiche 46 × 91 cm, éditée par De Long en septembre 2011 ; reprise par Slate.fr, Jancis Robinson, Big Think (source : vinodiversity.com, slate.fr)</p>
+   <p class="chez"><b>Pour le métro des fromages →</b> c'est la référence la plus proche, et celle qui vous a parlé. Elle n'existe pas pour le fromage : poser nos 7 lignes sur la vraie France. <a href="#piste-1">Piste 1 « Ligne directe »</a></p></div>
+ </article>
+
+ <article class="cas">
+  <div class="photos"><img src="img/greatbear-1.webp" alt="Affiche du Turner Prize 1996 avec un détail de The Great Bear" loading="lazy"><p class="credit">Affiche : Tate Gallery, 1996 · via tate.org.uk</p></div>
+  <div><h3>The Great Bear, Simon Patterson (1992)</h3>
+   <p>Le plan du métro de Londres, gardé tel quel, avec des noms d'acteurs, de philosophes, de saints à la place des stations. Une œuvre devenue elle-même une icône.</p>
+   <p class="fig">Sélection Turner Prize 1996</p><p class="src">Exemplaires à la Tate, au London Transport Museum, à l'Arts Council Collection (source : Wikipédia, tate.org.uk)</p>
+   <p class="chez"><b>Pour le métro des fromages →</b> le détournement marche quand le code est respecté au millimètre : couleurs pleines, angles à 45°, pastilles de correspondance. La rigueur du plan fait le sel du sujet. <a href="#piste-4">Piste 4 « Bandeau de ligne »</a></p></div>
+ </article>
+
+ <article class="cas">
+  <div class="photos"><img src="img/dorothy-1.webp" alt="World Song Map de Dorothy : une carte du monde écrite avec des titres de chansons" loading="lazy"><img src="img/dorothy-2.webp" alt="Détail de la World Song Map" loading="lazy"><p class="credit">Photos : Dorothy · via We Heart</p></div>
+  <div><h3>Song Map, Book Map, Film Map, studio Dorothy</h3>
+   <p>Un petit studio de Manchester refait des cartes anciennes dont chaque rue porte un titre de chanson, de livre ou de film. Une série entière d'affiches sur un seul principe.</p>
+   <p class="fig">Plus de 1 200 titres</p><p class="src">World Song Map, « leur affiche la plus ambitieuse » ; la Book Map vendue 25 £ (source : We Heart, Writers Centre)</p>
+   <p class="chez"><b>Pour le métro des fromages →</b> un format qui se décline en série : après les AOP, les vins de chaque ligne, les fromages IGP, les fromages du monde. <a href="#piste-2">Piste 2 « Étiquettes »</a></p></div>
+ </article>
+
+ <article class="cas">
+  <div class="photos"><img src="img/etiquettes-1.webp" alt="Étiquettes anciennes de camembert : Soucoupe volante, La Planète" loading="lazy"><img src="img/etiquettes-3.webp" alt="Étiquettes de camembert au coq et à la Normande" loading="lazy"><p class="credit">Photos : collections privées · via Atlas Obscura</p></div>
+  <div><h3>La tyrosémiophilie, collection d'étiquettes de fromage</h3>
+   <p>Les étiquettes rondes de boîtes de camembert sont un vrai patrimoine graphique français, collectionné depuis plus d'un siècle, avec un club national et des bourses d'échange.</p>
+   <p class="fig">253 393 étiquettes</p><p class="src">Record de collection individuelle (Ladislav Likler) ; Club tyrosémiophile de France fondé en 1960, installé au Musée du Camembert (source : Atlas Obscura, Wikipédia)</p>
+   <p class="chez"><b>Pour le métro des fromages →</b> chaque station devient une étiquette ronde, à collectionner et à partager une par une. <a href="#piste-2">Piste 2 « Étiquettes »</a></p></div>
+ </article>
+
+ <article class="cas">
+  <div class="photos"><img src="img/vidal-2.webp" alt="Carte murale Vidal-Lablache : planisphère d'école" loading="lazy"><p class="credit">Photo : carte murale Vidal-Lablache · via Slate.fr</p></div>
+  <div><h3>Les cartes murales Vidal-Lablache</h3>
+   <p>De 1880 à la fin des années 1960, ces cartes d'école ont appris la France à des générations d'élèves. Elles se revendent aujourd'hui en décoration, et un livre leur est consacré.</p>
+   <p class="fig">25,90 €, livre en librairie</p><p class="src">« Les Cartes murales de Vidal-Lablache », Armand Colin, 2022 (source : La Procure, Slate.fr)</p>
+   <p class="chez"><b>Pour le métro des fromages →</b> la nostalgie de l'école parle à tout le monde en France : un plan en carte murale, cartouche et baguettes de bois. <a href="#piste-3">Piste 3 « Carte murale »</a></p></div>
+ </article>
+
+ <article class="cas">
+  <div class="photos"><img src="img/flavor-1.webp" alt="Réseau des saveurs partagées entre ingrédients" loading="lazy"><p class="credit">Visuel : Jan Willem Tulp pour Scientific American · via FlowingData</p></div>
+  <div><h3>Flavor Network, Scientific American (2013)</h3>
+   <p>Une étude sur 381 ingrédients et 1 021 composés d'arôme, redessinée en réseau : deux aliments sont reliés quand ils partagent des molécules de goût.</p>
+   <p class="fig">381 ingrédients reliés</p><p class="src">Ahn, Ahnert, Bagrow, Barabási, Scientific Reports 2011 ; graphique interactif de Scientific American (source : scientificamerican.com)</p>
+   <p class="chez"><b>Pour le métro des fromages →</b> nos correspondances sont déjà un réseau de goût calculé : le montrer, et en faire une carte personnelle. <a href="#piste-5">Piste 5 « Ta station »</a></p></div>
+ </article>
+
+ <article class="cas">
+  <div class="photos"><img src="img/winefolly-1.webp" alt="Affiche Wine Folly de la France viticole tenue à bout de bras" loading="lazy"><p class="credit">Photo : Wine Folly · via shop.winefolly.com</p></div>
+  <div><h3>Wine Folly, de l'infographie à l'affiche</h3>
+   <p>Une sommelière publie une infographie qui devient virale, puis la vend en affiche. La marque vit aujourd'hui de cartes et de posters.</p>
+   <p class="fig">+7 000 abonnés en un jour</p><p class="src">Première infographie, 52 affiches vendues en deux jours ; 75 000 exemplaires imprimés de la carte de Paso Robles (source : entretien des fondateurs, Wine Industry Advisor)</p>
+   <p class="chez"><b>Pour le métro des fromages →</b> le plan est déjà une affiche : le kit LinkedIn ouvre la porte, l'affiche imprimée peut suivre. <a href="#piste-1">Piste 1</a></p></div>
+ </article>
+
+ <article class="cas">
+  <div class="photos"><img src="img/roberts.webp" alt="Plan du métro de Londres redessiné en cercles concentriques et rayons" loading="lazy"><img src="img/roberts-detail.webp" alt="Détail du plan circulaire : les lignes suivent des arcs de cercle" loading="lazy"><p class="credit">Plans : Max Roberts · via Londonist</p></div>
+  <div><h3>Les plans circulaires de Max Roberts (depuis 2013)</h3>
+   <p>Un chercheur en psychologie de l'université d'Essex redessine le métro de Londres en cercles concentriques et en rayons. Le plan devient viral, puis il décline le principe ville après ville.</p>
+   <p class="fig">Plus de 20 villes en cercles</p><p class="src">Premier plan pour Londres, puis « plus de vingt plans circulaires » dans le monde ; retour médiatique en août 2024 (source : université d'Essex, Londonist)</p>
+   <p class="chez"><b>Pour le métro des fromages →</b> le cercle est la forme du fromage. Un plan rond, où l'on va du plus doux au centre au plus corsé sur le bord. <a href="#piste-6">Piste 6 « La meule »</a></p></div>
+ </article>
+
+ <article class="cas">
+  <div class="photos"><img src="img/roue.webp" alt="Roue des arômes du café : un cercle découpé en familles et sous-familles de saveurs" loading="lazy"><p class="credit">Visuel : SCA et World Coffee Research · via Daily Coffee News</p></div>
+  <div><h3>La roue des arômes du café, SCA (1995, refaite en 2016)</h3>
+   <p>Un cercle découpé en familles, puis en saveurs de plus en plus fines. C'est l'affiche qu'on voit dans tous les cafés de spécialité, et l'outil de travail des goûteurs.</p>
+   <p class="fig">Trois ans pour la refaire</p><p class="src">Publiée en 1995, refaite en 2016 avec le lexique sensoriel de World Coffee Research ; vendue en affiche en plusieurs langues (source : Daily Coffee News, sca.coffee)</p>
+   <p class="chez"><b>Pour le métro des fromages →</b> nos 5 axes de goût sont déjà un lexique. Les familles en secteurs, l'intensité en anneaux. <a href="#piste-6">Piste 6 « La meule »</a></p></div>
+ </article>
+
+ <article class="cas">
+  <div class="photos"><img src="img/passeport.webp" alt="Tampon rond d'un parc national américain, avec le nom du lieu et la date" loading="lazy"><p class="credit">Photo : tampon du passeport des parcs nationaux · via Wikipédia</p></div>
+  <div><h3>Le passeport des parcs nationaux américains (1986)</h3>
+   <p>Un petit carnet vendu dans les boutiques des parcs. Dans chaque parc, on tamponne soi-même sa page avec le tampon du lieu et la date. Les visiteurs organisent leurs vacances pour le compléter.</p>
+   <p class="fig">Plus de 400 sites à tamponner</p><p class="src">Programme lancé en 1986 par l'association Eastern National ; tampons gratuits dans plus de 400 sites (source : nps.gov, Wikipédia)</p>
+   <p class="chez"><b>Pour le métro des fromages →</b> 47 tampons, un par AOP, chez les fromagers et dans les maisons du fromage. Le plan devient un voyage réel. <a href="#piste-7">Piste 7 « Passeport »</a></p></div>
+ </article>
+
+ <article class="cas">
+  <div class="photos"><img src="img/toptrumps.webp" alt="Cartes Top Trumps illustrées, utilisées dans une école" loading="lazy"><p class="credit">Photo : Wikimedia Commons</p></div>
+  <div><h3>Top Trumps et le jeu des 7 familles</h3>
+   <p>Des cartes avec des caractéristiques chiffrées, qu'on compare deux à deux. Le principe se décline sur tous les sujets : voitures, dinosaures, monuments, et même les châteaux d'Écosse.</p>
+   <p class="fig">2,5 millions de paquets par an</p><p class="src">Jeu publié depuis 1978 ; environ 2,5 millions de paquets imprimés chaque année (source : South African Playing Cards, Wikipédia)</p>
+   <p class="chez"><b>Pour le métro des fromages →</b> 7 lignes, c'est un jeu des 7 familles tout trouvé, et nos 5 axes de goût sont des caractéristiques à comparer. <a href="#piste-8">Piste 8 « Sept familles »</a></p></div>
+ </article>
+
+ <article class="cas">
+  <div class="photos"><img src="img/broders.webp" alt="Affiche PLM La route des Alpes de Roger Broders : montagnes en aplats de couleur" loading="lazy"><p class="credit">Affiche : Roger Broders pour le PLM, vers 1920 · domaine public, via Wikimedia Commons</p></div>
+  <div><h3>Les affiches de voyage du PLM, Roger Broders (1922-1932)</h3>
+   <p>La compagnie de chemin de fer Paris-Lyon-Méditerranée vendait ses destinations avec des aplats de couleur, des ciels purs et un nom de lieu en grand. Ces affiches se collectionnent et se rééditent toujours.</p>
+   <p class="fig">Plus de 100 affiches pour le PLM</p><p class="src">Commandées entre 1922 et 1932 ; une vente entière consacrée à son œuvre chez Swann Galleries, New York (source : 1stdibs, Fine Books Magazine)</p>
+   <p class="chez"><b>Pour le métro des fromages →</b> chaque ligne a son paysage : alpages, falaises de Roquefort, bocage normand. Une affiche par ligne, en aplats. <a href="#piste-9">Piste 9 « Affiche de voyage »</a></p></div>
+ </article>
+
+ <article class="cas">
+  <div class="photos"><img src="img/minimetro.webp" alt="Titre du jeu Mini Metro : des lignes de couleur épurées" loading="lazy"><p class="credit">Visuel : Dinosaur Polo Club · via Wikipédia</p></div>
+  <div><h3>Mini Metro, Dinosaur Polo Club (2015)</h3>
+   <p>Un jeu où l'on trace soi-même des lignes de métro entre des stations qui apparaissent. Un fond uni, des traits épais, aucune décoration : le plan est le jeu.</p>
+   <p class="fig">1 million d'exemplaires en 2017</p><p class="src">Cap atteint en juillet 2017, deux ans après la sortie, selon le studio (source : PocketGamer.biz)</p>
+   <p class="chez"><b>Pour le métro des fromages →</b> un plan qui se dessine sous les yeux et un petit jeu : relier deux fromages en le moins de stations possible. <a href="#piste-10">Piste 10 « Plan vivant »</a></p></div>
+ </article>
+
+ <h3 style="margin-top:2rem">Et dans le fromage ?</h3>
+ <div class="secteur">
+  <div class="fcard"><img src="img/gissenfromage-1.webp" alt="Planche The Cheeses of France" loading="lazy"><div><b>The Cheeses of France</b>, David Gissen : une planche des formes de fromages par famille, avec accords. Pas un plan de métro.<p class="lecon">Pour nous → nos 47 dessins tirés des cahiers des charges jouent dans cette cour.</p><small>Source : longitudemaps.com</small></div></div>
+  <div class="fcard"><img src="img/blayfoldex-1.webp" alt="Carte des fromages AOC de France, Blay Foldex" loading="lazy"><div><b>Carte des fromages AOC</b>, Blay Foldex : la carte classique, en relief, avec des photos de fromages. 80 × 80 cm.<p class="lecon">Pour nous → c'est le « fond de carte à épingles » qu'on veut dépasser.</p><small>Source : mapscompany.com</small></div></div>
+  <div class="fcard"><img src="img/nealsyard-3.webp" alt="Carte des fromages de Neal's Yard Dairy" loading="lazy"><div><b>Neal's Yard Dairy Cheese Map</b> : une carte dessinée à la main, pliée en A2, vendue 2 £ en boutique.<p class="lecon">Pour nous → un objet papier très peu cher fait vivre une marque fromagère.</p><small>Source : nealsyarddairy.co.uk</small></div></div>
+  <div class="fcard"><img src="img/comte-1.webp" alt="Campagne Qui n'aime pas le Comté" loading="lazy"><div><b>« Qui n'aime pas le Comté ? »</b> : campagne de l'interprofession (M&amp;C Saatchi GAD, 2018), relayée par 20 influenceurs.<p class="lecon">Pour nous → les interprofessions cherchent à parler aux jeunes ; un objet partageable les intéresse.</p><small>Source : macommune.info</small></div></div>
+ </div>
+ <div class="libre"><h3>La place libre</h3>Aucun plan de métro des fromages n'a été trouvé, ni en France ni ailleurs. Le plus proche est la carte des vins de Gissen, en 2011. Les cartes de fromages existantes sont soit des cartes à photos, soit des planches de formes.</div>
+</section>
+
+<!-- PISTE 1 -->
+<section class="piste" id="piste-1">
+ <div class="piste-tete"><div><div class="sur"><i style="background:var(--l-pers)"></i>Piste 1 · inspirée de Gissen, Wine Folly</div><h2>Ligne directe</h2><p class="signature">« La France des fromages, en métro. »</p></div><span class="conseil">Notre conseil</span></div>
+ <p>Le plan posé sur la vraie France : chaque station à l'endroit de son aire INAO, les lignes à 45 et 90°, la mer en bleu pâle, les villes repères en gris. Les correspondances deviennent des « liaisons par le goût » en pointillé, parce qu'elles relient des terroirs éloignés. Tout le monde s'y retrouve en un coup d'œil : « mon fromage est là ».</p>
+ <div class="planches">
+  <div class="planche"><img class="plein" src="../app/plan/plan-geo.svg" alt="Le plan des 47 fromages posé sur la carte de France" width="1173" height="1200"><p class="leg">Le plan, calculé depuis les données (scripts/plan/geo-metro.mjs). Brouillon : les Alpes sont encore serrées.</p></div>
+  <div class="pile">
+   <div class="planche"><div class="post"><img src="../app/plan/plan-geo.svg" alt="" width="1173" height="1200"><div class="bulle">7 lignes, 47 fromages AOP, 0 erreur de terroir.<small>Post LinkedIn · recadrage sur le Massif central</small></div></div></div>
+   <div class="planche"><p class="leg" style="border:0">Sur le site : le plan géographique devient la vue d'accueil, la vue schématique actuelle reste pour l'itinéraire. Affiche 50 × 70 en suite logique.</p></div>
+  </div>
+ </div>
+ <div class="coups"><div><b>Le post « trouve ton fromage »</b>Le plan en entier, une question : « Votre région est sur quelle ligne ? »</div><div><b>Un zoom par région</b>Une série de 7 posts, un par massif fromager (Normandie, Jura, Auvergne…).</div><div><b>L'affiche</b>Imprimée en petite série pour les fromagers partenaires.</div></div>
+ <button type="button" class="jaime" aria-pressed="false">J'aime cette piste</button>
+</section>
+
+<!-- PISTE 2 -->
+<section class="piste" id="piste-2">
+ <div class="piste-tete"><div><div class="sur"><i style="background:var(--l-lavee)"></i>Piste 2 · inspirée de la tyrosémiophilie, Dorothy</div><h2>Étiquettes</h2><p class="signature">« 47 étiquettes à collectionner. »</p></div></div>
+ <p>Chaque station est une étiquette ronde de boîte à fromage : couronne de la couleur de sa ligne, nom en arc, dessin du fromage au centre, numéro d'AOP. Sur le plan, les pastilles de station deviennent de mini-étiquettes ; sur LinkedIn, une étiquette par post, comme une collection qui se complète.</p>
+ <div class="planches">
+  <div class="planche"><div class="etiquettes" data-role="etiquettes"></div><p class="leg">Étiquettes générées depuis les données : nom, ligne, lait, forme dessinée d'après le cahier des charges.</p></div>
+  <div class="pile"><div class="planche"><div class="post" style="background:#efe6d2;display:grid;place-items:center"><div data-role="etiquette-post" style="width:70%"></div><div class="bulle">N° 14 sur 47 : le Comté.<small>Post LinkedIn · la collection se complète</small></div></div></div></div>
+ </div>
+ <div class="coups"><div><b>La collection</b>47 posts, un par fromage ; l'album complet à la fin.</div><div><b>Le tirage papier</b>Une planche d'étiquettes autocollantes pour les fromagers.</div><div><b>Le clin d'œil</b>Une étiquette « carte de membre » pour les tyrosémiophiles.</div></div>
+ <button type="button" class="jaime" aria-pressed="false">J'aime cette piste</button>
+</section>
+
+<!-- PISTE 3 -->
+<section class="piste" id="piste-3">
+ <div class="piste-tete"><div><div class="sur"><i style="background:var(--l-pc)"></i>Piste 3 · inspirée de Vidal-Lablache, Neal's Yard Dairy</div><h2>Carte murale</h2><p class="signature">« Leçon de géographie fromagère. »</p></div></div>
+ <p>Le plan habillé en carte d'école : toile écrue, baguettes de bois, cartouche à filet double, couleurs adoucies, légende numérotée en italique. On retrouve la salle de classe, avec un sujet qui fait sourire.</p>
+ <div class="planches">
+  <div class="planche"><div class="murale"><div class="toile"><span class="cartouche">Carte n° 47 · Les fromages d'appellation d'origine</span><div data-role="murale"></div><ol class="murale-numeros" data-role="murale-legende"></ol></div></div><p class="leg">Le plan schématique actuel, recoloré et encadré.</p></div>
+  <div class="pile"><div class="planche"><p class="leg" style="border:0">Sur le site : fond toile, titres en capitales italiques à empattements, fiche de fromage en « fiche d'élève » à carreaux. Ton : pédagogique, un brin malicieux.</p></div></div>
+ </div>
+ <div class="coups"><div><b>La rentrée</b>Lancement en septembre : « Interro surprise : placez le Comté. »</div><div><b>Le quiz</b>Une question par semaine, réponse sur le plan.</div><div><b>Pour les écoles</b>Une version imprimable pour les classes du goût.</div></div>
+ <button type="button" class="jaime" aria-pressed="false">J'aime cette piste</button>
+</section>
+
+<!-- PISTE 4 -->
+<section class="piste" id="piste-4">
+ <div class="piste-tete"><div><div class="sur"><i style="background:var(--l-chevre)"></i>Piste 4 · inspirée de Simon Patterson, The Cheeses of France</div><h2>Bandeau de ligne</h2><p class="signature">« Prochain arrêt : Comté. »</p></div></div>
+ <p>Le code le plus précis du métro, le bandeau de ligne affiché au-dessus des portes, avec le dessin de chaque fromage au-dessus de sa station. Une ligne par visuel : la lecture est immédiate, l'objet est rigoureux, et le dessin apporte la preuve fromagère.</p>
+ <div class="planche"><div class="bandeau-ligne" data-role="bandeau" data-ligne="persillee"></div><div class="bandeau-ligne" data-role="bandeau" data-ligne="pressee-non-cuite"></div><p class="leg">Bandeaux générés depuis l'ordre des stations du réseau et les 47 dessins.</p></div>
+ <div class="coups"><div><b>7 posts, 7 lignes</b>Un bandeau par semaine, au format panoramique LinkedIn.</div><div><b>Le son</b>Une courte vidéo avec l'annonce « Prochain arrêt… ».</div><div><b>Le bandeau imprimé</b>Une frise de 1 m pour la vitrine d'un fromager.</div></div>
+ <button type="button" class="jaime" aria-pressed="false">J'aime cette piste</button>
+</section>
+
+<!-- PISTE 5 -->
+<section class="piste" id="piste-5">
+ <div class="piste-tete"><div><div class="sur"><i style="background:var(--l-fleurie)"></i>Piste 5 · inspirée de Flavor Network, Spotify Wrapped</div><h2>Ta station</h2><p class="signature">« Dis-moi ton fromage, je te dis ta ligne. »</p></div></div>
+ <p>Chaque visiteur choisit son fromage préféré et reçoit sa carte à partager : sa station, sa ligne, son profil de goût, sa correspondance la plus proche. Le partage n'est pas un bouton ajouté à la fin : c'est le cœur de l'objet. Spotify Wrapped 2023 : 50,3 millions de personnes ont partagé leur récapitulatif (source : dossier Cannes Lions de Spotify).</p>
+ <div class="planches">
+  <div class="planche" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));padding:.5rem" data-role="stories"></div>
+  <div class="pile"><div class="planche"><p class="leg" style="border:0">Sur le site : un bouton « Mon fromage » en tête, la carte se génère et s'enregistre en image. Le plan reste la page de fond.</p></div></div>
+ </div>
+ <div class="coups"><div><b>Le défi</b>« Postez votre station, taguez quelqu'un de la ligne d'en face. »</div><div><b>Le bilan</b>« Cette semaine, la ligne Chèvre a gagné. »</div><div><b>Pour les fromagers</b>La carte de leur fromage, prête à poster.</div></div>
+ <button type="button" class="jaime" aria-pressed="false">J'aime cette piste</button>
+</section>
+
+<!-- PISTE 6 -->
+<section class="piste" id="piste-6">
+ <div class="piste-tete"><div><div class="sur"><i style="background:var(--l-pnc)"></i>Piste 6 · inspirée de Max Roberts, la roue des arômes du café</div><h2>La meule</h2><p class="signature">« Du plus doux au plus corsé, en cercles. »</p></div></div>
+ <p>Un plan rond, vu du dessus comme une meule. Chaque famille occupe un secteur, chaque anneau est un degré d'intensité : au centre les fromages frais et doux, sur la croûte les plus affinés et les plus piquants. Les lignes partent du cœur vers le bord. On lit d'un coup d'œil où se trouve son fromage, et jusqu'où on ose aller.</p>
+ <div class="planches">
+  <div class="planche"><div class="meule" data-role="meule"></div><p class="leg">Calculé depuis les profils de goût : secteur = famille, distance au centre = affiné-animal + piquant-salé.</p></div>
+  <div class="pile">
+   <div class="planche"><div class="post" style="background:#f4e2b8;display:grid;place-items:center"><div data-role="meule-post" style="width:82%"></div><div class="bulle">Jusqu'où osez-vous aller ?<small>Post LinkedIn · la meule entière, une seule question</small></div></div></div>
+   <div class="planche"><p class="leg" style="border:0">Sur le site : la meule en vue d'accueil sur téléphone, où un cercle tient mieux qu'un plan large. Le schéma et la carte de France restent à un clic.</p></div>
+  </div>
+ </div>
+ <p style="margin-top:1rem"><a class="cta-3d" href="maquettes/06-meule.html">Voir la maquette d'accueil « La meule » →</a></p>
+ <div class="coups"><div><b>Le test du courage</b>« Placez-vous sur la meule » : chacun dit son anneau en commentaire.</div><div><b>L'affiche ronde</b>Imprimée sur un disque de bois ou de liège, pour les comptoirs.</div><div><b>La planche de dégustation</b>Une planche ronde qui suit les anneaux, du centre au bord.</div></div>
+ <button type="button" class="jaime" aria-pressed="false">J'aime cette piste</button>
+</section>
+
+<!-- PISTE 7 -->
+<section class="piste" id="piste-7">
+ <div class="piste-tete"><div><div class="sur"><i style="background:var(--l-lavee)"></i>Piste 7 · inspirée du passeport des parcs nationaux, des étiquettes de camembert</div><h2>Passeport</h2><p class="signature">« 47 tampons. Combien en avez-vous ? »</p></div></div>
+ <p>Le plan devient un carnet de voyage. Chaque AOP a son tampon rond, à l'encre de sa ligne : nom, lait, durée d'affinage minimale du cahier des charges. On le fait tamponner chez un fromager, dans une maison du fromage, au salon de l'agriculture, ou on le coche en ligne. C'est la piste qui fait sortir le plan de l'écran.</p>
+ <div class="planches">
+  <div class="planche"><div class="passeport" data-role="passeport"></div><p class="leg">Tampons générés depuis les données : lait, ligne et affinage minimal viennent des cahiers des charges.</p></div>
+  <div class="pile">
+   <div class="planche"><div class="post" style="background:#e7dcc6;display:grid;place-items:center"><div data-role="tampon-post" style="width:62%"></div><div class="bulle">Tampon n° 12 : Beaufort. Plus que 35.<small>Post LinkedIn · un tampon gagné</small></div></div></div>
+   <div class="planche"><p class="leg" style="border:0">Sur le site : un espace « Mon passeport », les tampons cochés restent sur l'appareil. Pour les fromagers : un tampon encreur et une affichette « Ici, on tamponne ».</p></div>
+  </div>
+ </div>
+ <div class="coups"><div><b>Le défi des 47</b>Le premier qui complète son passeport est invité à l'affinage d'un Comté.</div><div><b>Le réseau de fromagers</b>Chaque boutique partenaire devient une « station » qui tamponne.</div><div><b>Le salon</b>Un passeport distribué au Salon de l'agriculture, stand par stand.</div></div>
+ <button type="button" class="jaime" aria-pressed="false">J'aime cette piste</button>
+</section>
+
+<!-- PISTE 8 -->
+<section class="piste" id="piste-8">
+ <div class="piste-tete"><div><div class="sur"><i style="background:var(--l-pers)"></i>Piste 8 · inspirée de Top Trumps, du jeu des 7 familles</div><h2>Sept familles</h2><p class="signature">« Dans la famille Persillée, je voudrais le Roquefort. »</p></div></div>
+ <p>Sept lignes, sept familles : le plan a déjà la structure d'un jeu de cartes. Chaque fromage est une carte avec son dessin, sa famille, son rang dans la ligne et ses cinq notes de goût, qu'on peut comparer comme à la bataille. Le site garde le plan ; les cartes servent aux posts, au jeu papier et aux animations en boutique.</p>
+ <div class="planches">
+  <div class="planche"><div class="jeu" data-role="cartes"></div><p class="leg">Cartes générées depuis les données : rang dans la ligne, lait, profil de goût sur 4.</p></div>
+  <div class="pile">
+   <div class="planche"><div class="post" style="background:#2b2f3a;display:grid;place-items:center"><div data-role="duel" class="duel"></div><div class="bulle" style="background:#fbf7ee;color:#1d1a16">Duel : Roquefort ou Munster ?<small>Post LinkedIn · on compare le piquant</small></div></div></div>
+   <div class="planche"><p class="leg" style="border:0">Sur le site : la fiche d'un fromage prend la forme de sa carte. Un mode « bataille » tire deux cartes au hasard et compare un axe.</p></div>
+  </div>
+ </div>
+ <div class="coups"><div><b>Le duel du lundi</b>Deux fromages, un axe, les commentaires votent.</div><div><b>Le jeu imprimé</b>47 cartes, offert aux clients d'un fromager ou vendu en boutique.</div><div><b>Pour les écoles du goût</b>Le jeu des 7 familles pour apprendre les familles de fromages.</div></div>
+ <button type="button" class="jaime" aria-pressed="false">J'aime cette piste</button>
+</section>
+
+<!-- PISTE 9 -->
+<section class="piste" id="piste-9">
+ <div class="piste-tete"><div><div class="sur"><i style="background:var(--l-pc)"></i>Piste 9 · inspirée des affiches PLM de Roger Broders, de Gissen</div><h2>Affiche de voyage</h2><p class="signature">« Prenez la ligne des alpages. »</p></div></div>
+ <p>Chaque ligne a son paysage et son affiche, en aplats de couleur comme les affiches de chemin de fer des années 1920 : alpages pour la Pressée cuite, causses et caves pour la Persillée, bocage pour la Croûte fleurie. Le plan reste l'outil ; les affiches donnent envie de partir et se vendent à l'unité ou en série de sept.</p>
+ <div class="planches">
+  <div class="planche"><div class="affiches" data-role="affiches"></div><p class="leg">Paysages dessinés en SVG, stations et couleurs tirées du réseau. Esquisses.</p></div>
+  <div class="pile">
+   <div class="planche"><p class="leg" style="border:0">Sur le site : en tête de chaque ligne, son affiche. La page de présentation s'ouvre sur les sept affiches côte à côte. Ton : le voyage, la carte postale, sans nostalgie appuyée.</p></div>
+   <div class="planche"><p class="leg" style="border:0">Point de vigilance : ce style est très repris par les affichistes d'aujourd'hui. La différence vient des vrais fromages, des vrais terroirs et du plan de métro en bas de chaque affiche.</p></div>
+  </div>
+ </div>
+ <div class="coups"><div><b>La série des 7</b>Une affiche par ligne, publiée une par semaine.</div><div><b>Pour les offices de tourisme</b>L'affiche de leur ligne, aux couleurs du réseau.</div><div><b>La carte postale</b>Glissée dans les colis des fromagers en vente en ligne.</div></div>
+ <button type="button" class="jaime" aria-pressed="false">J'aime cette piste</button>
+</section>
+
+<!-- PISTE 10 -->
+<section class="piste" id="piste-10">
+ <div class="piste-tete"><div><div class="sur"><i style="background:var(--l-frais)"></i>Piste 10 · inspirée de Mini Metro, Vignelli</div><h2>Plan vivant</h2><p class="signature">« Reliez le Roquefort au Beaufort. »</p></div></div>
+ <p>Le plan sur fond nuit, épuré à l'extrême : traits épais, pastilles blanches, aucun décor. Les lignes se dessinent à l'ouverture, une par une. Un petit jeu propose de relier deux fromages en passant par le moins de stations, et la solution du réseau s'affiche ensuite avec ses correspondances expliquées. L'itinéraire, qui existe déjà dans l'app, devient le cœur du partage.</p>
+ <div class="planches">
+  <div class="planche"><div class="vivant" data-role="vivant"></div><p class="leg">Le plan schématique actuel, sur fond nuit, avec le tracé animé (cliquer pour rejouer).</p></div>
+  <div class="pile">
+   <div class="planche"><div class="defi"><span class="defi-sur">Défi du jour</span><b>Roquefort → Beaufort</b><span>Votre trajet : 11 stations</span><span>Le meilleur : <strong>10 stations, 2 correspondances</strong></span><span class="defi-pied">Le métro des fromages</span></div></div>
+   <div class="planche"><p class="leg" style="border:0">Sur le site : le défi du jour en tête, le score à partager en image. Animation courte, coupée si le visiteur préfère réduire les mouvements.</p></div>
+  </div>
+ </div>
+ <div class="coups"><div><b>Le défi du jour</b>Deux fromages chaque matin, un score à poster.</div><div><b>La vidéo de 8 s</b>Le plan qui se dessine : déjà prête dans le kit de partage.</div><div><b>Le mode nuit</b>Le même plan en fond d'écran de téléphone.</div></div>
+ <button type="button" class="jaime" aria-pressed="false">J'aime cette piste</button>
+</section>
+
+<section id="comparatif">
+ <div class="sur"><i></i>Notre appréciation</div>
+ <h2>Les dix pistes côte à côte</h2>
+ <p>Les pistes se combinent. Une identité principale (1 ou 6) pour le plan et le site, une mécanique de partage (5, 7 ou 10), et un format de posts réguliers (2, 4, 8 ou 9).</p>
+ <div class="defile"><table class="comparatif">
+  <thead><tr><th></th><th>1 · Ligne directe</th><th>2 · Étiquettes</th><th>3 · Carte murale</th><th>4 · Bandeau de ligne</th><th>5 · Ta station</th><th>6 · La meule</th><th>7 · Passeport</th><th>8 · Sept familles</th><th>9 · Affiche de voyage</th><th>10 · Plan vivant</th></tr></thead>
+  <tbody>
+   <tr><th>Rôle</th><td>Identité principale</td><td>Posts</td><td>Temps fort</td><td>Posts</td><td>Partage</td><td>Identité principale</td><td>Partage, hors écran</td><td>Posts, jeu papier</td><td>Posts, affiches</td><td>Partage</td></tr>
+   <tr><th>Compris en une seconde</th><td class="points">●●●</td><td class="points">●●○</td><td class="points">●●○</td><td class="points">●●●</td><td class="points">●●○</td><td class="points">●●○</td><td class="points">●●●</td><td class="points">●●●</td><td class="points">●●●</td><td class="points">●●○</td></tr>
+   <tr><th>Partage spontané</th><td class="points">●●○</td><td class="points">●●○</td><td class="points">●○○</td><td class="points">●●○</td><td class="points">●●●</td><td class="points">●●○</td><td class="points">●●●</td><td class="points">●●○</td><td class="points">●●○</td><td class="points">●●●</td></tr>
+   <tr><th>Crédibilité auprès des fromagers</th><td class="points">●●●</td><td class="points">●●●</td><td class="points">●●○</td><td class="points">●●●</td><td class="points">●○○</td><td class="points">●●○</td><td class="points">●●●</td><td class="points">●●○</td><td class="points">●●○</td><td class="points">●○○</td></tr>
+   <tr><th>Travail restant</th><td>Desserrer les Alpes, 2 jours</td><td>Générateur d'étiquettes, 1 jour</td><td>Habillage, ½ jour</td><td>7 bandeaux, ½ jour</td><td>Carte image à générer, 2 jours</td><td>Moteur de placement en cercle, 2 jours</td><td>Tampons, 1 jour ; réseau de fromagers à monter</td><td>47 cartes, 1 jour ; impression à chiffrer</td><td>7 paysages dessinés, 3 jours</td><td>Animation et défi, 2 jours</td></tr>
+   <tr><th>Temps de publication</th><td>Un post fort, puis les zooms</td><td>47 posts, régulier</td><td>Un temps fort (rentrée)</td><td>7 posts</td><td>Continu, porté par les visiteurs</td><td>Un post fort</td><td>Continu, porté par les fromagers</td><td>Un duel par semaine</td><td>7 posts</td><td>Un défi par jour</td></tr>
+  </tbody>
+ </table></div>
+</section>
+
+<section id="suite">
+ <div class="sur"><i></i>Pour en discuter</div>
+ <h2>La suite</h2>
+ <div class="suite">
+  <div><b>1. Choisir</b><br>Une piste principale et, si l'envie est là, une piste d'appoint pour les posts.</div>
+  <div><b>2. Appliquer</b><br>Plan, app, page de présentation et kit LinkedIn repris dans la piste retenue.</div>
+  <div><b>3. Montrer</b><br>Un lien privé à envoyer à 2 ou 3 fromagers ou interprofessions pour un premier retour.</div>
+ </div>
+ <div class="questions" style="margin-top:1.4rem">
+  <label><input type="checkbox" id="q1"> Le plan principal sur la vraie France (piste 1) ou schématique ?</label>
+  <label><input type="checkbox" id="q2"> Les dessins de fromages sur le plan lui-même, ou seulement dans les fiches ?</label>
+  <label><input type="checkbox" id="q3"> Étendre aux fromages IGP et aux autres fromages de France après les 47 AOP ?</label>
+  <label><input type="checkbox" id="q4"> Une affiche imprimée à vendre, ou un objet gratuit de démonstration ?</label>
+  <label><input type="checkbox" id="q5"> Un plan rond (piste 6) plutôt que posé sur la France (piste 1) pour la vue téléphone ?</label>
+  <label><input type="checkbox" id="q6"> Des objets papier (passeport, cartes, affiches) à proposer aux fromagers, ou rester 100 % en ligne ?</label>
+ </div>
+</section>
+
+<footer>
+ <p>Document de travail privé et confidentiel, non indexé. Les images de marques et d'œuvres tierces sont reproduites à titre de citation, avec leur crédit, et restent la propriété de leurs auteurs. Les chiffres viennent des sources citées sous chaque cas. Plans et dessins de fromages : générés par le projet depuis les données INAO (Licence Ouverte 2.0) et les contours Etalab (© contributeurs OpenStreetMap, ODbL). Police Overpass (SIL OFL 1.1).</p>
+</footer>
+</div>
+
+<script type="module">
+const [donnees, reseau] = await Promise.all(['../app/data/aop.json', '../app/data/reseau.json'].map((u) => fetch(u).then((r) => r.json())));
+const aop = Object.fromEntries(donnees.aop.map((a) => [a.slug, a]));
+const C = { chevre: '#5c8c2e', 'pressee-non-cuite': '#c77a0a', persillee: '#2f6db5', 'croute-lavee': '#c4462c', 'croute-fleurie': '#8e6bb8', 'pressee-cuite': '#8f6214', frais: '#2b8a8c' };
+const N = { chevre: 'Chèvre', 'pressee-non-cuite': 'Pressée non cuite', persillee: 'Persillée', 'croute-lavee': 'Croûte lavée', 'croute-fleurie': 'Croûte fleurie', 'pressee-cuite': 'Pressée cuite', frais: 'Frais' };
+const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
+const ordre = reseau.lignes.flatMap((l) => l.stations);
+
+// étiquette ronde de boîte à fromage
+function etiquette(slug, i) {
+  const a = aop[slug], c = C[a.ligne.valeur], id = `arc-${slug}-${i}`;
+  const lait = a.lait.valeur.join(' & ').toUpperCase();
+  return `<svg viewBox="0 0 200 200" role="img" aria-label="Étiquette ${esc(a.nom.valeur)}">
+   <defs><path id="${id}" d="M30 100a70 70 0 1 1 140 0"/><path id="${id}b" d="M26 102a74 74 0 0 0 148 0"/></defs>
+   <circle cx="100" cy="100" r="96" fill="${c}"/><circle cx="100" cy="100" r="88" fill="#fbf4e2" stroke="#1d1a16" stroke-width="1.5"/>
+   <circle cx="100" cy="100" r="58" fill="none" stroke="${c}" stroke-width="1.5" stroke-dasharray="2 3"/>
+   <text font-family="Overpass" font-weight="800" font-size="${a.nom.valeur.length > 18 ? 12 : 15}" letter-spacing="1.5" fill="#1d1a16"><textPath href="#${id}" startOffset="50%" text-anchor="middle">${esc(a.nom.valeur.toUpperCase())}</textPath></text>
+   <text font-family="Overpass" font-weight="800" font-size="9.5" letter-spacing="1.6" fill="${c}"><textPath href="#${id}b" startOffset="50%" text-anchor="middle">LAIT DE ${esc(lait)} · AOP</textPath></text>
+   <image href="../app/pictos/${slug}.svg" x="60" y="56" width="80" height="67"/>
+   <text x="100" y="140" text-anchor="middle" font-family="Overpass" font-weight="800" font-size="11" letter-spacing="1" fill="#1d1a16">N° ${ordre.indexOf(slug) + 1} / 47</text></svg>`;
+}
+document.querySelector('[data-role=etiquettes]').innerHTML = ['camembert-de-normandie', 'roquefort', 'comte', 'crottin-de-chavignol', 'munster', 'brocciu', 'saint-nectaire', 'valencay'].map(etiquette).join('');
+document.querySelector('[data-role=etiquette-post]').innerHTML = etiquette('comte', 99);
+
+// nom coupé en deux lignes au milieu (par les espaces) quand il est long
+const coupe = (t) => { if (t.length < 14) return [t]; const m = t.split(' '); let best = [t], ecart = 1e9; for (let i = 1; i < m.length; i++) { const a = m.slice(0, i).join(' '), b = m.slice(i).join(' '), e = Math.abs(a.length - b.length); if (e < ecart) { ecart = e; best = [a, b]; } } return best; };
+// bandeau de ligne : stations régulières, dessin du fromage au-dessus, nom en dessous
+for (const el of document.querySelectorAll('[data-role=bandeau]')) {
+  const l = reseau.lignes.find((x) => x.id === el.dataset.ligne), c = C[l.id], n = l.stations.length, W = 1000, pas = (W - 160) / (n - 1);
+  const corr = new Set(reseau.correspondances.flatMap((k) => [k.a, k.b]));
+  let s = `<svg viewBox="0 0 ${W} 200" role="img" aria-label="Bandeau de la ligne ${N[l.id]}"><rect x="0" y="0" width="76" height="200" fill="${c}"/><text x="38" y="92" fill="#fff" font-family="Overpass" font-weight="800" font-size="13" text-anchor="middle">LIGNE</text><text x="38" y="112" fill="#fff" font-family="Overpass" font-weight="800" font-size="11" text-anchor="middle">${esc(N[l.id].toUpperCase().split(' ')[0])}</text>`;
+  s += `<line x1="100" y1="120" x2="${100 + pas * (n - 1)}" y2="120" stroke="${c}" stroke-width="10" stroke-linecap="round"/>`;
+  l.stations.forEach((st, k) => {
+    const x = 100 + k * pas;
+    s += `<image href="../app/pictos/${st}.svg" x="${x - 36}" y="40" width="72" height="60"/><circle cx="${x}" cy="120" r="9" fill="#fff" stroke="${corr.has(st) ? '#1d1a16' : c}" stroke-width="4"/><text x="${x}" y="150" text-anchor="middle" font-family="Overpass" font-weight="600" font-size="12" fill="#1d1a16">${coupe(aop[st].nom.valeur).map((t, i) => `<tspan x="${x}" dy="${i ? 14 : 0}">${esc(t)}</tspan>`).join('')}</text>`;
+  });
+  el.innerHTML = s + '</svg>';
+}
+
+// carte murale : le plan schématique actuel, recoloré
+const murale = document.querySelector('[data-role=murale]');
+murale.innerHTML = await fetch('../app/plan/plan-autonome.svg').then((r) => r.text());
+const sv = murale.querySelector('svg');
+sv.removeAttribute('width'); sv.removeAttribute('height');
+const sty = document.createElementNS('http://www.w3.org/2000/svg', 'style');
+sty.textContent = ['rect{fill:#f3ead2!important}', '[data-ligne=chevre]{--c:#6d7f3e}', '[data-ligne=pressee-non-cuite]{--c:#b07a2e}', '[data-ligne=persillee]{--c:#4d6c8c}', '[data-ligne=croute-lavee]{--c:#a3503a}', '[data-ligne=croute-fleurie]{--c:#7d6690}', '[data-ligne=pressee-cuite]{--c:#7f6232}', '[data-ligne=frais]{--c:#4f7f7a}', '.nom{font-family:"Iowan Old Style",Palatino,Georgia,serif!important;font-style:italic;stroke:#f3ead2!important}', '.repere{fill:#f3ead2!important}', '.liaison-interieur{stroke:#f3ead2!important}'].map((r) => `.murale ${r}`).join('');
+// le style d'un SVG en ligne s'applique à toute la page : chaque règle est limitée à la carte murale
+sv.prepend(sty);
+document.querySelector('[data-role=murale-legende]').innerHTML = reseau.lignes.map((l) => `<li>${N[l.id]} — ${l.stations.length} stations</li>`).join('');
+
+// cartes « Ta station »
+const story = (slug, fond) => {
+  const a = aop[slug], c = C[a.ligne.valeur];
+  const k = reseau.correspondances.find((x) => x.a === slug || x.b === slug);
+  const ax = [['fermete', 'Fermeté'], ['lactique', 'Lactique'], ['fruite_noisette', 'Fruité, noisette'], ['affine_animal', 'Affiné, animal'], ['piquant_sale', 'Piquant, salé']];
+  return `<div class="story" style="background:${fond}"><span class="num">Ma station</span><span class="gros">${esc(a.nom.valeur)}</span><span style="color:${c};font:800 .9rem Overpass">Ligne ${esc(N[a.ligne.valeur])}</span><img src="../app/pictos/${slug}.svg" alt="" width="120" height="100"><div class="axes" style="color:${c}">${ax.map(([x, t]) => `<span><em style="color:#1d1a16;font-style:normal">${t}</em><b style="width:${(a.profil_gout.valeur[x] / 4) * 100 || 4}%"></b></span>`).join('')}</div>${k ? `<span style="font-size:.78rem">Correspondance : <b>${esc(aop[k.a === slug ? k.b : k.a].nom.valeur)}</b></span>` : ''}<span class="pied"><span>Le métro des fromages</span><span>47 AOP</span></span></div>`;
+};
+document.querySelector('[data-role=stories]').innerHTML = story('comte', '#f6e7c8') + story('roquefort', '#e3ebf3');
+
+const nom = (s) => aop[s].nom.valeur;
+const val = (s, k) => aop[s].profil_gout.valeur[k] ?? 0;
+
+// P6 la meule : secteur = ligne, anneau = intensité (affiné-animal + piquant-salé)
+function meule(petit) {
+  const W = 640, cx = W / 2, cy = W / 2, R0 = 58, pasR = 30, total = 47;
+  const intens = (s) => val(s, 'affine_animal') + val(s, 'piquant_sale');
+  let a0 = -Math.PI / 2, s = `<svg viewBox="0 0 ${W} ${W}" role="img" aria-label="Plan rond des 47 fromages, du plus doux au centre au plus corsé sur le bord">`;
+  s += `<circle cx="${cx}" cy="${cy}" r="306" fill="#d9a441"/><circle cx="${cx}" cy="${cy}" r="292" fill="#fbecc4"/>`;
+  for (let k = 1; k <= 8; k++) s += `<circle cx="${cx}" cy="${cy}" r="${R0 + k * pasR}" fill="none" stroke="#e3cf9f" stroke-width="1" ${k % 2 ? 'stroke-dasharray="3 4"' : ''}/>`;
+  const pos = {};
+  for (const l of reseau.lignes) {
+    const span = (2 * Math.PI * l.stations.length) / total, c = C[l.id];
+    const tri = [...l.stations].sort((x, y) => intens(x) - intens(y));
+    s += `<line x1="${cx}" y1="${cy}" x2="${cx + 292 * Math.cos(a0)}" y2="${cy + 292 * Math.sin(a0)}" stroke="#e3cf9f" stroke-width="1.5"/>`;
+    const pts = tri.map((st, k) => { const a = a0 + span * (k + .5) / tri.length, r = R0 + 12 + intens(st) * pasR; return pos[st] = [cx + r * Math.cos(a), cy + r * Math.sin(a), a]; });
+    s += `<path d="M${cx} ${cy}L${pts.map((p) => p.slice(0, 2).map((v) => v.toFixed(1)).join(' ')).join('L')}" fill="none" stroke="${c}" stroke-width="${petit ? 7 : 6}" stroke-linejoin="round" stroke-linecap="round"/>`;
+    const am = a0 + span / 2;
+    if (!petit) s += `<text x="${cx + 278 * Math.cos(am)}" y="${cy + 278 * Math.sin(am)}" text-anchor="middle" dominant-baseline="middle" font-family="Overpass" font-weight="800" font-size="11" letter-spacing="1" fill="${c}" transform="rotate(${(am * 180 / Math.PI + 90 + (Math.sin(am) > 0 ? 180 : 0)).toFixed(1)} ${cx + 278 * Math.cos(am)} ${cy + 278 * Math.sin(am)})">${esc(N[l.id].toUpperCase())}</text>`;
+    a0 += span;
+  }
+  for (const [st, [x, y, a]] of Object.entries(pos)) {
+    s += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${petit ? 6 : 5}" fill="#fff" stroke="#1d1a16" stroke-width="2"/>`;
+    if (!petit) { const d = Math.cos(a) >= 0, deg = a * 180 / Math.PI + (d ? 0 : 180); s += `<text x="${x.toFixed(1)}" y="${y.toFixed(1)}" dx="${d ? 8 : -8}" dominant-baseline="middle" text-anchor="${d ? 'start' : 'end'}" font-family="Overpass" font-weight="600" font-size="8.5" fill="#1d1a16" transform="rotate(${deg.toFixed(1)} ${x.toFixed(1)} ${y.toFixed(1)})">${esc(nom(st))}</text>`; }
+  }
+  s += `<circle cx="${cx}" cy="${cy}" r="30" fill="#1d1a16"/><text x="${cx}" y="${cy + 4}" text-anchor="middle" font-family="Overpass" font-weight="800" font-size="12" fill="#fbecc4">DOUX</text>`;
+  if (!petit) s += `<text x="${cx}" y="${cy - 300}" text-anchor="middle" font-family="Overpass" font-weight="800" font-size="10" letter-spacing="2" fill="#fbecc4">CORSÉ</text>`;
+  return s + '</svg>';
+}
+document.querySelector('[data-role=meule]').innerHTML = meule(false);
+document.querySelector('[data-role=meule-post]').innerHTML = meule(true);
+
+// P7 tampons de passeport
+const LAIT = { vache: 'VACHE', chevre: 'CHÈVRE', brebis: 'BREBIS' };
+function tampon(slug, rot) {
+  const a = aop[slug], c = C[a.ligne.valeur], id = `t-${slug}-${rot}`, j = a.affinage.valeur?.duree_min_jours;
+  const lait = a.lait.valeur.map((x) => LAIT[x] || x.toUpperCase()).join(' · ');
+  return `<svg viewBox="0 0 200 200" role="img" aria-label="Tampon ${esc(a.nom.valeur)}"><g transform="rotate(${rot} 100 100)" fill="none" stroke="${c}" opacity=".85">
+   <defs><path id="${id}" d="M28 100a72 72 0 1 1 144 0"/><path id="${id}b" d="M24 100a76 76 0 0 0 152 0"/></defs>
+   <circle cx="100" cy="100" r="90" stroke-width="4"/><circle cx="100" cy="100" r="82" stroke-width="1.5"/><circle cx="100" cy="100" r="50" stroke-width="1.5"/>
+   <text fill="${c}" stroke="none" font-family="Overpass" font-weight="800" font-size="${a.nom.valeur.length > 18 ? 11 : 14}" letter-spacing="1.5"><textPath href="#${id}" startOffset="50%" text-anchor="middle">${esc(a.nom.valeur.toUpperCase())}</textPath></text>
+   <text fill="${c}" stroke="none" font-family="Overpass" font-weight="800" font-size="10" letter-spacing="2"><textPath href="#${id}b" startOffset="50%" text-anchor="middle">LIGNE ${esc(N[a.ligne.valeur].toUpperCase())}</textPath></text>
+   <text x="100" y="92" fill="${c}" stroke="none" text-anchor="middle" font-family="Overpass" font-weight="800" font-size="12">${lait}</text>
+   <text x="100" y="112" fill="${c}" stroke="none" text-anchor="middle" font-family="Overpass" font-weight="800" font-size="${j ? 15 : 12}">${j ? `${j} J MINI` : 'AOP'}</text>
+   <text x="100" y="128" fill="${c}" stroke="none" text-anchor="middle" font-family="Overpass" font-weight="600" font-size="8" letter-spacing="1">AFFINAGE</text></g></svg>`;
+}
+document.querySelector('[data-role=passeport]').innerHTML = [['roquefort', -8], ['beaufort', 6], ['epoisses', -3], ['crottin-de-chavignol', 11], ['brie-de-meaux', -14], ['ossau-iraty', 4]].map(([s, r]) => tampon(s, r)).join('');
+document.querySelector('[data-role=tampon-post]').innerHTML = tampon('beaufort', -6);
+
+// P8 cartes à jouer des 7 familles
+const AXES = [['fermete', 'Fermeté'], ['lactique', 'Lactique'], ['fruite_noisette', 'Fruité, noisette'], ['affine_animal', 'Affiné, animal'], ['piquant_sale', 'Piquant, salé']];
+function carte(slug) {
+  const a = aop[slug], c = C[a.ligne.valeur], l = reseau.lignes.find((x) => x.id === a.ligne.valeur), rang = l.stations.indexOf(slug) + 1;
+  let s = `<svg viewBox="0 0 250 350" role="img" aria-label="Carte ${esc(a.nom.valeur)}"><rect x="1" y="1" width="248" height="348" rx="16" fill="#fbf7ee" stroke="#1d1a16" stroke-width="2"/>`;
+  s += `<rect x="10" y="10" width="230" height="44" rx="9" fill="${c}"/><text x="22" y="30" fill="#fff" font-family="Overpass" font-weight="800" font-size="10" letter-spacing="1.5">FAMILLE</text><text x="22" y="46" fill="#fff" font-family="Overpass" font-weight="800" font-size="15">${esc(N[l.id])}</text><text x="228" y="42" text-anchor="end" fill="#fff" font-family="Overpass" font-weight="800" font-size="18">${rang}/${l.stations.length}</text>`;
+  s += `<rect x="10" y="62" width="230" height="122" rx="8" fill="${c}" opacity=".12"/><image href="../app/pictos/${slug}.svg" x="55" y="66" width="140" height="116"/>`;
+  s += `<text x="125" y="210" text-anchor="middle" font-family="Overpass" font-weight="800" font-size="${a.nom.valeur.length > 18 ? 15 : 19}" fill="#1d1a16">${esc(a.nom.valeur)}</text>`;
+  AXES.forEach(([k, t], i) => { const y = 234 + i * 21, v = val(slug, k); s += `<text x="18" y="${y + 9}" font-family="Overpass" font-weight="600" font-size="11" fill="#1d1a16">${t}</text>${[0, 1, 2, 3].map((n) => `<rect x="${150 + n * 21}" y="${y}" width="17" height="11" rx="3" fill="${n < v ? c : '#e6dccb'}"/>`).join('')}`; });
+  return s + '</svg>';
+}
+document.querySelector('[data-role=cartes]').innerHTML = ['roquefort', 'comte', 'munster', 'valencay'].map(carte).join('');
+document.querySelector('[data-role=duel]').innerHTML = carte('roquefort') + carte('munster');
+
+// P9 affiches de voyage en aplats
+function affiche(ligne, titre, sousTitre, paysage, ciel) {
+  const l = reseau.lignes.find((x) => x.id === ligne), c = C[ligne];
+  let s = `<svg viewBox="0 0 300 420" role="img" aria-label="Affiche ${esc(titre)}"><rect width="300" height="420" fill="${ciel[0]}"/><rect y="70" width="300" height="80" fill="${ciel[1]}"/><circle cx="222" cy="92" r="26" fill="#fff4cf"/>`;
+  s += paysage;
+  s += `<rect y="318" width="300" height="102" fill="#1d1a16"/><text x="18" y="52" fill="#1d1a16" font-family="Overpass" font-weight="800" font-size="40" letter-spacing="-1">${esc(titre)}</text>`;
+  s += `<text x="18" y="344" fill="#fbf7ee" font-family="Overpass" font-weight="800" font-size="11" letter-spacing="2">${esc(sousTitre)}</text>`;
+  const n = l.stations.length, pas = 264 / (n - 1);
+  s += `<line x1="18" y1="372" x2="282" y2="372" stroke="${c}" stroke-width="7" stroke-linecap="round"/>`;
+  l.stations.forEach((st, k) => { s += `<circle cx="${18 + k * pas}" cy="372" r="4.5" fill="#fff" stroke="${c}" stroke-width="2.5"/>`; });
+  s += `<text x="18" y="400" fill="#fbf7ee" opacity=".75" font-family="Overpass" font-weight="600" font-size="9.5">${esc(l.stations.map(nom).reduce((t, x) => (t.length + x.length < 42 ? (t ? t + ' · ' : '') + x : t), ''))}${n > 2 ? ' …' : ''}</text>`;
+  return s + '</svg>';
+}
+const alpes = `<polygon points="0,250 70,120 130,220 185,105 260,215 300,170 300,320 0,320" fill="#5b7fa6"/><polygon points="70,120 88,154 58,150" fill="#fff"/><polygon points="185,105 207,145 168,140" fill="#fff"/><path d="M0 262 Q80 232 160 258 T300 248 V320 H0Z" fill="#7aa64a"/><path d="M0 290 Q120 266 300 288 V320 H0Z" fill="#4f7f2f"/><g fill="#8f6214"><rect x="210" y="262" width="34" height="20"/><polygon points="204,264 227,246 250,264" fill="#5e3a19"/></g><image href="../app/pictos/beaufort.svg" x="26" y="232" width="110" height="92"/>`;
+const causses = `<polygon points="0,168 120,160 150,172 300,166 300,320 0,320" fill="#b9a37a"/><polygon points="0,168 120,160 150,172 300,166 300,184 0,186" fill="#9c8660"/><g stroke="#8a7350" stroke-width="2">${[20, 55, 95, 140, 190, 235, 275].map((x) => `<line x1="${x}" y1="186" x2="${x + 6}" y2="262"/>`).join('')}</g><path d="M0 262 Q150 236 300 266 V320 H0Z" fill="#6f8a55"/><path d="M40 262 a22 26 0 0 1 44 0z" fill="#3b2a1a"/><image href="../app/pictos/roquefort.svg" x="160" y="222" width="116" height="96"/>`;
+document.querySelector('[data-role=affiches]').innerHTML = affiche('pressee-cuite', 'ALPAGES', 'LIGNE PRESSÉE CUITE · 3 STATIONS', alpes, ['#f3d9a4', '#f6e4bd']) + affiche('persillee', 'CAUSSES', 'LIGNE PERSILLÉE · 7 STATIONS', causses, ['#a9c9dc', '#c8dce6']);
+
+// P10 plan vivant : le plan sur fond nuit, tracé animé
+const vivant = document.querySelector('[data-role=vivant]');
+vivant.innerHTML = await fetch('../app/plan/plan-autonome.svg').then((r) => r.text());
+const sv2 = vivant.querySelector('svg');
+sv2.removeAttribute('width'); sv2.removeAttribute('height');
+const sty2 = document.createElementNS('http://www.w3.org/2000/svg', 'style');
+sty2.textContent = ['rect{fill:#14161b!important}', '.nom{fill:#f4f1ea!important;stroke:#14161b!important}', '.repere{fill:#14161b!important;stroke:#f4f1ea!important}', '.liaison{stroke:#f4f1ea!important}', '.liaison-interieur{stroke:#14161b!important}', 'text:not(.nom){fill:#f4f1ea!important}', '.trace{stroke-dasharray:1;stroke-dashoffset:1}', '.anime .trace{animation:trace 1.6s ease-out forwards}'].map((r) => r.startsWith('.anime') ? `.vivant${r}` : `.vivant ${r}`).join('') + '@keyframes trace{to{stroke-dashoffset:0}}@media (prefers-reduced-motion:reduce){.vivant .trace{stroke-dasharray:none}}';
+sv2.prepend(sty2);
+sv2.querySelectorAll('.trace').forEach((p, i) => { p.setAttribute('pathLength', '1'); p.style.animationDelay = `${i * .35}s`; });
+const rejouer = () => { vivant.classList.remove('anime'); void vivant.offsetWidth; vivant.classList.add('anime'); };
+new IntersectionObserver((e, o) => { if (e[0].isIntersecting) { rejouer(); o.disconnect(); } }, { threshold: .3 }).observe(vivant);
+vivant.addEventListener('click', rejouer);
+
+for (const b of document.querySelectorAll('.jaime')) b.addEventListener('click', () => b.setAttribute('aria-pressed', String(b.getAttribute('aria-pressed') !== 'true')));
+</script>
+</body>
+</html>

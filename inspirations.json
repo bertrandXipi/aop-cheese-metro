@@ -1,0 +1,10 @@
+{
+ "date": "2026-10-27",
+ "regle": "Inspirations seulement : rien n'est repris (code, texte, visuel, géométrie, police, logo). G16.",
+ "inspirations": [
+  {"nom": "Plans de métro schématiques (tradition Harry Beck, Londres 1933)", "nature": "inspiration", "ce_qui_est_retenu": "principe du schéma : angles à 45 et 90 degrés, stations régulières, couleur par ligne, correspondances", "ce_qui_n_est_pas_repris": "aucune géométrie de réseau réel, aucune police d'opérateur (Johnston, Parisine…), aucun logo ni pictogramme d'opérateur"},
+  {"nom": "Cartes thématiques « metro map » de sujets non ferroviaires (affiches de vulgarisation)", "nature": "inspiration", "ce_qui_est_retenu": "idée de détourner le plan de métro pour classer un domaine", "ce_qui_n_est_pas_repris": "aucun visuel, texte ni découpage repris d'une affiche existante"},
+  {"nom": "Cartes de l'INAO et des interprofessions fromagères", "nature": "inspiration", "ce_qui_est_retenu": "lecture par aire géographique d'appellation", "ce_qui_n_est_pas_repris": "aucun fond, style ni pictogramme ; seules les données ouvertes de l'INAO sont utilisées, sous leur licence"},
+  {"nom": "~/Sites/carte-aop-fromages", "nature": "inspiration", "ce_qui_est_retenu": "données ouvertes recopiées et tracées (donnees/origine.json)", "ce_qui_n_est_pas_repris": "ni le socle propriétaire public/latrace, ni styles ou clé MapTiler, ni scripts de déploiement"}
+ ]
+}

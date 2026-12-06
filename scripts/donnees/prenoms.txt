@@ -1,0 +1,33 @@
+# Prénoms courants (France, Pays basque, Corse, Savoie, Alsace) servant à repérer un nom de personne
+# dans le nom d'un producteur. Liste établie par le projet ; un mot présent ici, hors « Saint X », masque le nom.
+# Un prénom par ligne, sans accents ni casse (comparaison normalisée).
+aaron abel adam adele adeline adrien agathe agnes aime aimee alain alban albert alexandra alexandre alexis alfred alice aline alix amandine amaury ambre amelie anais andre andrea andree ange angel angele angelique anne annabelle annick annie anthony antoine antonin apolline armand arnaud arthur audrey augustin aurelie aurelien axel aymeric
+baptiste barbara basile bastien beatrice benedicte benjamin benoit bernadette bernard bertrand blandine boris brigitte bruno
+camille capucine carine carole caroline catherine cecile cedric celine chantal charles charlene charlotte chloe christel christian christiane christine christophe claire clara claude claudine clement clementine colette coline corentin corinne cyril cyrille
+damien daniel danielle david delphine denis denise didier dominique dorian
+edith edmond edouard elisa elisabeth elise elodie eloi eloise emeline emile emilie emma emmanuel emmanuelle eric erwan estelle etienne eugene eva evelyne
+fabien fabienne fabrice fanny felix fernand fernande flavie florence florent florian francine francis francois francoise franck frederic frederique
+gabriel gabrielle gaelle gael gaetan garance gaston genevieve georges gerald gerard germaine gilbert gilles ginette gisele gregoire gregory guillaume guy guylaine
+helene henri herve hubert hugo hugues
+isabelle
+jacqueline jacques james jean jeanne jeannine jeremie jeremy jerome joel joelle johan jonathan jordan joseph josephine josette josiane jules julia julie julien juliette justine
+karine kevin
+laetitia laura laure laurence laurent lea leo leon leonie lionel lisa loic louis louise luc lucas lucie lucien lucienne ludovic lydie
+madeleine maelle magali manon manuel marc marcel marcelle margaux margot marguerite maria marianne marie marielle marine marion marius marthe martine mathias mathieu mathilde matthieu maud maurice maxime melanie michel michele micheline mickael mireille monique morgane muriel myriam
+nadege nadine nathalie nicolas nicole noel noelle
+odette odile olivia olivier
+pascal pascale patrice patricia patrick paul paule pauline perrine philippe pierre pierrette
+quentin
+rachel raphael raymond regine regis remi remy renaud rene renee richard robert roger roland romain romane rose roselyne
+sabine sabrina samuel sandra sandrine sarah sebastien serge severine simon simone solange sophie stephane stephanie suzanne sylvain sylvestre sylvie
+theo therese thibault thibaut thierry thomas timothee tristan
+valentin valerie vanessa veronique victor victoire vincent virginie vivien vivienne
+xavier
+yann yannick yoann yves yvette yvonne
+zoe
+# Pays basque
+battitu beñat benat ellande eneko gaizka iban iker ixabel jon kattalin maite manex mikel peio pantxika ramuntxo xabi xabier xan txomin ttotte
+# Corse
+antone ghjuvan ghjuvanni ghjuvanna ghjiseppu ghjacumu paulu petru santu marcu mattea anghjula dumenicu francescu
+# Compléments relevés à la relecture des listes (2026-10-26)
+norbert magaly rudi harold denys emilien rens mimi albane alexia alois anatole annelise armelle aude bastienne berangere bernadette carla cassandre celestin clotilde cyprien diane edwige eliane eloane enzo ernest esther eugenie evan fabiola firmin flore gael gautier gaspard gerome gervais ghislain ghislaine gustave hector heloise hortense irene jacky jean-claude jean-luc jean-marc jean-pierre jessica jocelyne joris josselin judith killian lilian lina loris lou louna lucile ludivine lydia maeva mael marcel marina maryse mathis maxence melissa michael mylene nadia naomi nathan nelly noah oceane octave odon pacome paolo pierrick prosper rodolphe romuald rosalie ruth salome sacha sebastienne serena solene stanislas sybille tanguy tiphaine titouan ulysse urbain valery vianney victorine violaine wilfried william yohan yolande yvan

@@ -1,0 +1,75 @@
+/* Variantes graphiques : le même plan, trois peaux. Le thème vient de <html data-theme="…"> (défaut : métro). */
+
+/* --- Carte ancienne : papier vieilli, encre sépia, couleurs de lignes passées, cartouche à la manière d'un atlas */
+[data-theme=ancienne] {
+  --papier: #f1e5c9;
+  --encre: #3b2a1a;
+  --encre-douce: #6e5940;
+  --trait: #cdb98f;
+  --surface: #f8efda;
+  --fond-carte: #e6d5ae;
+  --l-chevre: #5f7a2f;
+  --l-pressee-non-cuite: #a8641c;
+  --l-persillee: #2f5577;
+  --l-croute-lavee: #9a3a22;
+  --l-croute-fleurie: #6e4f86;
+  --l-pressee-cuite: #7a5520;
+  --l-frais: #2c6e6a;
+}
+[data-theme=ancienne] body {
+  background-color: var(--papier);
+  background-image: radial-gradient(ellipse at 20% 10%, rgba(255, 250, 235, .55), transparent 55%),
+    radial-gradient(ellipse at 85% 90%, rgba(150, 110, 60, .14), transparent 60%);
+}
+[data-theme=ancienne] .titre { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; font-size: 1.3rem; font-style: italic; letter-spacing: .01em; }
+[data-theme=ancienne] .fiche-titre, [data-theme=ancienne] .panneau-titre { font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; }
+[data-theme=ancienne] .trace { stroke-width: 6; stroke-dasharray: none; }
+[data-theme=ancienne] .plan-lignes { filter: drop-shadow(0 0 0 transparent); }
+[data-theme=ancienne] .plan .trace { paint-order: stroke; }
+[data-theme=ancienne] [data-role=station] .repere { fill: var(--papier); stroke-width: 3; }
+[data-theme=ancienne] .plan-cadre svg { background: radial-gradient(circle at 50% 45%, rgba(255, 248, 228, .7), transparent 70%); border: 1px solid var(--trait); border-radius: 4px; outline: 1px solid var(--trait); outline-offset: 5px; }
+[data-theme=ancienne] .bascule { background: var(--encre); color: var(--papier); }
+
+/* --- Minimal : fond blanc, tracés fins, stations-points, presque monochrome sauf les lignes */
+[data-theme=minimal] {
+  --papier: #ffffff;
+  --encre: #111111;
+  --encre-douce: #5c5c5c;
+  --trait: #e3e3e3;
+  --surface: #ffffff;
+  --fond-carte: #f2f2f2;
+}
+[data-theme=minimal] .trace { stroke-width: 4; }
+[data-theme=minimal] .liaison { stroke-width: 4; stroke: #9a9a9a; }
+[data-theme=minimal] .liaison-interieur { stroke-width: 0; }
+[data-theme=minimal] [data-role=station] .repere { fill: #fff; stroke-width: 2.5; }
+[data-theme=minimal] [data-role=station][data-correspondance=oui] .repere { stroke: #111; stroke-width: 2.5; }
+[data-theme=minimal] .nom { stroke-width: 4px; }
+[data-theme=minimal] .entete { border-bottom-color: transparent; }
+[data-theme=minimal] .bouton, [data-theme=minimal] .recherche input { border-radius: 8px; }
+[data-theme=minimal] .bascule { border-radius: 8px; }
+
+/* ancienne : cartouche d'atlas et rose des vents posés sur le plan, stations gravées */
+[data-theme=ancienne] .plan-cadre { position: relative; }
+[data-theme=ancienne] .plan-cadre::before {
+  content: "Atlas des fromages de France\A Réseau des appellations d'origine — 47 stations";
+  white-space: pre; position: absolute; z-index: 1; top: 1.6rem; left: 1.6rem; pointer-events: none;
+  font: italic 1.05rem/1.35 "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif; color: var(--encre);
+  padding: .55rem .9rem; border: 1px solid var(--encre); outline: 1px solid var(--encre); outline-offset: 3px; background: var(--surface);
+}
+[data-theme=ancienne] .plan-cadre::after {
+  content: ""; position: absolute; right: 1.8rem; bottom: 1.6rem; width: 84px; height: 84px; pointer-events: none; opacity: .75;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-50 -50 100 100'%3E%3Cg fill='none' stroke='%233b2a1a' stroke-width='1.2'%3E%3Ccircle r='30'/%3E%3Ccircle r='26'/%3E%3C/g%3E%3Cpath d='M0-46L6 0 0 46-6 0Z' fill='%233b2a1a'/%3E%3Cpath d='M-46 0L0-6 46 0 0 6Z' fill='%236e5940'/%3E%3Ctext y='-36' x='0' text-anchor='middle' font-family='Georgia' font-style='italic' font-size='11' fill='%233b2a1a' dy='-4'%3EN%3C/text%3E%3C/svg%3E") no-repeat center / contain;
+}
+[data-theme=ancienne] [data-role=station] .repere { stroke-width: 2.5; }
+[data-theme=ancienne] [data-role=station][data-correspondance=oui] .repere { fill: var(--surface); stroke-width: 3.5; }
+[data-theme=ancienne] .liaison { stroke: var(--encre); stroke-width: 6; }
+[data-theme=ancienne] .liaison-interieur { stroke: var(--papier); stroke-width: 2; stroke-dasharray: 3 3; }
+@media (max-width: 760px) { [data-theme=ancienne] .plan-cadre::before { position: sticky; display: block; width: max-content; margin: 0 0 .5rem; top: 0; left: 0; font-size: .9rem; } [data-theme=ancienne] .plan-cadre::after { display: none; } }
+
+/* minimal : correspondances en pointillé fin, stations-points, noms gris anthracite */
+[data-theme=minimal] .liaison { stroke: #111; stroke-width: 2; stroke-dasharray: 2 5; stroke-linecap: round; }
+[data-theme=minimal] [data-role=station] .repere { r: 4.5; fill: var(--c); stroke: #fff; stroke-width: 2; }
+[data-theme=minimal] [data-role=station][data-correspondance=oui] .repere { r: 5.5; fill: #fff; stroke: #111; stroke-width: 2.5; }
+[data-theme=minimal] .nom { fill: #333; }
+[data-theme=minimal] .legende .pastille { height: .25rem; }

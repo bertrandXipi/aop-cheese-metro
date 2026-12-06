@@ -1,0 +1,25 @@
+{
+  "date": "2026-10-26",
+  "note": "AOP sans liste publique de producteurs, ou dont la seule source publique est partielle. Raison et pistes vérifiées ; à revoir quand une source paraît.",
+  "sans_source": {
+    "charolais": {
+      "raison": "Aucun site de syndicat en ligne (domaines fromage-charolais.com/.fr, aop-charolais.fr… absents ou vides, archive 2011 sans liste). Le CNAOL (fromages-aop.com) ne donne que des chiffres : 14 producteurs fermiers, 2 ateliers de fabrication, 1 affineur (2020), sans les nommer. Wikipédia : « production essentiellement fermière », sans liste.",
+      "pistes": ["Syndicat de défense du fromage Charolais (Chambre d'agriculture de Saône-et-Loire, site en 503 le 26/10/2026)", "liste des opérateurs habilités : demande à l'INAO (délégation Centre-Est)"]
+    },
+    "maconnais": {
+      "raison": "Aucun site de syndicat trouvé. Le CNAOL ne donne que des chiffres : 2 producteurs fermiers, 2 ateliers de fabrication (2020). Article Wikipédia sans liste.",
+      "pistes": ["liste des opérateurs habilités : demande à l'INAO (délégation Centre-Est)", "office de tourisme du Mâconnais"]
+    },
+    "brousse-du-rove": {
+      "raison": "Aucun site de syndicat trouvé. Fiche Slow Food (sentinelle) en PDF image, sans texte ; page Slow Food Provence en 503. Pas de liste nominative publique.",
+      "pistes": ["Association de défense de la Brousse du Rove", "Chambre d'agriculture des Bouches-du-Rhône", "liste des opérateurs habilités : demande à l'INAO (délégation Sud-Est)"]
+    }
+  },
+  "partielles": {
+    "bleu-des-causses": "Le syndicat ne publie que les lieux ouverts au public (2 fermes laitières, 1 cave d'affinage), pas ses laiteries.",
+    "bleu-du-vercors-sassenage": "Seule la coopérative Vercors Lait (≈ 90 % des volumes) est publique ; les fermiers ne sont nommés nulle part.",
+    "brocciu": "Pas de liste du syndicat : fermes de la brochure « A Strada di i Sensi » (ODARC) qui citent le Brocciu AOP, soit les fermes qui accueillent du public.",
+    "banon": "Site du syndicat hors ligne : liste reprise de son archive web de 2013 (Internet Archive), données anciennes.",
+    "epoisses": "Fabricants nommés par Wikipédia (opérateurs habilités 2018), vérifiés contre le site du syndicat ; adresses au centre de la commune."
+  }
+}
